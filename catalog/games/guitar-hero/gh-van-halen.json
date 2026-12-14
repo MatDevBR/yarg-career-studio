@@ -1,0 +1,904 @@
+{
+  "$schema": "../../schema/game-career.schema.json",
+  "format": "ycs-game-career",
+  "formatVersion": 1,
+  "kind": "game-recreation",
+  "id": "gh-van-halen",
+  "revision": 1,
+  "unofficial": true,
+  "game": {
+    "title": "Guitar Hero: Van Halen",
+    "shortTitle": "GH Van Halen",
+    "year": 2009,
+    "developer": "Underground Development",
+    "platforms": [
+      "PlayStation 2",
+      "PlayStation 3",
+      "Wii",
+      "Xbox 360"
+    ],
+    "platformReference": "47 músicas em 10 locais. Carreira de guitarra e carreira de banda, com ordens diferentes.",
+    "description": {
+      "pt": "Os palcos do Van Halen, da introdução a Los Angeles, Roma, Berlim e Londres, terminando em \"The Early Years\".",
+      "en": "Van Halen's stages, from the intro to Los Angeles, Rome, Berlin and London, ending with \"The Early Years\"."
+    },
+    "franchise": "guitar-hero"
+  },
+  "art": {
+    "accent": "#e10600",
+    "coverHint": "Capa do jogo (importe uma imagem sua; o Career Studio não distribui capas)."
+  },
+  "careers": [
+    {
+      "id": "guitar",
+      "label": {
+        "pt": "Carreira de guitarra",
+        "en": "Guitar career"
+      },
+      "instrument": "guitar",
+      "unlock": "stars",
+      "structure": "original",
+      "tiers": [
+        {
+          "id": "t1",
+          "name": "Van Halen Intro",
+          "venueSize": "Starter",
+          "isBonus": false,
+          "requirement": {
+            "kind": "start"
+          },
+          "songs": [
+            {
+              "id": "panama",
+              "title": "Panama",
+              "artist": "Van Halen",
+              "year": 1984
+            },
+            {
+              "id": "runnin-with-the-devil",
+              "title": "Runnin' with the Devil",
+              "artist": "Van Halen",
+              "year": 1978
+            }
+          ]
+        },
+        {
+          "id": "t2",
+          "name": "Los Angeles",
+          "venueSize": "Starter",
+          "isBonus": false,
+          "requirement": {
+            "kind": "stars-per-song",
+            "value": 3
+          },
+          "songs": [
+            {
+              "id": "white-wedding-part-1",
+              "title": "White Wedding (Part 1)",
+              "artist": "Billy Idol",
+              "year": 1982
+            },
+            {
+              "id": "first-date",
+              "title": "First Date",
+              "artist": "Blink-182",
+              "year": 2001
+            },
+            {
+              "id": "safe-european-home",
+              "title": "Safe European Home",
+              "artist": "The Clash",
+              "year": 1978
+            },
+            {
+              "id": "stacy-s-mom",
+              "title": "Stacy's Mom",
+              "artist": "Fountains of Wayne",
+              "year": 2003
+            },
+            {
+              "id": "semi-charmed-life",
+              "title": "Semi-Charmed Life",
+              "artist": "Third Eye Blind",
+              "year": 1997
+            }
+          ]
+        },
+        {
+          "id": "t3",
+          "name": "West Hollywood",
+          "venueSize": "Small",
+          "isBonus": false,
+          "requirement": {
+            "kind": "stars-per-song",
+            "value": 3
+          },
+          "songs": [
+            {
+              "id": "dance-the-night-away",
+              "title": "Dance the Night Away",
+              "artist": "Van Halen",
+              "year": 1979
+            },
+            {
+              "id": "jamie-s-cryin",
+              "title": "Jamie's Cryin'",
+              "artist": "Van Halen",
+              "year": 1978
+            },
+            {
+              "id": "ain-t-talkin-bout-love",
+              "title": "Ain't Talkin' 'Bout Love",
+              "artist": "Van Halen",
+              "year": 1978
+            },
+            {
+              "id": "atomic-punk",
+              "title": "Atomic Punk",
+              "artist": "Van Halen",
+              "year": 1978
+            },
+            {
+              "id": "intruder-oh-pretty-woman",
+              "title": "Intruder/(Oh) Pretty Woman",
+              "artist": "Van Halen",
+              "year": 1982
+            }
+          ]
+        },
+        {
+          "id": "t4",
+          "name": "Rome",
+          "venueSize": "Small",
+          "isBonus": false,
+          "requirement": {
+            "kind": "stars-per-song",
+            "value": 3
+          },
+          "songs": [
+            {
+              "id": "best-of-you",
+              "title": "Best of You",
+              "artist": "Foo Fighters",
+              "year": 2005
+            },
+            {
+              "id": "pain",
+              "title": "Pain",
+              "artist": "Jimmy Eat World",
+              "year": 2004
+            },
+            {
+              "id": "double-vision",
+              "title": "Double Vision",
+              "artist": "Foreigner",
+              "year": 1978
+            },
+            {
+              "id": "rock-and-roll-is-dead",
+              "title": "Rock and Roll Is Dead",
+              "artist": "Lenny Kravitz",
+              "year": 1995
+            },
+            {
+              "id": "dope-nose",
+              "title": "Dope Nose",
+              "artist": "Weezer",
+              "year": 2002
+            }
+          ]
+        },
+        {
+          "id": "t5",
+          "name": "New York City",
+          "venueSize": "Medium",
+          "isBonus": false,
+          "requirement": {
+            "kind": "stars-per-song",
+            "value": 3
+          },
+          "songs": [
+            {
+              "id": "and-the-cradle-will-rock",
+              "title": "And the Cradle Will Rock...",
+              "artist": "Van Halen",
+              "year": 1980
+            },
+            {
+              "id": "everybody-wants-some",
+              "title": "Everybody Wants Some!!",
+              "artist": "Van Halen",
+              "year": 1980
+            },
+            {
+              "id": "unchained",
+              "title": "Unchained",
+              "artist": "Van Halen",
+              "year": 1981
+            },
+            {
+              "id": "you-really-got-me",
+              "title": "You Really Got Me",
+              "artist": "Van Halen",
+              "year": 1978
+            },
+            {
+              "id": "jump",
+              "title": "Jump",
+              "artist": "Van Halen",
+              "year": 1984
+            }
+          ]
+        },
+        {
+          "id": "t6",
+          "name": "Berlin",
+          "venueSize": "Medium",
+          "isBonus": false,
+          "requirement": {
+            "kind": "stars-per-song",
+            "value": 3
+          },
+          "songs": [
+            {
+              "id": "pretty-fly-for-a-white-guy",
+              "title": "Pretty Fly (for a White Guy)",
+              "artist": "The Offspring",
+              "year": 1998
+            },
+            {
+              "id": "i-want-it-all",
+              "title": "I Want It All",
+              "artist": "Queen",
+              "year": 1989
+            },
+            {
+              "id": "space-truckin",
+              "title": "Space Truckin'",
+              "artist": "Deep Purple",
+              "year": 1972
+            },
+            {
+              "id": "come-to-life",
+              "title": "Come to Life",
+              "artist": "Alter Bridge",
+              "year": 2007
+            },
+            {
+              "id": "the-takedown",
+              "title": "The Takedown",
+              "artist": "Yellowcard",
+              "year": 2007
+            }
+          ]
+        },
+        {
+          "id": "t7",
+          "name": "Dallas",
+          "venueSize": "Large",
+          "isBonus": false,
+          "requirement": {
+            "kind": "stars-per-song",
+            "value": 3
+          },
+          "songs": [
+            {
+              "id": "feel-your-love-tonight",
+              "title": "Feel Your Love Tonight",
+              "artist": "Van Halen",
+              "year": 1978
+            },
+            {
+              "id": "hear-about-it-later",
+              "title": "Hear About It Later",
+              "artist": "Van Halen",
+              "year": 1981
+            },
+            {
+              "id": "ice-cream-man",
+              "title": "Ice Cream Man",
+              "artist": "Van Halen",
+              "year": 1978
+            },
+            {
+              "id": "so-this-is-love",
+              "title": "So This Is Love?",
+              "artist": "Van Halen",
+              "year": 1981
+            },
+            {
+              "id": "beautiful-girls",
+              "title": "Beautiful Girls",
+              "artist": "Van Halen",
+              "year": 1979
+            }
+          ]
+        },
+        {
+          "id": "t8",
+          "name": "London",
+          "venueSize": "Large",
+          "isBonus": false,
+          "requirement": {
+            "kind": "stars-per-song",
+            "value": 3
+          },
+          "songs": [
+            {
+              "id": "painkiller",
+              "title": "Painkiller",
+              "artist": "Judas Priest",
+              "year": 1990
+            },
+            {
+              "id": "the-end-of-heartache",
+              "title": "The End of Heartache",
+              "artist": "Killswitch Engage",
+              "year": 2004
+            },
+            {
+              "id": "sick-sick-sick",
+              "title": "Sick, Sick, Sick",
+              "artist": "Queens of the Stone Age",
+              "year": 2007
+            },
+            {
+              "id": "master-exploder",
+              "title": "Master Exploder",
+              "artist": "Tenacious D",
+              "year": 2006
+            }
+          ]
+        },
+        {
+          "id": "t9",
+          "name": "New Netherlands",
+          "venueSize": "Epic",
+          "isBonus": false,
+          "requirement": {
+            "kind": "stars-per-song",
+            "value": 3
+          },
+          "songs": [
+            {
+              "id": "mean-street",
+              "title": "Mean Street",
+              "artist": "Van Halen",
+              "year": 1981
+            },
+            {
+              "id": "little-guitars",
+              "title": "Little Guitars",
+              "artist": "Van Halen",
+              "year": 1982
+            },
+            {
+              "id": "somebody-get-me-a-doctor",
+              "title": "Somebody Get Me a Doctor",
+              "artist": "Van Halen",
+              "year": 1979
+            },
+            {
+              "id": "hang-em-high",
+              "title": "Hang 'Em High",
+              "artist": "Van Halen",
+              "year": 1982
+            },
+            {
+              "id": "loss-of-control",
+              "title": "Loss of Control",
+              "artist": "Van Halen",
+              "year": 1980
+            }
+          ]
+        },
+        {
+          "id": "t10",
+          "name": "The Early Years",
+          "venueSize": "Epic",
+          "isBonus": false,
+          "requirement": {
+            "kind": "stars-per-song",
+            "value": 3
+          },
+          "songs": [
+            {
+              "id": "romeo-delight",
+              "title": "Romeo Delight",
+              "artist": "Van Halen",
+              "year": 1980
+            },
+            {
+              "id": "hot-for-teacher",
+              "title": "Hot for Teacher",
+              "artist": "Van Halen",
+              "year": 1984
+            },
+            {
+              "id": "i-m-the-one",
+              "title": "I'm the One",
+              "artist": "Van Halen",
+              "year": 1978
+            },
+            {
+              "id": "cathedral",
+              "title": "Cathedral",
+              "artist": "Van Halen",
+              "year": 1982
+            },
+            {
+              "id": "spanish-fly",
+              "title": "Spanish Fly",
+              "artist": "Van Halen",
+              "year": 1979
+            },
+            {
+              "id": "eruption",
+              "title": "Eruption",
+              "artist": "Van Halen",
+              "year": 1978
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "band",
+      "label": {
+        "pt": "Carreira de banda",
+        "en": "Band career"
+      },
+      "instrument": null,
+      "unlock": "stars",
+      "structure": "original",
+      "tiers": [
+        {
+          "id": "t1",
+          "name": "Van Halen Intro",
+          "venueSize": "Starter",
+          "isBonus": false,
+          "requirement": {
+            "kind": "start"
+          },
+          "songs": [
+            {
+              "id": "panama",
+              "title": "Panama",
+              "artist": "Van Halen",
+              "year": 1984
+            },
+            {
+              "id": "runnin-with-the-devil",
+              "title": "Runnin' with the Devil",
+              "artist": "Van Halen",
+              "year": 1978
+            }
+          ]
+        },
+        {
+          "id": "t2",
+          "name": "Los Angeles",
+          "venueSize": "Starter",
+          "isBonus": false,
+          "requirement": {
+            "kind": "stars-per-song",
+            "value": 3
+          },
+          "songs": [
+            {
+              "id": "white-wedding-part-1",
+              "title": "White Wedding (Part 1)",
+              "artist": "Billy Idol",
+              "year": 1982
+            },
+            {
+              "id": "stacy-s-mom",
+              "title": "Stacy's Mom",
+              "artist": "Fountains of Wayne",
+              "year": 2003
+            },
+            {
+              "id": "pretty-fly-for-a-white-guy",
+              "title": "Pretty Fly (for a White Guy)",
+              "artist": "The Offspring",
+              "year": 1998
+            },
+            {
+              "id": "best-of-you",
+              "title": "Best of You",
+              "artist": "Foo Fighters",
+              "year": 2005
+            },
+            {
+              "id": "safe-european-home",
+              "title": "Safe European Home",
+              "artist": "The Clash",
+              "year": 1978
+            }
+          ]
+        },
+        {
+          "id": "t3",
+          "name": "West Hollywood",
+          "venueSize": "Small",
+          "isBonus": false,
+          "requirement": {
+            "kind": "stars-per-song",
+            "value": 3
+          },
+          "songs": [
+            {
+              "id": "and-the-cradle-will-rock",
+              "title": "And the Cradle Will Rock...",
+              "artist": "Van Halen",
+              "year": 1980
+            },
+            {
+              "id": "intruder-oh-pretty-woman",
+              "title": "Intruder/(Oh) Pretty Woman",
+              "artist": "Van Halen",
+              "year": 1982
+            },
+            {
+              "id": "jamie-s-cryin",
+              "title": "Jamie's Cryin'",
+              "artist": "Van Halen",
+              "year": 1978
+            },
+            {
+              "id": "ain-t-talkin-bout-love",
+              "title": "Ain't Talkin' 'Bout Love",
+              "artist": "Van Halen",
+              "year": 1978
+            },
+            {
+              "id": "everybody-wants-some",
+              "title": "Everybody Wants Some!!",
+              "artist": "Van Halen",
+              "year": 1980
+            }
+          ]
+        },
+        {
+          "id": "t4",
+          "name": "Rome",
+          "venueSize": "Small",
+          "isBonus": false,
+          "requirement": {
+            "kind": "stars-per-song",
+            "value": 3
+          },
+          "songs": [
+            {
+              "id": "semi-charmed-life",
+              "title": "Semi-Charmed Life",
+              "artist": "Third Eye Blind",
+              "year": 1997
+            },
+            {
+              "id": "pain",
+              "title": "Pain",
+              "artist": "Jimmy Eat World",
+              "year": 2004
+            },
+            {
+              "id": "rock-and-roll-is-dead",
+              "title": "Rock and Roll Is Dead",
+              "artist": "Lenny Kravitz",
+              "year": 1995
+            },
+            {
+              "id": "the-end-of-heartache",
+              "title": "The End of Heartache",
+              "artist": "Killswitch Engage",
+              "year": 2004
+            },
+            {
+              "id": "first-date",
+              "title": "First Date",
+              "artist": "Blink-182",
+              "year": 2001
+            }
+          ]
+        },
+        {
+          "id": "t5",
+          "name": "New York City",
+          "venueSize": "Medium",
+          "isBonus": false,
+          "requirement": {
+            "kind": "stars-per-song",
+            "value": 3
+          },
+          "songs": [
+            {
+              "id": "unchained",
+              "title": "Unchained",
+              "artist": "Van Halen",
+              "year": 1981
+            },
+            {
+              "id": "atomic-punk",
+              "title": "Atomic Punk",
+              "artist": "Van Halen",
+              "year": 1978
+            },
+            {
+              "id": "dance-the-night-away",
+              "title": "Dance the Night Away",
+              "artist": "Van Halen",
+              "year": 1979
+            },
+            {
+              "id": "hear-about-it-later",
+              "title": "Hear About It Later",
+              "artist": "Van Halen",
+              "year": 1981
+            },
+            {
+              "id": "jump",
+              "title": "Jump",
+              "artist": "Van Halen",
+              "year": 1984
+            }
+          ]
+        },
+        {
+          "id": "t6",
+          "name": "Berlin",
+          "venueSize": "Medium",
+          "isBonus": false,
+          "requirement": {
+            "kind": "stars-per-song",
+            "value": 3
+          },
+          "songs": [
+            {
+              "id": "double-vision",
+              "title": "Double Vision",
+              "artist": "Foreigner",
+              "year": 1978
+            },
+            {
+              "id": "i-want-it-all",
+              "title": "I Want It All",
+              "artist": "Queen",
+              "year": 1989
+            },
+            {
+              "id": "master-exploder",
+              "title": "Master Exploder",
+              "artist": "Tenacious D",
+              "year": 2006
+            },
+            {
+              "id": "dope-nose",
+              "title": "Dope Nose",
+              "artist": "Weezer",
+              "year": 2002
+            },
+            {
+              "id": "come-to-life",
+              "title": "Come to Life",
+              "artist": "Alter Bridge",
+              "year": 2007
+            }
+          ]
+        },
+        {
+          "id": "t7",
+          "name": "Dallas",
+          "venueSize": "Large",
+          "isBonus": false,
+          "requirement": {
+            "kind": "stars-per-song",
+            "value": 3
+          },
+          "songs": [
+            {
+              "id": "little-guitars",
+              "title": "Little Guitars",
+              "artist": "Van Halen",
+              "year": 1982
+            },
+            {
+              "id": "eruption",
+              "title": "Eruption",
+              "artist": "Van Halen",
+              "year": 1978
+            },
+            {
+              "id": "you-really-got-me",
+              "title": "You Really Got Me",
+              "artist": "Van Halen",
+              "year": 1978
+            },
+            {
+              "id": "feel-your-love-tonight",
+              "title": "Feel Your Love Tonight",
+              "artist": "Van Halen",
+              "year": 1978
+            },
+            {
+              "id": "ice-cream-man",
+              "title": "Ice Cream Man",
+              "artist": "Van Halen",
+              "year": 1978
+            }
+          ]
+        },
+        {
+          "id": "t8",
+          "name": "London",
+          "venueSize": "Large",
+          "isBonus": false,
+          "requirement": {
+            "kind": "stars-per-song",
+            "value": 3
+          },
+          "songs": [
+            {
+              "id": "space-truckin",
+              "title": "Space Truckin'",
+              "artist": "Deep Purple",
+              "year": 1972
+            },
+            {
+              "id": "the-takedown",
+              "title": "The Takedown",
+              "artist": "Yellowcard",
+              "year": 2007
+            },
+            {
+              "id": "sick-sick-sick",
+              "title": "Sick, Sick, Sick",
+              "artist": "Queens of the Stone Age",
+              "year": 2007
+            },
+            {
+              "id": "painkiller",
+              "title": "Painkiller",
+              "artist": "Judas Priest",
+              "year": 1990
+            }
+          ]
+        },
+        {
+          "id": "t9",
+          "name": "New Netherlands",
+          "venueSize": "Epic",
+          "isBonus": false,
+          "requirement": {
+            "kind": "stars-per-song",
+            "value": 3
+          },
+          "songs": [
+            {
+              "id": "beautiful-girls",
+              "title": "Beautiful Girls",
+              "artist": "Van Halen",
+              "year": 1979
+            },
+            {
+              "id": "somebody-get-me-a-doctor",
+              "title": "Somebody Get Me a Doctor",
+              "artist": "Van Halen",
+              "year": 1979
+            },
+            {
+              "id": "hang-em-high",
+              "title": "Hang 'Em High",
+              "artist": "Van Halen",
+              "year": 1982
+            },
+            {
+              "id": "romeo-delight",
+              "title": "Romeo Delight",
+              "artist": "Van Halen",
+              "year": 1980
+            },
+            {
+              "id": "loss-of-control",
+              "title": "Loss of Control",
+              "artist": "Van Halen",
+              "year": 1980
+            }
+          ]
+        },
+        {
+          "id": "t10",
+          "name": "The Early Years",
+          "venueSize": "Epic",
+          "isBonus": false,
+          "requirement": {
+            "kind": "stars-per-song",
+            "value": 3
+          },
+          "songs": [
+            {
+              "id": "so-this-is-love",
+              "title": "So This Is Love?",
+              "artist": "Van Halen",
+              "year": 1981
+            },
+            {
+              "id": "mean-street",
+              "title": "Mean Street",
+              "artist": "Van Halen",
+              "year": 1981
+            },
+            {
+              "id": "i-m-the-one",
+              "title": "I'm the One",
+              "artist": "Van Halen",
+              "year": 1978
+            },
+            {
+              "id": "hot-for-teacher",
+              "title": "Hot for Teacher",
+              "artist": "Van Halen",
+              "year": 1984
+            },
+            {
+              "id": "spanish-fly",
+              "title": "Spanish Fly",
+              "artist": "Van Halen",
+              "year": 1979
+            },
+            {
+              "id": "cathedral",
+              "title": "Cathedral",
+              "artist": "Van Halen",
+              "year": 1982
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "adaptations": [
+    {
+      "id": "unlock-rule",
+      "original": {
+        "pt": "A regra para abrir cada local não está na fonte.",
+        "en": "The rule for opening each venue is not in the source."
+      },
+      "adapted": {
+        "pt": "O Career Studio usa uma média de 3 estrelas por música anterior, como nos outros jogos de banda da série.",
+        "en": "Career Studio uses an average of 3 stars per earlier song, as in the series' other band games."
+      }
+    },
+    {
+      "id": "venue-size",
+      "original": {
+        "pt": "Cada tier acontece num local.",
+        "en": "Each tier happens at a venue."
+      },
+      "adapted": {
+        "pt": "O tamanho de palco (VenueSize) de cada capítulo foi escolhido pelo Career Studio para acompanhar a progressão.",
+        "en": "Each chapter's venue size (VenueSize) was chosen by Career Studio to follow the progression."
+      }
+    }
+  ],
+  "unverified": [
+    {
+      "pt": "A ordem dentro de cada tier segue a chave de ordenação da tabela da fonte; não foi conferida no jogo.",
+      "en": "The order within each tier follows the sort key of the source table; it was not checked in the game."
+    },
+    {
+      "pt": "A regra de desbloqueio dos locais não foi encontrada.",
+      "en": "The venue unlock rule was not found."
+    },
+    {
+      "pt": "A fonte não marca encores neste jogo.",
+      "en": "The source marks no encores in this game."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Guitar_Hero:_Van_Halen",
+      "title": "Guitar Hero: Van Halen (Wikipedia)",
+      "accessed": "2026-12-12"
+    }
+  ]
+}

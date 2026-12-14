@@ -1,0 +1,225 @@
+{
+  "$schema": "../../schema/game-career.schema.json",
+  "format": "ycs-game-career",
+  "formatVersion": 1,
+  "kind": "game-recreation",
+  "id": "the-beatles-rock-band",
+  "revision": 2,
+  "unofficial": true,
+  "game": {
+    "title": "The Beatles: Rock Band",
+    "shortTitle": "Beatles RB",
+    "franchise": "rock-band",
+    "year": 2009,
+    "developer": "Harmonix",
+    "platforms": ["PlayStation 3", "Wii", "Xbox 360"],
+    "platformReference": "Modo história com as músicas do disco, sem conteúdo baixável: 44 faixas (a fonte conta 45 porque o medley Sgt. Pepper / With a Little Help from My Friends vale por duas).",
+    "description": {
+      "pt": "A história dos Beatles de 1963 a 1969: Cavern Club, Ed Sullivan, Shea Stadium, Budokan, as sessões em Abbey Road e o show no telhado, terminando com \"The End\".",
+      "en": "The Beatles' story from 1963 to 1969: the Cavern Club, Ed Sullivan, Shea Stadium, Budokan, the Abbey Road sessions and the rooftop concert, ending with \"The End\"."
+    }
+  },
+  "art": { "accent": "#e3b505", "coverHint": "Capa do jogo (importe uma imagem sua; o Career Studio não distribui capas)." },
+  "careers": [
+    {
+      "id": "story",
+      "label": { "pt": "Modo história", "en": "Story mode" },
+      "instrument": null,
+      "platforms": ["PlayStation 3", "Wii", "Xbox 360"],
+      "unlock": "stars",
+      "structure": "reconstructed",
+      "tiers": [
+        { "id": "cavern-club", "name": "The Cavern Club", "venue": "Cavern Club", "venueSize": "Starter", "isBonus": false,
+          "requirement": { "kind": "start" },
+          "songs": [
+            { "id": "boys", "title": "Boys", "artist": "The Beatles", "year": 1963 },
+            { "id": "do-you-want-to-know-a-secret", "title": "Do You Want to Know a Secret", "artist": "The Beatles", "year": 1963 },
+            { "id": "i-saw-her-standing-there", "title": "I Saw Her Standing There", "artist": "The Beatles", "year": 1963 },
+            { "id": "twist-and-shout", "title": "Twist and Shout", "artist": "The Beatles", "year": 1963 }
+          ] },
+        { "id": "ed-sullivan", "name": "The Ed Sullivan Theater", "venue": "Ed Sullivan Theater", "venueSize": "Small", "isBonus": false,
+          "requirement": { "kind": "stars-per-song", "value": 3 },
+          "songs": [
+            { "id": "a-hard-days-night", "title": "A Hard Day's Night", "artist": "The Beatles", "year": 1964 },
+            { "id": "cant-buy-me-love", "title": "Can't Buy Me Love", "artist": "The Beatles", "year": 1964 },
+            { "id": "i-wanna-be-your-man", "title": "I Wanna Be Your Man", "artist": "The Beatles", "year": 1963 },
+            { "id": "i-want-to-hold-your-hand", "title": "I Want to Hold Your Hand", "artist": "The Beatles", "year": 1963 }
+          ] },
+        { "id": "shea-stadium", "name": "Shea Stadium", "venue": "Shea Stadium", "venueSize": "Epic", "isBonus": false,
+          "requirement": { "kind": "stars-per-song", "value": 3 },
+          "songs": [
+            { "id": "eight-days-a-week", "title": "Eight Days a Week", "artist": "The Beatles", "year": 1964 },
+            { "id": "i-feel-fine", "title": "I Feel Fine", "artist": "The Beatles", "year": 1964 },
+            { "id": "if-i-needed-someone", "title": "If I Needed Someone", "artist": "The Beatles", "year": 1965 },
+            { "id": "im-looking-through-you", "title": "I'm Looking Through You", "artist": "The Beatles", "year": 1965 },
+            { "id": "ticket-to-ride", "title": "Ticket to Ride", "artist": "The Beatles", "year": 1965 }
+          ] },
+        { "id": "budokan", "name": "Budokan", "venue": "Budokan", "venueSize": "Large", "isBonus": false,
+          "requirement": { "kind": "stars-per-song", "value": 3 },
+          "songs": [
+            { "id": "and-your-bird-can-sing", "title": "And Your Bird Can Sing", "artist": "The Beatles", "year": 1966 },
+            { "id": "day-tripper", "title": "Day Tripper", "artist": "The Beatles", "year": 1965 },
+            { "id": "drive-my-car", "title": "Drive My Car", "artist": "The Beatles", "year": 1965 },
+            { "id": "paperback-writer", "title": "Paperback Writer", "artist": "The Beatles", "year": 1966 },
+            { "id": "taxman", "title": "Taxman", "artist": "The Beatles", "year": 1966 }
+          ] },
+        { "id": "abbey-road-66-67", "name": "Abbey Road Studios '66–67", "venue": "Abbey Road Studios", "venueSize": "Small", "isBonus": false,
+          "requirement": { "kind": "stars-per-song", "value": 3 },
+          "songs": [
+            { "id": "getting-better", "title": "Getting Better", "artist": "The Beatles", "year": 1967 },
+            { "id": "good-morning-good-morning", "title": "Good Morning Good Morning", "artist": "The Beatles", "year": 1967 },
+            { "id": "lucy-in-the-sky-with-diamonds", "title": "Lucy in the Sky with Diamonds", "artist": "The Beatles", "year": 1967 },
+            { "id": "sgt-peppers-medley", "title": "Sgt. Pepper's Lonely Hearts Club Band / With a Little Help from My Friends", "artist": "The Beatles", "year": 1967, "version": "medley (uma faixa)", "aliases": { "titles": ["Sgt. Pepper's Lonely Hearts Club Band/With a Little Help from My Friends", "Sgt. Pepper's Lonely Hearts Club Band - With a Little Help from My Friends"] } },
+            { "id": "within-you-without-you-tomorrow-never-knows", "title": "Within You Without You / Tomorrow Never Knows", "artist": "The Beatles", "year": 2006, "version": "mashup do álbum Love (2006)", "aliases": { "titles": ["Within You Without You/Tomorrow Never Knows"] } },
+            { "id": "yellow-submarine", "title": "Yellow Submarine", "artist": "The Beatles", "year": 1966 }
+          ] },
+        { "id": "abbey-road-67-68", "name": "Abbey Road Studios '67–68", "venue": "Abbey Road Studios", "venueSize": "Small", "isBonus": false,
+          "requirement": { "kind": "stars-per-song", "value": 3 },
+          "songs": [
+            { "id": "back-in-the-ussr", "title": "Back in the U.S.S.R.", "artist": "The Beatles", "year": 1968 },
+            { "id": "dear-prudence", "title": "Dear Prudence", "artist": "The Beatles", "year": 1968 },
+            { "id": "hello-goodbye", "title": "Hello, Goodbye", "artist": "The Beatles", "year": 1967 },
+            { "id": "hey-bulldog", "title": "Hey Bulldog", "artist": "The Beatles", "year": 1969 },
+            { "id": "i-am-the-walrus", "title": "I Am the Walrus", "artist": "The Beatles", "year": 1967 },
+            { "id": "while-my-guitar-gently-weeps", "title": "While My Guitar Gently Weeps", "artist": "The Beatles", "year": 1968 }
+          ] },
+        { "id": "abbey-road-68-69", "name": "Abbey Road Studios '68–69", "venue": "Abbey Road Studios", "venueSize": "Small", "isBonus": false,
+          "requirement": { "kind": "stars-per-song", "value": 3 },
+          "songs": [
+            { "id": "birthday", "title": "Birthday", "artist": "The Beatles", "year": 1968 },
+            { "id": "come-together", "title": "Come Together", "artist": "The Beatles", "year": 1969 },
+            { "id": "helter-skelter", "title": "Helter Skelter", "artist": "The Beatles", "year": 1968 },
+            { "id": "here-comes-the-sun", "title": "Here Comes the Sun", "artist": "The Beatles", "year": 1969 },
+            { "id": "octopuss-garden", "title": "Octopus's Garden", "artist": "The Beatles", "year": 1969 },
+            { "id": "revolution", "title": "Revolution", "artist": "The Beatles", "year": 1968 },
+            { "id": "something", "title": "Something", "artist": "The Beatles", "year": 1969 }
+          ] },
+        { "id": "rooftop", "name": "Rooftop Concert", "venue": "Rooftop Concert", "venueSize": "Medium", "isBonus": false,
+          "requirement": { "kind": "stars-per-song", "value": 3 },
+          "songs": [
+            { "id": "dig-a-pony", "title": "Dig a Pony", "artist": "The Beatles", "year": 1970 },
+            { "id": "dont-let-me-down", "title": "Don't Let Me Down", "artist": "The Beatles", "year": 1969 },
+            { "id": "get-back", "title": "Get Back", "artist": "The Beatles", "year": 1970 },
+            { "id": "i-me-mine", "title": "I Me Mine", "artist": "The Beatles", "year": 1970 },
+            { "id": "ive-got-a-feeling", "title": "I've Got a Feeling", "artist": "The Beatles", "year": 1970 },
+            { "id": "i-want-you-shes-so-heavy", "title": "I Want You (She's So Heavy)", "artist": "The Beatles", "year": 1969 }
+          ] },
+        { "id": "the-end", "name": "Abbey Road Studios (Encore)", "venue": "Abbey Road Studios", "venueSize": "Small", "isBonus": false,
+          "requirement": { "kind": "stars-per-song", "value": 3 },
+          "note": { "pt": "A última música do modo história.", "en": "The final song of story mode." },
+          "songs": [
+            { "id": "the-end", "title": "The End", "artist": "The Beatles", "year": 1969, "role": "encore" }
+          ] }
+      ]
+    }
+  ],
+  "dlc": {
+    "platforms": ["PlayStation 3", "Xbox 360", "Wii"],
+    "note": {
+      "pt": "\"All You Need Is Love\", vendida avulsa, e as músicas restantes de três álbuns (Abbey Road, Sgt. Pepper's e Rubber Soul). Os pacotes usam a coluna Álbum da fonte. Não tocam nos outros Rock Band. O \"Abbey Road Medley\" completo era só de quem comprou o álbum inteiro.",
+      "en": "\"All You Need Is Love\", sold on its own, and the remaining songs from three albums (Abbey Road, Sgt. Pepper's and Rubber Soul). Packs follow the source's Album column. They do not play in the other Rock Band games. The full \"Abbey Road Medley\" was only for those who bought the whole album."
+    },
+    "packs": [
+      {
+        "id": "single", "name": "Single", "released": "2009-09-09",
+        "songs": [
+          { "id": "dlc-all-you-need-is-love", "title": "All You Need Is Love", "artist": "The Beatles", "year": 1967 }
+        ]
+      },
+      {
+        "id": "abbey-road", "name": "Abbey Road", "released": "2009-10-20",
+        "songs": [
+          { "id": "dlc-maxwells-silver-hammer", "title": "Maxwell's Silver Hammer", "artist": "The Beatles", "year": 1969 },
+          { "id": "dlc-oh-darling", "title": "Oh! Darling", "artist": "The Beatles", "year": 1969 },
+          { "id": "dlc-because", "title": "Because", "artist": "The Beatles", "year": 1969 },
+          { "id": "dlc-you-never-give-me-your-money", "title": "You Never Give Me Your Money", "artist": "The Beatles", "year": 1969 },
+          { "id": "dlc-sun-king-mean-mr-mustard", "title": "Sun King/Mean Mr. Mustard", "artist": "The Beatles", "year": 1969 },
+          { "id": "dlc-polythene-pam-she-came-in-through-the-bathroom-win", "title": "Polythene Pam/She Came in Through the Bathroom Window", "artist": "The Beatles", "year": 1969 },
+          { "id": "dlc-golden-slumbers-carry-that-weight-the-end", "title": "Golden Slumbers/Carry That Weight/The End", "artist": "The Beatles", "year": 1969 },
+          { "id": "dlc-her-majesty", "title": "Her Majesty", "artist": "The Beatles", "year": 1969 },
+          { "id": "dlc-abbey-road-medley", "title": "Abbey Road Medley", "artist": "The Beatles", "year": 1969 }
+        ]
+      },
+      {
+        "id": "sgt-peppers-lonely-hearts-club-band", "name": "Sgt. Pepper's Lonely Hearts Club Band", "released": "2009-11-17",
+        "songs": [
+          { "id": "dlc-fixing-a-hole", "title": "Fixing a Hole", "artist": "The Beatles", "year": 1967 },
+          { "id": "dlc-shes-leaving-home", "title": "She's Leaving Home", "artist": "The Beatles", "year": 1967 },
+          { "id": "dlc-being-for-the-benefit-of-mr-kite", "title": "Being for the Benefit of Mr. Kite!", "artist": "The Beatles", "year": 1967 },
+          { "id": "dlc-within-you-without-you", "title": "Within You Without You", "artist": "The Beatles", "year": 1967 },
+          { "id": "dlc-when-im-sixty-four", "title": "When I'm Sixty-Four", "artist": "The Beatles", "year": 1967 },
+          { "id": "dlc-lovely-rita", "title": "Lovely Rita", "artist": "The Beatles", "year": 1967 },
+          { "id": "dlc-sgt-peppers-lonely-hearts-club-band-reprise", "title": "Sgt. Pepper's Lonely Hearts Club Band (Reprise)", "artist": "The Beatles", "year": 1967 },
+          { "id": "dlc-a-day-in-the-life", "title": "A Day in the Life", "artist": "The Beatles", "year": 1967 }
+        ]
+      },
+      {
+        "id": "rubber-soul", "name": "Rubber Soul", "released": "2009-12-15",
+        "songs": [
+          { "id": "dlc-norwegian-wood-this-bird-has-flown", "title": "Norwegian Wood (This Bird Has Flown)", "artist": "The Beatles", "year": 1965 },
+          { "id": "dlc-you-wont-see-me", "title": "You Won't See Me", "artist": "The Beatles", "year": 1965 },
+          { "id": "dlc-nowhere-man", "title": "Nowhere Man", "artist": "The Beatles", "year": 1965 },
+          { "id": "dlc-think-for-yourself", "title": "Think for Yourself", "artist": "The Beatles", "year": 1965 },
+          { "id": "dlc-the-word", "title": "The Word", "artist": "The Beatles", "year": 1965 },
+          { "id": "dlc-michelle", "title": "Michelle", "artist": "The Beatles", "year": 1965 },
+          { "id": "dlc-what-goes-on", "title": "What Goes On", "artist": "The Beatles", "year": 1965 },
+          { "id": "dlc-girl", "title": "Girl", "artist": "The Beatles", "year": 1965 },
+          { "id": "dlc-in-my-life", "title": "In My Life", "artist": "The Beatles", "year": 1965 },
+          { "id": "dlc-wait", "title": "Wait", "artist": "The Beatles", "year": 1965 },
+          { "id": "dlc-run-for-your-life", "title": "Run for Your Life", "artist": "The Beatles", "year": 1965 }
+        ]
+      }
+    ]
+  },
+  "adaptations": [
+    {
+      "id": "chapters",
+      "original": { "pt": "Capítulos do modo história, cada um com uma animação de abertura e um desafio de tocar o capítulo inteiro de uma vez.", "en": "Story mode chapters, each with an intro animation and a challenge to play the whole chapter in one go." },
+      "adapted": { "pt": "Um capítulo por local e fase, como a fonte registra para cada música. Sem animações; o desafio do capítulo inteiro não é reproduzido.", "en": "One chapter per venue and era, as the source records for each song. No animations; the whole-chapter challenge is not reproduced." }
+    },
+    {
+      "id": "unlock",
+      "original": { "pt": "Progressão linear pela história da banda.", "en": "Linear progression through the band's history." },
+      "adapted": { "pt": "A regra de desbloqueio não foi encontrada nas fontes: o Career Studio usa uma média de 3 estrelas por música anterior.", "en": "The unlock rule was not found in the sources: Career Studio uses an average of 3 stars per earlier song." }
+    },
+    {
+      "id": "rewards",
+      "original": { "pt": "Fotos e vídeos de arquivo liberados com boas pontuações.", "en": "Archive photos and videos unlocked with high scores." },
+      "adapted": { "pt": "Não reproduzido (o YARG não tem esse tipo de recompensa).", "en": "Not reproduced (YARG has no such rewards)." }
+    },
+    {
+      "id": "venue-size",
+      "original": { "pt": "Cada música é tocada no seu local.", "en": "Each song is played at its venue." },
+      "adapted": { "pt": "O tamanho de palco (VenueSize) de cada capítulo foi escolhido pelo Career Studio.", "en": "Each chapter's venue size (VenueSize) was chosen by Career Studio." }
+    },
+    {
+      "id": "dlc-chapters",
+      "original": {
+        "pt": "As músicas de DLC não fazem parte dos tiers da carreira do jogo.",
+        "en": "DLC songs are not part of the game's career tiers."
+      },
+      "adapted": {
+        "pt": "Se você escolher, o Career Studio inclui as DLCs que estão na sua biblioteca como capítulos à parte, um por ano de lançamento, liberados desde o início ou depois da carreira.",
+        "en": "If you choose to, Career Studio adds the DLC songs in your library as separate chapters, one per release year, unlocked from the start or after the career."
+      }
+    }
+  ],
+  "unverified": [
+    { "pt": "A divisão exata dos capítulos e a ordem das músicas dentro de cada um não foram confirmadas; a ordem dos capítulos segue a cronologia dos locais e fases.", "en": "The exact chapter split and the song order within each chapter were not confirmed; the chapter order follows the chronology of venues and eras." },
+    { "pt": "A regra de desbloqueio dos capítulos não foi encontrada.", "en": "The chapter unlock rule was not found." },
+    { "pt": "Os anos são os do lançamento de cada música, segundo a fonte, não o ano do capítulo.", "en": "Years are each song's release year per the source, not the chapter's year." },
+    {
+      "pt": "DLC: a ordem dentro de cada ano segue a data de lançamento da fonte. Cada música foi conferida só na tabela da fonte, não no jogo.",
+      "en": "DLC: the order within each year follows the source's release dates. Each song was checked only against the source table, not in the game."
+    }
+  ],
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/List_of_songs_in_The_Beatles:_Rock_Band", "title": "List of songs in The Beatles: Rock Band (Wikipedia)", "accessed": "2026-12-12" },
+    { "url": "https://en.wikipedia.org/wiki/The_Beatles:_Rock_Band", "title": "The Beatles: Rock Band (Wikipedia)", "accessed": "2026-12-12" },
+    {
+      "url": "https://en.wikipedia.org/w/index.php?title=List_of_songs_in_The_Beatles:_Rock_Band&oldid=1391074746#Downloadable_songs_track_listing",
+      "title": "List of songs in The Beatles: Rock Band — Downloadable songs track listing (Wikipedia), rev. 1391074746",
+      "accessed": "2026-12-12"
+    }
+  ]
+}

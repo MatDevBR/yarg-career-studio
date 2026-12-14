@@ -1,0 +1,171 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://yarg-career-studio.local/schema/game-career.schema.json",
+  "title": "YARG Career Studio — Game Career template (formatVersion 1)",
+  "description": "Ajuda de edição para quem escreve templates. A validação que vale é a do app: npm run catalog:check (packages/core/src/catalog/template.ts).",
+  "type": "object",
+  "required": ["format", "formatVersion", "id", "revision", "unofficial", "game", "careers", "sources"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "format": { "const": "ycs-game-career" },
+    "formatVersion": { "const": 1 },
+    "kind": { "enum": ["game-recreation", "community"], "default": "game-recreation" },
+    "id": { "$ref": "#/$defs/id" },
+    "revision": { "type": "integer", "minimum": 1, "maximum": 100000, "description": "Aumente a cada mudança no conteúdo do template." },
+    "unofficial": { "const": true },
+    "game": {
+      "type": "object",
+      "required": ["title", "franchise", "year", "developer", "platformReference", "description"],
+      "properties": {
+        "title": { "type": "string", "minLength": 1, "maxLength": 120 },
+        "shortTitle": { "type": "string", "maxLength": 24 },
+        "franchise": { "$ref": "#/$defs/id", "description": "guitar-hero, rock-band, other ou outro id." },
+        "year": { "type": "integer", "minimum": 1970, "maximum": 2100 },
+        "developer": { "type": "string", "minLength": 1, "maxLength": 120 },
+        "platforms": { "$ref": "#/$defs/strings" },
+        "platformReference": { "type": "string", "minLength": 1, "maxLength": 300, "description": "Qual plataforma/versão o setlist segue." },
+        "description": { "$ref": "#/$defs/localText" }
+      }
+    },
+    "art": {
+      "type": "object",
+      "description": "Templates nunca incluem imagens: a capa é importada pelo usuário.",
+      "additionalProperties": false,
+      "properties": {
+        "accent": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" },
+        "coverHint": { "type": "string", "maxLength": 300 }
+      }
+    },
+    "careers": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/career" } },
+    "adaptations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "original", "adapted"],
+        "properties": {
+          "id": { "$ref": "#/$defs/id" },
+          "original": { "$ref": "#/$defs/localText" },
+          "adapted": { "$ref": "#/$defs/localText" }
+        }
+      }
+    },
+    "unverified": { "type": "array", "items": { "$ref": "#/$defs/localText" } },
+    "dlc": {
+      "type": "object",
+      "description": "Opcional. Músicas baixáveis documentadas do jogo. Viram capítulos à parte (um por ano de lançamento) só se o usuário escolher; nunca são obrigatórias.",
+      "required": ["packs"],
+      "properties": {
+        "platforms": { "$ref": "#/$defs/strings" },
+        "note": { "$ref": "#/$defs/localText" },
+        "packs": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": ["id", "name", "released", "songs"],
+            "properties": {
+              "id": { "$ref": "#/$defs/id" },
+              "name": { "type": "string", "minLength": 1, "maxLength": 160 },
+              "released": { "type": "string", "pattern": "^\\d{4}-(0[1-9]|1[0-2])(-(0[1-9]|[12]\\d|3[01]))?$", "description": "Data de lançamento na fonte: AAAA-MM-DD, ou AAAA-MM quando a fonte não confirma o dia." },
+              "songs": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/song" }, "description": "Ids únicos e diferentes dos ids das músicas do disco." }
+            }
+          }
+        }
+      }
+    },
+    "sources": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["url", "title", "accessed"],
+        "properties": {
+          "url": { "type": "string", "pattern": "^https://", "maxLength": 500 },
+          "title": { "type": "string", "minLength": 1, "maxLength": 300 },
+          "accessed": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]{0,63}$" },
+    "strings": { "type": "array", "items": { "type": "string", "minLength": 1 } },
+    "localText": {
+      "type": "object",
+      "required": ["pt", "en"],
+      "properties": {
+        "pt": { "type": "string", "minLength": 1, "maxLength": 1500 },
+        "en": { "type": "string", "minLength": 1, "maxLength": 1500 }
+      }
+    },
+    "instrument": { "enum": ["any", "guitar", "bass", "rhythm", "drums", "pro-drums", "five-lane-drums", "keys", "pro-keys", "vocals", "harmonies"] },
+    "career": {
+      "type": "object",
+      "required": ["id", "label", "unlock", "structure", "tiers"],
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "label": { "$ref": "#/$defs/localText" },
+        "instrument": { "oneOf": [{ "type": "null" }, { "$ref": "#/$defs/instrument" }] },
+        "platforms": { "$ref": "#/$defs/strings" },
+        "unlock": { "enum": ["songs", "stars"], "description": "songs → UnlockType CompletionCount; stars → StarCount." },
+        "structure": { "enum": ["original", "reconstructed", "adapted"] },
+        "note": { "$ref": "#/$defs/localText" },
+        "tiers": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/tier" } }
+      }
+    },
+    "tier": {
+      "type": "object",
+      "required": ["id", "name", "requirement", "songs"],
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "name": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "venue": { "type": "string", "maxLength": 120 },
+        "venueSize": { "enum": ["NotSpecified", "Starter", "Small", "Medium", "Large", "Epic"], "default": "NotSpecified" },
+        "isBonus": { "type": "boolean", "default": false },
+        "requirement": { "$ref": "#/$defs/requirement" },
+        "note": { "$ref": "#/$defs/localText" },
+        "songs": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/song" } }
+      }
+    },
+    "requirement": {
+      "oneOf": [
+        { "type": "object", "required": ["kind"], "properties": { "kind": { "const": "start" } } },
+        {
+          "type": "object",
+          "required": ["kind", "complete"],
+          "properties": { "kind": { "const": "previous-tier" }, "complete": { "oneOf": [{ "const": "all" }, { "type": "integer", "minimum": 1, "maximum": 100 }] } }
+        },
+        { "type": "object", "required": ["kind"], "properties": { "kind": { "const": "all-main" } } },
+        {
+          "type": "object",
+          "required": ["kind", "value"],
+          "properties": { "kind": { "const": "stars-per-song" }, "value": { "type": "number", "exclusiveMinimum": 0, "maximum": 5 } }
+        },
+        {
+          "type": "object",
+          "required": ["kind", "value", "outOfSongs"],
+          "properties": { "kind": { "const": "stars" }, "value": { "type": "integer", "minimum": 0 }, "outOfSongs": { "type": "integer", "minimum": 1 } }
+        }
+      ]
+    },
+    "song": {
+      "type": "object",
+      "required": ["id", "title", "artist"],
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "title": { "type": "string", "minLength": 1, "maxLength": 200 },
+        "artist": { "type": "string", "minLength": 1, "maxLength": 200 },
+        "version": { "type": "string", "maxLength": 120 },
+        "originalArtist": { "type": "string", "maxLength": 200 },
+        "year": { "type": "integer", "minimum": 1900, "maximum": 2100 },
+        "aliases": {
+          "type": "object",
+          "properties": { "titles": { "$ref": "#/$defs/strings" }, "artists": { "$ref": "#/$defs/strings" } }
+        },
+        "role": { "enum": ["song", "encore", "battle", "bonus"], "default": "song" },
+        "required": { "type": "boolean", "description": "Padrão: true, exceto em tiers bônus e role bonus." },
+        "note": { "$ref": "#/$defs/localText" }
+      }
+    }
+  }
+}

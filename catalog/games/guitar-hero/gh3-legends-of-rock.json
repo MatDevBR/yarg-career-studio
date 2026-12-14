@@ -1,0 +1,412 @@
+{
+  "$schema": "../../schema/game-career.schema.json",
+  "format": "ycs-game-career",
+  "formatVersion": 1,
+  "kind": "game-recreation",
+  "id": "gh3-legends-of-rock",
+  "revision": 2,
+  "unofficial": true,
+  "game": {
+    "title": "Guitar Hero III: Legends of Rock",
+    "shortTitle": "GH3",
+    "franchise": "guitar-hero",
+    "year": 2007,
+    "developer": "Neversoft",
+    "platforms": ["PlayStation 2", "PlayStation 3", "Wii", "Xbox 360", "Windows", "Mac"],
+    "platformReference": "Carreira solo de guitarra, setlist do disco (igual em todas as plataformas segundo a fonte usada).",
+    "description": {
+      "pt": "A carreira solo de guitarra em 8 tiers, com encores, as três batalhas de guitarra e as músicas bônus da loja.",
+      "en": "The solo guitar career in 8 tiers, with encores, the three guitar battles and the bonus songs from the store."
+    }
+  },
+  "art": { "accent": "#c8102e", "coverHint": "Capa do jogo (importe uma imagem sua; o Career Studio não distribui capas)." },
+  "careers": [
+    {
+      "id": "solo-guitar",
+      "label": { "pt": "Carreira solo (guitarra)", "en": "Solo career (guitar)" },
+      "instrument": "guitar",
+      "platforms": ["PlayStation 2", "PlayStation 3", "Wii", "Xbox 360", "Windows", "Mac"],
+      "unlock": "songs",
+      "structure": "original",
+      "tiers": [
+        {
+          "id": "t1", "name": "Starting Out Small", "venueSize": "Starter", "isBonus": false,
+          "requirement": { "kind": "start" },
+          "songs": [
+            { "id": "slow-ride", "title": "Slow Ride", "artist": "Foghat" },
+            { "id": "talk-dirty-to-me", "title": "Talk Dirty to Me", "artist": "Poison" },
+            { "id": "hit-me-with-your-best-shot", "title": "Hit Me with Your Best Shot", "artist": "Pat Benatar" },
+            { "id": "story-of-my-life", "title": "Story of My Life", "artist": "Social Distortion" },
+            { "id": "rock-and-roll-all-nite", "title": "Rock and Roll All Nite", "artist": "Kiss", "role": "encore" }
+          ]
+        },
+        {
+          "id": "t2", "name": "Your First Real Gig", "venueSize": "Small", "isBonus": false,
+          "requirement": { "kind": "previous-tier", "complete": "all" },
+          "songs": [
+            { "id": "mississippi-queen", "title": "Mississippi Queen", "artist": "Mountain" },
+            { "id": "schools-out", "title": "School's Out", "artist": "Alice Cooper" },
+            { "id": "sunshine-of-your-love", "title": "Sunshine of Your Love", "artist": "Cream" },
+            { "id": "barracuda", "title": "Barracuda", "artist": "Heart" },
+            { "id": "battle-tom-morello", "title": "Guitar Battle vs. Tom Morello", "artist": "Tom Morello", "role": "battle" },
+            { "id": "bulls-on-parade", "title": "Bulls on Parade", "artist": "Rage Against the Machine", "role": "encore" }
+          ]
+        },
+        {
+          "id": "t3", "name": "Making the Video", "venueSize": "Small", "isBonus": false,
+          "requirement": { "kind": "previous-tier", "complete": "all" },
+          "songs": [
+            { "id": "when-you-were-young", "title": "When You Were Young", "artist": "The Killers" },
+            { "id": "miss-murder", "title": "Miss Murder", "artist": "AFI" },
+            { "id": "the-seeker", "title": "The Seeker", "artist": "The Who" },
+            { "id": "lay-down", "title": "Lay Down", "artist": "Priestess" },
+            { "id": "paint-it-black", "title": "Paint It Black", "artist": "The Rolling Stones", "role": "encore" }
+          ]
+        },
+        {
+          "id": "t4", "name": "European Invasion", "venueSize": "Medium", "isBonus": false,
+          "requirement": { "kind": "previous-tier", "complete": "all" },
+          "songs": [
+            { "id": "paranoid", "title": "Paranoid", "artist": "Black Sabbath" },
+            { "id": "anarchy-in-the-uk", "title": "Anarchy in the U.K.", "artist": "Sex Pistols" },
+            { "id": "kool-thing", "title": "Kool Thing", "artist": "Sonic Youth" },
+            { "id": "my-name-is-jonas", "title": "My Name Is Jonas", "artist": "Weezer" },
+            { "id": "even-flow", "title": "Even Flow", "artist": "Pearl Jam", "role": "encore" }
+          ]
+        },
+        {
+          "id": "t5", "name": "Big House Blues", "venueSize": "Medium", "isBonus": false,
+          "requirement": { "kind": "previous-tier", "complete": "all" },
+          "songs": [
+            { "id": "holiday-in-cambodia", "title": "Holiday in Cambodia", "artist": "Dead Kennedys" },
+            { "id": "rock-you-like-a-hurricane", "title": "Rock You Like a Hurricane", "artist": "Scorpions" },
+            { "id": "same-old-song-and-dance", "title": "Same Old Song and Dance", "artist": "Aerosmith" },
+            { "id": "la-grange", "title": "La Grange", "artist": "ZZ Top" },
+            { "id": "battle-slash", "title": "Guitar Battle vs. Slash", "artist": "Slash", "role": "battle" },
+            { "id": "welcome-to-the-jungle", "title": "Welcome to the Jungle", "artist": "Guns N' Roses", "role": "encore" }
+          ]
+        },
+        {
+          "id": "t6", "name": "Hottest Band on Earth", "venueSize": "Large", "isBonus": false,
+          "requirement": { "kind": "previous-tier", "complete": "all" },
+          "songs": [
+            { "id": "black-magic-woman", "title": "Black Magic Woman", "artist": "Santana" },
+            { "id": "cherub-rock", "title": "Cherub Rock", "artist": "The Smashing Pumpkins", "aliases": { "artists": ["Smashing Pumpkins"] } },
+            { "id": "black-sunshine", "title": "Black Sunshine", "artist": "White Zombie" },
+            { "id": "the-metal", "title": "The Metal", "artist": "Tenacious D" },
+            { "id": "pride-and-joy", "title": "Pride and Joy", "artist": "Stevie Ray Vaughan", "role": "encore" }
+          ]
+        },
+        {
+          "id": "t7", "name": "Live in Japan", "venueSize": "Large", "isBonus": false,
+          "requirement": { "kind": "previous-tier", "complete": "all" },
+          "songs": [
+            { "id": "before-i-forget", "title": "Before I Forget", "artist": "Slipknot" },
+            { "id": "stricken", "title": "Stricken", "artist": "Disturbed" },
+            { "id": "3s-and-7s", "title": "3's & 7's", "artist": "Queens of the Stone Age", "version": "versão não lançada (unreleased version)" },
+            { "id": "knights-of-cydonia", "title": "Knights of Cydonia", "artist": "Muse" },
+            { "id": "cult-of-personality", "title": "Cult of Personality", "artist": "Living Colour", "role": "encore" }
+          ]
+        },
+        {
+          "id": "t8", "name": "Battle for Your Soul", "venueSize": "Epic", "isBonus": false,
+          "requirement": { "kind": "previous-tier", "complete": "all" },
+          "songs": [
+            { "id": "raining-blood", "title": "Raining Blood", "artist": "Slayer" },
+            { "id": "cliffs-of-dover", "title": "Cliffs of Dover", "artist": "Eric Johnson" },
+            { "id": "the-number-of-the-beast", "title": "The Number of the Beast", "artist": "Iron Maiden" },
+            { "id": "one", "title": "One", "artist": "Metallica" },
+            { "id": "the-devil-went-down-to-georgia", "title": "The Devil Went Down to Georgia", "artist": "Steve Ouimette", "originalArtist": "The Charlie Daniels Band", "role": "battle", "version": "regravação de Steve Ouimette usada na batalha final" }
+          ]
+        },
+        {
+          "id": "bonus", "name": "Bonus Songs", "venueSize": "NotSpecified", "isBonus": true,
+          "requirement": { "kind": "start" },
+          "note": { "pt": "No jogo, compradas na loja com o dinheiro da carreira.", "en": "In the game, bought in the store with career money." },
+          "songs": [
+            { "id": "avalancha", "title": "Avalancha", "artist": "Héroes del Silencio" },
+            { "id": "cant-be-saved", "title": "Can't Be Saved", "artist": "Senses Fail" },
+            { "id": "closer", "title": "Closer", "artist": "Lacuna Coil" },
+            { "id": "dont-hold-back", "title": "Don't Hold Back", "artist": "The Sleeping" },
+            { "id": "down-n-dirty", "title": "Down 'n Dirty", "artist": "L.A. Slum Lords" },
+            { "id": "fcpremix", "title": "F.C.P.R.E.M.I.X.", "artist": "The Fall of Troy" },
+            { "id": "generation-rock", "title": "Generation Rock", "artist": "Revolverheld" },
+            { "id": "go-that-far", "title": "Go That Far", "artist": "Bret Michaels Band" },
+            { "id": "hier-kommt-alex", "title": "Hier kommt Alex", "artist": "Die Toten Hosen" },
+            { "id": "im-in-the-band", "title": "I'm in the Band", "artist": "Hellacopters" },
+            { "id": "impulse", "title": "Impulse", "artist": "An Endless Sporadic" },
+            { "id": "in-love", "title": "In Love", "artist": "Scouts of St. Sebastian" },
+            { "id": "in-the-belly-of-a-shark", "title": "In the Belly of a Shark", "artist": "Gallows" },
+            { "id": "mauvais-garcon", "title": "Mauvais Garçon", "artist": "Naast" },
+            { "id": "metal-heavy-lady", "title": "Metal Heavy Lady", "artist": "Lions" },
+            { "id": "minus-celsius", "title": "Minus Celsius", "artist": "Backyard Babies" },
+            { "id": "my-curse", "title": "My Curse", "artist": "Killswitch Engage" },
+            { "id": "nothing-for-me-here", "title": "Nothing for Me Here", "artist": "Dope" },
+            { "id": "prayer-of-the-refugee", "title": "Prayer of the Refugee", "artist": "Rise Against" },
+            { "id": "radio-song", "title": "Radio Song", "artist": "Superbus" },
+            { "id": "ruby", "title": "Ruby", "artist": "Kaiser Chiefs" },
+            { "id": "she-bangs-the-drums", "title": "She Bangs the Drums", "artist": "The Stone Roses" },
+            { "id": "take-this-life", "title": "Take This Life", "artist": "In Flames" },
+            { "id": "the-way-it-ends", "title": "The Way It Ends", "artist": "Prototype" }
+          ]
+        },
+        {
+          "id": "career-reward", "name": "Through the Fire and Flames", "venueSize": "Epic", "isBonus": true,
+          "requirement": { "kind": "all-main" },
+          "note": { "pt": "No jogo, liberada ao terminar a carreira solo em qualquer dificuldade.", "en": "In the game, unlocked by finishing the solo career on any difficulty." },
+          "songs": [
+            { "id": "through-the-fire-and-flames", "title": "Through the Fire and Flames", "artist": "DragonForce", "role": "bonus" }
+          ]
+        }
+      ]
+    }
+  ],
+  "dlc": {
+    "platforms": ["Xbox 360", "PlayStation 3"],
+    "note": {
+      "pt": "Xbox 360 e PlayStation 3; todas são gravações originais. \"Halo Theme\" saiu só no Xbox 360 e \"The End Begins (to Rock)\" só no PS3; o Companion Pack chegou ao PS3 em 07/08/2008.",
+      "en": "Xbox 360 and PlayStation 3; all are master recordings. \"Halo Theme\" was Xbox 360 only and \"The End Begins (to Rock)\" PS3 only; the Companion Pack reached PS3 on August 7, 2008."
+    },
+    "packs": [
+      {
+        "id": "companion-pack", "name": "Companion Pack", "released": "2007-10-31",
+        "songs": [
+          { "id": "dlc-carcinogen-crush", "title": "Carcinogen Crush", "artist": "AFI", "year": 2007 },
+          { "id": "dlc-tina", "title": "Tina", "artist": "Flyleaf", "year": 2007 },
+          { "id": "dlc-putting-holes-in-happiness", "title": "Putting Holes in Happiness", "artist": "Marilyn Manson", "version": "Nick Zinner Remix", "year": 2007 }
+        ]
+      },
+      {
+        "id": "foo-fighters-pack", "name": "Foo Fighters Pack", "released": "2007-11-08",
+        "songs": [
+          { "id": "dlc-all-my-life", "title": "All My Life", "artist": "Foo Fighters", "year": 2002 },
+          { "id": "dlc-the-pretender", "title": "The Pretender", "artist": "Foo Fighters", "year": 2007 },
+          { "id": "dlc-this-is-a-call", "title": "This Is a Call", "artist": "Foo Fighters", "year": 1995 }
+        ]
+      },
+      {
+        "id": "velvet-revolver-pack", "name": "Velvet Revolver Pack", "released": "2007-11-08",
+        "songs": [
+          { "id": "dlc-she-builds-quick-machines", "title": "She Builds Quick Machines", "artist": "Velvet Revolver", "year": 2007 },
+          { "id": "dlc-slither", "title": "Slither", "artist": "Velvet Revolver", "year": 2004 },
+          { "id": "dlc-messages", "title": "Messages", "artist": "Velvet Revolver", "year": 2007 }
+        ]
+      },
+      {
+        "id": "boss-battle-pack", "name": "Boss Battle Pack", "released": "2007-11-15",
+        "songs": [
+          { "id": "dlc-tom-morello-guitar-battle", "title": "Tom Morello Guitar Battle", "artist": "Tom Morello", "year": 2007 },
+          { "id": "dlc-slash-guitar-battle", "title": "Slash Guitar Battle", "artist": "Slash", "year": 2007 },
+          { "id": "dlc-the-devil-went-down-to-georgia", "title": "The Devil Went Down to Georgia", "artist": "Steve Ouimette", "originalArtist": "The Charlie Daniels Band", "year": 2007 }
+        ]
+      },
+      {
+        "id": "single", "name": "Single", "released": "2007-11-22",
+        "songs": [
+          { "id": "dlc-halo-theme-mjolnir-mix", "title": "Halo Theme MJOLNIR Mix", "artist": "O'Donnell/Salvatori/Vai", "year": 2004 }
+        ]
+      },
+      {
+        "id": "single-20071220", "name": "Single", "released": "2007-12-20",
+        "songs": [
+          { "id": "dlc-ernten-was-wir-saen", "title": "Ernten Was Wir Säen", "artist": "Die Fantastischen Vier", "year": 2007 },
+          { "id": "dlc-so-payaso", "title": "So Payaso", "artist": "Extremoduro", "year": 1996 },
+          { "id": "dlc-antisocial", "title": "Antisocial", "artist": "Trust", "year": 1980 },
+          { "id": "dlc-we-three-kings", "title": "We Three Kings", "artist": "Steve Ouimette", "year": 2007 }
+        ]
+      },
+      {
+        "id": "warner-reprise-track-pack", "name": "Warner/Reprise Track Pack", "released": "2007-12-20",
+        "songs": [
+          { "id": "dlc-pretty-handsome-awkward", "title": "Pretty Handsome Awkward", "artist": "The Used", "year": 2007 },
+          { "id": "dlc-no-more-sorrow", "title": "No More Sorrow", "artist": "Linkin Park", "year": 2007 },
+          { "id": "dlc-sleeping-giant", "title": "Sleeping Giant", "artist": "Mastodon", "year": 2006 }
+        ]
+      },
+      {
+        "id": "classic-rock-track-pack", "name": "Classic Rock Track Pack", "released": "2008-01-24",
+        "songs": [
+          { "id": "dlc-any-way-you-want-it", "title": "Any Way You Want It", "artist": "Journey", "year": 1980 },
+          { "id": "dlc-jukebox-hero", "title": "Jukebox Hero", "artist": "Foreigner", "year": 1981 },
+          { "id": "dlc-peace-of-mind", "title": "Peace of Mind", "artist": "Boston", "year": 1976 }
+        ]
+      },
+      {
+        "id": "single-20080216", "name": "Single", "released": "2008-02-16",
+        "songs": [
+          { "id": "dlc-dream-on", "title": "Dream On", "artist": "Aerosmith", "year": 1973 }
+        ]
+      },
+      {
+        "id": "no-doubt-track-pack", "name": "No Doubt Track Pack", "released": "2008-02-28",
+        "songs": [
+          { "id": "dlc-excuse-me-mr", "title": "Excuse Me Mr.", "artist": "No Doubt", "year": 1996 },
+          { "id": "dlc-dont-speak", "title": "Don't Speak", "artist": "No Doubt", "year": 1996 },
+          { "id": "dlc-sunday-morning", "title": "Sunday Morning", "artist": "No Doubt", "year": 1996 }
+        ]
+      },
+      {
+        "id": "modern-metal-track-pack", "name": "Modern Metal Track Pack", "released": "2008-03-06",
+        "songs": [
+          { "id": "dlc-the-arsonist", "title": "The Arsonist", "artist": "Thrice", "year": 2007 },
+          { "id": "dlc-hole-in-the-earth", "title": "Hole in the Earth", "artist": "Deftones", "year": 2006 },
+          { "id": "dlc-almost-easy", "title": "Almost Easy", "artist": "Avenged Sevenfold", "year": 2007 }
+        ]
+      },
+      {
+        "id": "dropkick-murphys-track-pack", "name": "Dropkick Murphys Track Pack", "released": "2008-03-13",
+        "songs": [
+          { "id": "dlc-famous-for-nothing", "title": "Famous For Nothing", "artist": "Dropkick Murphys", "year": 2007 },
+          { "id": "dlc-f-lannigans-ball", "title": "(F)lannigan's Ball", "artist": "Dropkick Murphys", "year": 2007 },
+          { "id": "dlc-johnny-i-hardly-knew-ya", "title": "Johnny, I Hardly Knew Ya", "artist": "Dropkick Murphys", "year": 2007 }
+        ]
+      },
+      {
+        "id": "def-leppard-track-pack", "name": "Def Leppard Track Pack", "released": "2008-04-24",
+        "songs": [
+          { "id": "dlc-nine-lives", "title": "Nine Lives", "artist": "Def Leppard", "year": 2008 },
+          { "id": "dlc-rock-of-ages", "title": "Rock of Ages", "artist": "Def Leppard", "version": "Live", "year": 1983 },
+          { "id": "dlc-photograph", "title": "Photograph", "artist": "Def Leppard", "version": "Live", "year": 1983 }
+        ]
+      },
+      {
+        "id": "muse-track-pack", "name": "Muse Track Pack", "released": "2008-05-08",
+        "songs": [
+          { "id": "dlc-exo-politics", "title": "Exo-Politics", "artist": "Muse", "year": 2006 },
+          { "id": "dlc-supermassive-black-hole", "title": "Supermassive Black Hole", "artist": "Muse", "year": 2006 },
+          { "id": "dlc-stockholm-syndrome", "title": "Stockholm Syndrome", "artist": "Muse", "year": 2003 }
+        ]
+      },
+      {
+        "id": "motorhead-track-pack", "name": "Motörhead Track Pack", "released": "2008-06-05",
+        "songs": [
+          { "id": "dlc-we-are-the-road-crew", "title": "(We Are) The Road Crew", "artist": "Motörhead", "year": 2008 },
+          { "id": "dlc-stay-clean", "title": "Stay Clean", "artist": "Motörhead", "year": 2008 },
+          { "id": "dlc-motorhead", "title": "Motorhead", "artist": "Motörhead", "year": 2008 }
+        ]
+      },
+      {
+        "id": "single-20080607", "name": "Single", "released": "2008-06-07",
+        "songs": [
+          { "id": "dlc-the-end-begins-to-rock", "title": "The End Begins (to Rock)", "artist": "Gerard Marino", "year": 2008 }
+        ]
+      },
+      {
+        "id": "isle-of-wight-festival-track-pack", "name": "Isle of Wight Festival Track Pack", "released": "2008-06-12",
+        "songs": [
+          { "id": "dlc-shoot-the-runner", "title": "Shoot the Runner", "artist": "Kasabian", "year": 2006 },
+          { "id": "dlc-i-predict-a-riot", "title": "I Predict a Riot", "artist": "Kaiser Chiefs", "year": 2004 },
+          { "id": "dlc-problems", "title": "Problems", "artist": "Sex Pistols", "version": "Live at Brixton", "year": 2008 }
+        ]
+      },
+      {
+        "id": "coldplay-track-pack", "name": "Coldplay Track Pack", "released": "2008-06-19",
+        "songs": [
+          { "id": "dlc-violet-hill", "title": "Violet Hill", "artist": "Coldplay", "year": 2008 },
+          { "id": "dlc-yellow", "title": "Yellow", "artist": "Coldplay", "year": 2000 },
+          { "id": "dlc-god-put-a-smile-upon-your-face", "title": "God Put a Smile upon Your Face", "artist": "Coldplay", "year": 2002 }
+        ]
+      },
+      {
+        "id": "single-20080626", "name": "Single", "released": "2008-06-26",
+        "songs": [
+          { "id": "dlc-i-am-murloc", "title": "I Am Murloc", "artist": "L70ETC", "year": 2008 }
+        ]
+      },
+      {
+        "id": "single-20080703", "name": "Single", "released": "2008-07-03",
+        "songs": [
+          { "id": "dlc-top-gun-anthem", "title": "Top Gun Anthem", "artist": "Steve Ouimette", "year": 1986 }
+        ]
+      },
+      {
+        "id": "guitar-virtuoso-track-pack", "name": "Guitar Virtuoso Track Pack", "released": "2008-07-24",
+        "songs": [
+          { "id": "dlc-surfing-with-the-alien", "title": "Surfing with the Alien", "artist": "Joe Satriani", "year": 1987 },
+          { "id": "dlc-for-the-love-of-god", "title": "For the Love of God", "artist": "Steve Vai", "year": 1990 },
+          { "id": "dlc-soothsayer", "title": "Soothsayer", "artist": "Buckethead", "year": 2006 }
+        ]
+      },
+      {
+        "id": "dragonforce-track-pack", "name": "DragonForce Track Pack", "released": "2008-08-21",
+        "songs": [
+          { "id": "dlc-operation-ground-and-pound", "title": "Operation Ground and Pound", "artist": "DragonForce", "year": 2006 },
+          { "id": "dlc-revolution-deathsquad", "title": "Revolution Deathsquad", "artist": "DragonForce", "year": 2006 },
+          { "id": "dlc-heroes-of-our-time", "title": "Heroes of Our Time", "artist": "DragonForce", "year": 2008 }
+        ]
+      },
+      {
+        "id": "death-magnetic", "name": "Death Magnetic", "released": "2008-09-12",
+        "songs": [
+          { "id": "dlc-that-was-just-your-life", "title": "That Was Just Your Life", "artist": "Metallica", "year": 2008 },
+          { "id": "dlc-the-end-of-the-line", "title": "The End of the Line", "artist": "Metallica", "year": 2008 },
+          { "id": "dlc-broken-beat-and-scarred", "title": "Broken, Beat & Scarred", "artist": "Metallica", "year": 2008 },
+          { "id": "dlc-the-day-that-never-comes", "title": "The Day That Never Comes", "artist": "Metallica", "year": 2008 },
+          { "id": "dlc-all-nightmare-long", "title": "All Nightmare Long", "artist": "Metallica", "year": 2008 },
+          { "id": "dlc-cyanide", "title": "Cyanide", "artist": "Metallica", "year": 2008 },
+          { "id": "dlc-the-unforgiven-iii", "title": "The Unforgiven III", "artist": "Metallica", "year": 2008 },
+          { "id": "dlc-the-judas-kiss", "title": "The Judas Kiss", "artist": "Metallica", "year": 2008 },
+          { "id": "dlc-suicide-and-redemption-j-h", "title": "Suicide & Redemption J.H.", "artist": "Metallica", "year": 2008 },
+          { "id": "dlc-suicide-and-redemption-k-h", "title": "Suicide & Redemption K.H.", "artist": "Metallica", "year": 2008 },
+          { "id": "dlc-my-apocalypse", "title": "My Apocalypse", "artist": "Metallica", "year": 2008 }
+        ]
+      }
+    ]
+  },
+  "adaptations": [
+    {
+      "id": "encores",
+      "original": { "pt": "O encore só aparece depois de tocar as outras músicas do tier.", "en": "The encore only appears after playing the tier's other songs." },
+      "adapted": { "pt": "O encore é a última música do tier, marcada como \"Encore\". O YARG libera todas as músicas do capítulo juntas.", "en": "The encore is the tier's last song, marked \"Encore\". YARG unlocks all of a chapter's songs together." }
+    },
+    {
+      "id": "battles",
+      "original": { "pt": "Batalhas de guitarra contra chefes, com ataques e três tentativas.", "en": "Guitar battles against bosses, with attacks and three attempts." },
+      "adapted": { "pt": "Cada batalha vira uma música normal do tier (é preciso ter a chart). Sem ataques nem chefe.", "en": "Each battle becomes a normal song of the tier (you need the chart). No attacks or boss." }
+    },
+    {
+      "id": "unlock-rule",
+      "original": { "pt": "Para abrir o próximo tier é preciso concluir algumas ou todas as músicas, conforme a dificuldade, incluindo o encore.", "en": "Opening the next tier requires completing some or all songs depending on difficulty, including the encore." },
+      "adapted": { "pt": "Exige concluir todas as músicas do tier anterior (encore e batalha incluídos).", "en": "Requires completing every song of the previous tier (encore and battle included)." }
+    },
+    {
+      "id": "store",
+      "original": { "pt": "Músicas bônus compradas na loja com o dinheiro ganho na carreira.", "en": "Bonus songs bought in the store with money earned in the career." },
+      "adapted": { "pt": "Capítulo bônus liberado desde o início (o YARG não tem dinheiro nem loja).", "en": "Bonus chapter unlocked from the start (YARG has no money or store)." }
+    },
+    {
+      "id": "venue-size",
+      "original": { "pt": "Cada tier tem seu próprio cenário.", "en": "Each tier has its own stage." },
+      "adapted": { "pt": "O tamanho de palco (VenueSize) de cada capítulo foi escolhido pelo Career Studio para acompanhar a progressão.", "en": "Each chapter's venue size (VenueSize) was chosen by Career Studio to follow the progression." }
+    },
+    {
+      "id": "dlc-chapters",
+      "original": {
+        "pt": "As músicas de DLC não fazem parte dos tiers da carreira do jogo.",
+        "en": "DLC songs are not part of the game's career tiers."
+      },
+      "adapted": {
+        "pt": "Se você escolher, o Career Studio inclui as DLCs que estão na sua biblioteca como capítulos à parte, um por ano de lançamento, liberados desde o início ou depois da carreira.",
+        "en": "If you choose to, Career Studio adds the DLC songs in your library as separate chapters, one per release year, unlocked from the start or after the career."
+      }
+    }
+  ],
+  "unverified": [
+    { "pt": "A fonte não informa o encore do tier 8 (Battle for Your Soul); o tier termina na batalha final.", "en": "The source does not state an encore for tier 8 (Battle for Your Soul); the tier ends with the final battle." },
+    { "pt": "Os nomes dos locais (venues) de cada tier não foram confirmados.", "en": "The venue names of each tier were not confirmed." },
+    { "pt": "A ordem das músicas bônus na loja não foi confirmada (usada a ordem alfabética da fonte).", "en": "The order of the bonus songs in the store was not confirmed (the source's alphabetical order is used)." },
+    { "pt": "A carreira cooperativa (6 tiers, outros encores) ainda não foi incluída: as músicas de cada tier não foram confirmadas.", "en": "The co-op career (6 tiers, different encores) is not included yet: the songs of each tier were not confirmed." },
+    {
+      "pt": "DLC: a ordem dentro de cada ano segue a data de lançamento da fonte. Cada música foi conferida só na tabela da fonte, não no jogo.",
+      "en": "DLC: the order within each year follows the source's release dates. Each song was checked only against the source table, not in the game."
+    }
+  ],
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/List_of_songs_in_Guitar_Hero_III:_Legends_of_Rock", "title": "List of songs in Guitar Hero III: Legends of Rock (Wikipedia)", "accessed": "2026-12-12" },
+    {
+      "url": "https://en.wikipedia.org/w/index.php?title=List_of_songs_in_Guitar_Hero_III:_Legends_of_Rock&oldid=1391080975#Downloadable_songs",
+      "title": "List of songs in Guitar Hero III: Legends of Rock — Downloadable songs (Wikipedia), rev. 1391080975",
+      "accessed": "2026-12-12"
+    }
+  ]
+}

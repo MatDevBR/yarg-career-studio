@@ -1,0 +1,608 @@
+{
+  "$schema": "../../schema/game-career.schema.json",
+  "format": "ycs-game-career",
+  "formatVersion": 1,
+  "kind": "game-recreation",
+  "id": "rock-band-4",
+  "revision": 1,
+  "unofficial": true,
+  "game": {
+    "title": "Rock Band 4",
+    "shortTitle": "RB4",
+    "year": 2015,
+    "developer": "Harmonix",
+    "platforms": [
+      "PlayStation 4",
+      "Xbox One"
+    ],
+    "platformReference": "As 65 músicas do disco. As de pré-venda e da expansão Rivals não estão incluídas.",
+    "description": {
+      "pt": "As 65 músicas do disco do Rock Band 4 em 9 tiers cronológicos.",
+      "en": "The 65 on-disc songs of Rock Band 4 in 9 chronological tiers."
+    },
+    "franchise": "rock-band"
+  },
+  "art": {
+    "accent": "#c8102e",
+    "coverHint": "Capa do jogo (importe uma imagem sua; o Career Studio não distribui capas)."
+  },
+  "careers": [
+    {
+      "id": "chronological",
+      "label": {
+        "pt": "Carreira (tiers cronológicos)",
+        "en": "Career (chronological tiers)"
+      },
+      "instrument": null,
+      "unlock": "songs",
+      "structure": "adapted",
+      "note": {
+        "pt": "Estrutura criada pelo Career Studio: 9 tiers agrupados pelo ano de lançamento das músicas.",
+        "en": "Structure created by Career Studio: 9 tiers grouped by the songs' release year."
+      },
+      "tiers": [
+        {
+          "id": "t1",
+          "name": "Tier 1: 1967–1977",
+          "venueSize": "Starter",
+          "isBonus": false,
+          "requirement": {
+            "kind": "start"
+          },
+          "songs": [
+            {
+              "id": "brown-eyed-girl",
+              "title": "Brown Eyed Girl",
+              "artist": "Van Morrison",
+              "year": 1967
+            },
+            {
+              "id": "suspicious-minds",
+              "title": "Suspicious Minds",
+              "artist": "Elvis Presley",
+              "year": 1969
+            },
+            {
+              "id": "the-seeker",
+              "title": "The Seeker",
+              "artist": "The Who",
+              "year": 1970
+            },
+            {
+              "id": "rock-and-roll-hoochie-koo",
+              "title": "Rock and Roll, Hoochie Koo",
+              "artist": "Rick Derringer",
+              "year": 1973
+            },
+            {
+              "id": "toys-in-the-attic",
+              "title": "Toys in the Attic",
+              "artist": "Aerosmith",
+              "year": 1975
+            },
+            {
+              "id": "a-passage-to-bangkok",
+              "title": "A Passage to Bangkok",
+              "artist": "Rush",
+              "year": 1976
+            },
+            {
+              "id": "kick-it-out",
+              "title": "Kick It Out",
+              "artist": "Heart",
+              "year": 1977
+            }
+          ]
+        },
+        {
+          "id": "t2",
+          "name": "Tier 2: 1977–1984",
+          "venueSize": "Starter",
+          "isBonus": false,
+          "requirement": {
+            "kind": "previous-tier",
+            "complete": "all"
+          },
+          "songs": [
+            {
+              "id": "that-smell",
+              "title": "That Smell",
+              "artist": "Lynyrd Skynyrd",
+              "year": 1977
+            },
+            {
+              "id": "you-make-loving-fun",
+              "title": "You Make Loving Fun",
+              "artist": "Fleetwood Mac",
+              "year": 1977
+            },
+            {
+              "id": "i-will-follow",
+              "title": "I Will Follow",
+              "artist": "U2",
+              "year": 1980
+            },
+            {
+              "id": "caught-up-in-you",
+              "title": "Caught Up in You",
+              "artist": ".38 Special",
+              "year": 1982
+            },
+            {
+              "id": "no-one-like-you",
+              "title": "No One Like You",
+              "artist": "Scorpions",
+              "year": 1982
+            },
+            {
+              "id": "panama",
+              "title": "Panama",
+              "artist": "Van Halen",
+              "year": 1984
+            },
+            {
+              "id": "the-warrior",
+              "title": "The Warrior",
+              "artist": "Scandal",
+              "year": 1984
+            }
+          ]
+        },
+        {
+          "id": "t3",
+          "name": "Tier 3: 1985–1994",
+          "venueSize": "Small",
+          "isBonus": false,
+          "requirement": {
+            "kind": "previous-tier",
+            "complete": "all"
+          },
+          "songs": [
+            {
+              "id": "your-love",
+              "title": "Your Love",
+              "artist": "The Outfield",
+              "year": 1985
+            },
+            {
+              "id": "the-one-i-love",
+              "title": "The One I Love",
+              "artist": "R.E.M.",
+              "year": 1987
+            },
+            {
+              "id": "miracle-man",
+              "title": "Miracle Man",
+              "artist": "Ozzy Osbourne",
+              "year": 1988
+            },
+            {
+              "id": "little-miss-can-t-be-wrong",
+              "title": "Little Miss Can't Be Wrong",
+              "artist": "Spin Doctors",
+              "year": 1991
+            },
+            {
+              "id": "friday-i-m-in-love",
+              "title": "Friday I'm In Love",
+              "artist": "The Cure",
+              "year": 1992
+            },
+            {
+              "id": "metropolis-part-1-the-miracle-and-the-sleeper",
+              "title": "Metropolis - Part 1 \"The Miracle and the Sleeper\"",
+              "artist": "Dream Theater",
+              "year": 1992
+            },
+            {
+              "id": "what-s-up",
+              "title": "What's Up?",
+              "artist": "4 Non Blondes",
+              "year": 1992
+            },
+            {
+              "id": "all-over-you",
+              "title": "All Over You",
+              "artist": "Live",
+              "year": 1994
+            }
+          ]
+        },
+        {
+          "id": "t4",
+          "name": "Tier 4: 1994–2004",
+          "venueSize": "Small",
+          "isBonus": false,
+          "requirement": {
+            "kind": "previous-tier",
+            "complete": "all"
+          },
+          "songs": [
+            {
+              "id": "superunknown",
+              "title": "Superunknown",
+              "artist": "Soundgarden",
+              "year": 1994
+            },
+            {
+              "id": "follow-you-down",
+              "title": "Follow You Down",
+              "artist": "Gin Blossoms",
+              "year": 1996
+            },
+            {
+              "id": "the-impression-that-i-get",
+              "title": "The Impression That I Get",
+              "artist": "The Mighty Mighty Bosstones",
+              "year": 1997
+            },
+            {
+              "id": "spiders",
+              "title": "Spiders",
+              "artist": "System of a Down",
+              "year": 1998
+            },
+            {
+              "id": "short-skirt-long-jacket",
+              "title": "Short Skirt/Long Jacket",
+              "artist": "Cake",
+              "year": 2001
+            },
+            {
+              "id": "prayer",
+              "title": "Prayer",
+              "artist": "Disturbed",
+              "year": 2002
+            },
+            {
+              "id": "somebody-told-me",
+              "title": "Somebody Told Me",
+              "artist": "The Killers",
+              "year": 2004
+            }
+          ]
+        },
+        {
+          "id": "t5",
+          "name": "Tier 5: 2008–2012",
+          "venueSize": "Medium",
+          "isBonus": false,
+          "requirement": {
+            "kind": "previous-tier",
+            "complete": "all"
+          },
+          "songs": [
+            {
+              "id": "start-a-band",
+              "title": "Start a Band",
+              "artist": "Brad Paisley ft. Keith Urban",
+              "year": 2008
+            },
+            {
+              "id": "light-up-the-night",
+              "title": "Light Up the Night",
+              "artist": "The Protomen",
+              "year": 2009
+            },
+            {
+              "id": "little-white-church",
+              "title": "Little White Church",
+              "artist": "Little Big Town",
+              "year": 2010
+            },
+            {
+              "id": "tongue-tied",
+              "title": "Tongue Tied",
+              "artist": "Grouplove",
+              "year": 2011
+            },
+            {
+              "id": "ain-t-messin-round",
+              "title": "Ain't Messin 'Round",
+              "artist": "Gary Clark Jr.",
+              "year": 2012
+            },
+            {
+              "id": "i-miss-the-misery",
+              "title": "I Miss the Misery",
+              "artist": "Halestorm",
+              "year": 2012
+            },
+            {
+              "id": "pistol-whipped",
+              "title": "Pistol Whipped",
+              "artist": "Tijuana Sweetheart",
+              "year": 2012
+            }
+          ]
+        },
+        {
+          "id": "t6",
+          "name": "Tier 6: 2013",
+          "venueSize": "Medium",
+          "isBonus": false,
+          "requirement": {
+            "kind": "previous-tier",
+            "complete": "all"
+          },
+          "songs": [
+            {
+              "id": "arabella",
+              "title": "Arabella",
+              "artist": "Arctic Monkeys",
+              "year": 2013
+            },
+            {
+              "id": "at-night-in-dreams",
+              "title": "At Night in Dreams",
+              "artist": "White Denim",
+              "year": 2013
+            },
+            {
+              "id": "dead-black-heart-of-ice",
+              "title": "Dead Black (Heart of Ice)",
+              "artist": "Soul Remnants",
+              "year": 2013
+            },
+            {
+              "id": "hail-to-the-king",
+              "title": "Hail to the King",
+              "artist": "Avenged Sevenfold",
+              "year": 2013
+            },
+            {
+              "id": "i-am-electric",
+              "title": "I Am Electric",
+              "artist": "Heaven's Basement",
+              "year": 2013
+            },
+            {
+              "id": "my-god-is-the-sun",
+              "title": "My God Is the Sun",
+              "artist": "Queens of the Stone Age",
+              "year": 2013
+            },
+            {
+              "id": "still-into-you",
+              "title": "Still Into You",
+              "artist": "Paramore",
+              "year": 2013
+            }
+          ]
+        },
+        {
+          "id": "t7",
+          "name": "Tier 7: 2013–2014",
+          "venueSize": "Large",
+          "isBonus": false,
+          "requirement": {
+            "kind": "previous-tier",
+            "complete": "all"
+          },
+          "songs": [
+            {
+              "id": "turn-it-around",
+              "title": "Turn it Around",
+              "artist": "Lucius",
+              "year": 2013
+            },
+            {
+              "id": "birth-in-reverse",
+              "title": "Birth in Reverse",
+              "artist": "St. Vincent",
+              "year": 2014
+            },
+            {
+              "id": "cedarwood-road",
+              "title": "Cedarwood Road",
+              "artist": "U2",
+              "year": 2014
+            },
+            {
+              "id": "the-feast-and-the-famine",
+              "title": "The Feast and the Famine",
+              "artist": "Foo Fighters",
+              "year": 2014
+            },
+            {
+              "id": "fever",
+              "title": "Fever",
+              "artist": "The Black Keys",
+              "year": 2014
+            },
+            {
+              "id": "halls-of-valhalla",
+              "title": "Halls of Valhalla",
+              "artist": "Judas Priest",
+              "year": 2014
+            },
+            {
+              "id": "knock-em-down",
+              "title": "Knock Em Down",
+              "artist": "Duck & Cover",
+              "year": 2014
+            },
+            {
+              "id": "lazaretto",
+              "title": "Lazaretto",
+              "artist": "Jack White",
+              "year": 2014
+            }
+          ]
+        },
+        {
+          "id": "t8",
+          "name": "Tier 8: 2014–2015",
+          "venueSize": "Large",
+          "isBonus": false,
+          "requirement": {
+            "kind": "previous-tier",
+            "complete": "all"
+          },
+          "songs": [
+            {
+              "id": "milwaukee",
+              "title": "Milwaukee",
+              "artist": "The Both",
+              "year": 2014
+            },
+            {
+              "id": "violent-shiver",
+              "title": "Violent Shiver",
+              "artist": "Benjamin Booker",
+              "year": 2014
+            },
+            {
+              "id": "albert",
+              "title": "Albert",
+              "artist": "Eddie Japan",
+              "year": 2015
+            },
+            {
+              "id": "centuries",
+              "title": "Centuries",
+              "artist": "Fall Out Boy",
+              "year": 2015
+            },
+            {
+              "id": "cold-clear-light",
+              "title": "Cold Clear Light",
+              "artist": "Johnny Blazes and the Pretty Boys",
+              "year": 2015
+            },
+            {
+              "id": "dream-genie",
+              "title": "Dream Genie",
+              "artist": "Lightning Bolt",
+              "year": 2015
+            },
+            {
+              "id": "free-falling",
+              "title": "Free Falling",
+              "artist": "The Warning",
+              "year": 2015
+            }
+          ]
+        },
+        {
+          "id": "t9",
+          "name": "Tier 9: 2015",
+          "venueSize": "Epic",
+          "isBonus": false,
+          "requirement": {
+            "kind": "previous-tier",
+            "complete": "all"
+          },
+          "songs": [
+            {
+              "id": "i-bet-my-life",
+              "title": "I Bet My Life",
+              "artist": "Imagine Dragons",
+              "year": 2015
+            },
+            {
+              "id": "light-the-fuse",
+              "title": "Light the Fuse",
+              "artist": "Slydigs",
+              "year": 2015
+            },
+            {
+              "id": "mainstream-kid",
+              "title": "Mainstream Kid",
+              "artist": "Brandi Carlile",
+              "year": 2015
+            },
+            {
+              "id": "recession",
+              "title": "Recession",
+              "artist": "Jeff Allen ft. Noelle LeBlanc and Naoko Takamoto",
+              "year": 2015
+            },
+            {
+              "id": "uptown-funk",
+              "title": "Uptown Funk",
+              "artist": "Mark Ronson ft. Bruno Mars",
+              "year": 2015
+            },
+            {
+              "id": "v-bomb",
+              "title": "V-Bomb",
+              "artist": "Dark Wheels",
+              "year": 2015
+            },
+            {
+              "id": "the-wolf",
+              "title": "The Wolf",
+              "artist": "Mumford & Sons",
+              "year": 2015
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "adaptations": [
+    {
+      "id": "tiers",
+      "original": {
+        "pt": "O jogo não organiza o setlist em tiers fixos documentados.",
+        "en": "The game does not organize the setlist in documented fixed tiers."
+      },
+      "adapted": {
+        "pt": "Os tiers seguem a ordem cronológica das músicas.",
+        "en": "The tiers follow the songs' chronological order."
+      }
+    },
+    {
+      "id": "unlock",
+      "original": {
+        "pt": "Progressão por turnês, desafios e metas.",
+        "en": "Progression through tours, challenges and goals."
+      },
+      "adapted": {
+        "pt": "O próximo tier exige concluir todas as músicas do anterior.",
+        "en": "The next tier requires completing every song of the previous one."
+      }
+    },
+    {
+      "id": "rewards",
+      "original": {
+        "pt": "Dinheiro, roupas, personagens e outras recompensas.",
+        "en": "Money, outfits, characters and other rewards."
+      },
+      "adapted": {
+        "pt": "Não reproduzido (o YARG não tem esse tipo de recompensa).",
+        "en": "Not reproduced (YARG has no such rewards)."
+      }
+    },
+    {
+      "id": "venue-size",
+      "original": {
+        "pt": "Cada tier acontece num local.",
+        "en": "Each tier happens at a venue."
+      },
+      "adapted": {
+        "pt": "O tamanho de palco (VenueSize) de cada capítulo foi escolhido pelo Career Studio para acompanhar a progressão.",
+        "en": "Each chapter's venue size (VenueSize) was chosen by Career Studio to follow the progression."
+      }
+    }
+  ],
+  "unverified": [
+    {
+      "pt": "A estrutura de carreira do jogo não foi reproduzida: não há divisão em tiers documentada nas fontes usadas.",
+      "en": "The game's career structure was not reproduced: no tier split is documented in the sources used."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/List_of_songs_in_Rock_Band_4",
+      "title": "List of songs in Rock Band 4 (Wikipedia)",
+      "accessed": "2026-12-12"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Rock_Band_4",
+      "title": "Rock Band 4 (Wikipedia)",
+      "accessed": "2026-12-12"
+    }
+  ]
+}

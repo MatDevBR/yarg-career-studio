@@ -1,0 +1,528 @@
+{
+  "$schema": "../../schema/game-career.schema.json",
+  "format": "ycs-game-career",
+  "formatVersion": 1,
+  "kind": "game-recreation",
+  "id": "guitar-hero-2005",
+  "revision": 1,
+  "unofficial": true,
+  "game": {
+    "title": "Guitar Hero",
+    "shortTitle": "GH1",
+    "year": 2005,
+    "developer": "Harmonix",
+    "platforms": [
+      "PlayStation 2"
+    ],
+    "platformReference": "Carreira de guitarra do PlayStation 2: 30 músicas em 6 tiers, mais 17 bônus da loja.",
+    "description": {
+      "pt": "A carreira de guitarra do primeiro Guitar Hero: 6 tiers de 5 músicas, de \"Opening Licks\" a \"Face Melters\", e as 17 músicas bônus.",
+      "en": "The guitar career of the first Guitar Hero: 6 tiers of 5 songs, from \"Opening Licks\" to \"Face Melters\", and the 17 bonus songs."
+    },
+    "franchise": "guitar-hero"
+  },
+  "art": {
+    "accent": "#e4002b",
+    "coverHint": "Capa do jogo (importe uma imagem sua; o Career Studio não distribui capas)."
+  },
+  "careers": [
+    {
+      "id": "career",
+      "label": {
+        "pt": "Carreira (guitarra)",
+        "en": "Career (guitar)"
+      },
+      "instrument": "guitar",
+      "platforms": [
+        "PlayStation 2"
+      ],
+      "unlock": "songs",
+      "structure": "original",
+      "tiers": [
+        {
+          "id": "t1",
+          "name": "Opening Licks",
+          "venueSize": "Starter",
+          "isBonus": false,
+          "requirement": {
+            "kind": "start"
+          },
+          "songs": [
+            {
+              "id": "i-love-rock-n-roll",
+              "title": "I Love Rock 'n Roll",
+              "artist": "Joan Jett & the Blackhearts",
+              "version": "cover (WaveGroup Sound)",
+              "year": 1982
+            },
+            {
+              "id": "i-wanna-be-sedated",
+              "title": "I Wanna Be Sedated",
+              "artist": "Ramones",
+              "version": "cover (WaveGroup Sound)",
+              "year": 1978
+            },
+            {
+              "id": "thunder-kiss-65",
+              "title": "Thunder Kiss '65",
+              "artist": "White Zombie",
+              "version": "cover (WaveGroup Sound)",
+              "year": 1992
+            },
+            {
+              "id": "smoke-on-the-water",
+              "title": "Smoke on the Water",
+              "artist": "Deep Purple",
+              "version": "cover (WaveGroup Sound)",
+              "year": 1972
+            },
+            {
+              "id": "infected",
+              "title": "Infected",
+              "artist": "Bad Religion",
+              "version": "cover (WaveGroup Sound)",
+              "year": 1994
+            }
+          ]
+        },
+        {
+          "id": "t2",
+          "name": "Axe-Grinders",
+          "venueSize": "Starter",
+          "isBonus": false,
+          "requirement": {
+            "kind": "previous-tier",
+            "complete": "all"
+          },
+          "songs": [
+            {
+              "id": "iron-man",
+              "title": "Iron Man",
+              "artist": "Black Sabbath",
+              "version": "cover (WaveGroup Sound)",
+              "year": 1970
+            },
+            {
+              "id": "more-than-a-feeling",
+              "title": "More Than a Feeling",
+              "artist": "Boston",
+              "version": "cover (WaveGroup Sound)",
+              "year": 1976
+            },
+            {
+              "id": "you-ve-got-another-thing-comin",
+              "title": "You've Got Another Thing Comin'",
+              "artist": "Judas Priest",
+              "version": "cover (WaveGroup Sound)",
+              "year": 1982
+            },
+            {
+              "id": "take-me-out",
+              "title": "Take Me Out",
+              "artist": "Franz Ferdinand",
+              "version": "cover (WaveGroup Sound)",
+              "year": 2004
+            },
+            {
+              "id": "sharp-dressed-man",
+              "title": "Sharp Dressed Man",
+              "artist": "ZZ Top",
+              "version": "cover (WaveGroup Sound)",
+              "year": 1983
+            }
+          ]
+        },
+        {
+          "id": "t3",
+          "name": "Thrash and Burn",
+          "venueSize": "Small",
+          "isBonus": false,
+          "requirement": {
+            "kind": "previous-tier",
+            "complete": "all"
+          },
+          "songs": [
+            {
+              "id": "killer-queen",
+              "title": "Killer Queen",
+              "artist": "Queen",
+              "version": "cover (WaveGroup Sound)",
+              "year": 1974
+            },
+            {
+              "id": "hey-you",
+              "title": "Hey You",
+              "artist": "The Exies",
+              "version": "cover (WaveGroup Sound)",
+              "year": 2004
+            },
+            {
+              "id": "stellar",
+              "title": "Stellar",
+              "artist": "Incubus",
+              "version": "cover (WaveGroup Sound)",
+              "year": 1999
+            },
+            {
+              "id": "heart-full-of-black",
+              "title": "Heart Full of Black",
+              "artist": "Burning Brides",
+              "version": "cover (WaveGroup Sound)",
+              "year": 2004
+            },
+            {
+              "id": "symphony-of-destruction",
+              "title": "Symphony of Destruction",
+              "artist": "Megadeth",
+              "version": "cover (WaveGroup Sound)",
+              "year": 1992
+            }
+          ]
+        },
+        {
+          "id": "t4",
+          "name": "Return of the Shred",
+          "venueSize": "Medium",
+          "isBonus": false,
+          "requirement": {
+            "kind": "previous-tier",
+            "complete": "all"
+          },
+          "songs": [
+            {
+              "id": "ziggy-stardust",
+              "title": "Ziggy Stardust",
+              "artist": "David Bowie",
+              "version": "cover (WaveGroup Sound)",
+              "year": 1972
+            },
+            {
+              "id": "fat-lip",
+              "title": "Fat Lip",
+              "artist": "Sum 41",
+              "version": "cover (WaveGroup Sound)",
+              "year": 2001
+            },
+            {
+              "id": "cochise",
+              "title": "Cochise",
+              "artist": "Audioslave",
+              "version": "cover (WaveGroup Sound)",
+              "year": 2002
+            },
+            {
+              "id": "take-it-off",
+              "title": "Take it Off",
+              "artist": "The Donnas",
+              "version": "cover (WaveGroup Sound)",
+              "year": 2002
+            },
+            {
+              "id": "unsung",
+              "title": "Unsung",
+              "artist": "Helmet",
+              "version": "cover (WaveGroup Sound)",
+              "year": 1992
+            }
+          ]
+        },
+        {
+          "id": "t5",
+          "name": "Fret-Burners",
+          "venueSize": "Large",
+          "isBonus": false,
+          "requirement": {
+            "kind": "previous-tier",
+            "complete": "all"
+          },
+          "songs": [
+            {
+              "id": "spanish-castle-magic",
+              "title": "Spanish Castle Magic",
+              "artist": "The Jimi Hendrix Experience",
+              "version": "cover (WaveGroup Sound)",
+              "year": 1967
+            },
+            {
+              "id": "higher-ground",
+              "title": "Higher Ground",
+              "artist": "Red Hot Chili Peppers",
+              "version": "cover (WaveGroup Sound)",
+              "year": 1989
+            },
+            {
+              "id": "no-one-knows",
+              "title": "No One Knows",
+              "artist": "Queens of the Stone Age",
+              "version": "cover (WaveGroup Sound)",
+              "year": 2002
+            },
+            {
+              "id": "ace-of-spades",
+              "title": "Ace of Spades",
+              "artist": "Motörhead",
+              "version": "cover (WaveGroup Sound)",
+              "year": 1980
+            },
+            {
+              "id": "crossroads",
+              "title": "Crossroads",
+              "artist": "Cream",
+              "version": "cover (WaveGroup Sound)",
+              "year": 1968
+            }
+          ]
+        },
+        {
+          "id": "t6",
+          "name": "Face Melters",
+          "venueSize": "Epic",
+          "isBonus": false,
+          "requirement": {
+            "kind": "previous-tier",
+            "complete": "all"
+          },
+          "songs": [
+            {
+              "id": "godzilla",
+              "title": "Godzilla",
+              "artist": "Blue Öyster Cult",
+              "version": "cover (WaveGroup Sound)",
+              "year": 1977
+            },
+            {
+              "id": "texas-flood",
+              "title": "Texas Flood",
+              "artist": "Stevie Ray Vaughan",
+              "version": "cover (WaveGroup Sound)",
+              "year": 1983
+            },
+            {
+              "id": "frankenstein",
+              "title": "Frankenstein",
+              "artist": "The Edgar Winter Group",
+              "version": "cover (WaveGroup Sound)",
+              "year": 1972
+            },
+            {
+              "id": "cowboys-from-hell",
+              "title": "Cowboys from Hell",
+              "artist": "Pantera",
+              "version": "cover (WaveGroup Sound)",
+              "year": 1990
+            },
+            {
+              "id": "bark-at-the-moon",
+              "title": "Bark at the Moon",
+              "artist": "Ozzy Osbourne",
+              "version": "cover (WaveGroup Sound)",
+              "year": 1983
+            }
+          ]
+        },
+        {
+          "id": "bonus",
+          "name": "Bonus Songs",
+          "venueSize": "NotSpecified",
+          "isBonus": true,
+          "requirement": {
+            "kind": "start"
+          },
+          "songs": [
+            {
+              "id": "all-of-this",
+              "title": "All of This",
+              "artist": "Shaimus",
+              "year": 2005,
+              "role": "bonus"
+            },
+            {
+              "id": "behind-the-mask",
+              "title": "Behind the Mask",
+              "artist": "Anarchy Club",
+              "year": 2005,
+              "role": "bonus"
+            },
+            {
+              "id": "the-breaking-wheel",
+              "title": "The Breaking Wheel",
+              "artist": "Artillery",
+              "year": 2005,
+              "role": "bonus"
+            },
+            {
+              "id": "callout",
+              "title": "Callout",
+              "artist": "The Acro-Brats",
+              "year": 2005,
+              "role": "bonus"
+            },
+            {
+              "id": "cavemen-rejoice",
+              "title": "Cavemen Rejoice",
+              "artist": "The Bags",
+              "year": 2005,
+              "role": "bonus"
+            },
+            {
+              "id": "cheat-on-the-church",
+              "title": "Cheat on the Church",
+              "artist": "Graveyard BBQ",
+              "year": 2005,
+              "role": "bonus"
+            },
+            {
+              "id": "decontrol",
+              "title": "Decontrol",
+              "artist": "Drist",
+              "year": 2005,
+              "role": "bonus"
+            },
+            {
+              "id": "eureka-i-ve-found-love",
+              "title": "Eureka, I've Found Love",
+              "artist": "The Upper Crust",
+              "year": 2000,
+              "role": "bonus"
+            },
+            {
+              "id": "even-rats",
+              "title": "Even Rats",
+              "artist": "The Slip",
+              "year": 2005,
+              "role": "bonus"
+            },
+            {
+              "id": "farewell-myth",
+              "title": "Farewell Myth",
+              "artist": "Made in Mexico",
+              "year": 2005,
+              "role": "bonus"
+            },
+            {
+              "id": "fire-it-up",
+              "title": "Fire it Up",
+              "artist": "Black Label Society",
+              "year": 2005,
+              "role": "bonus"
+            },
+            {
+              "id": "fly-on-the-wall",
+              "title": "Fly on the Wall",
+              "artist": "Din",
+              "year": 2005,
+              "role": "bonus"
+            },
+            {
+              "id": "get-ready-2-rokk",
+              "title": "Get Ready 2 Rokk",
+              "artist": "Freezepop",
+              "year": 2000,
+              "role": "bonus"
+            },
+            {
+              "id": "guitar-hero",
+              "title": "Guitar Hero",
+              "artist": "Monkey Steals the Peach",
+              "year": 2005,
+              "role": "bonus"
+            },
+            {
+              "id": "hey",
+              "title": "Hey",
+              "artist": "Honest Bob and the Factory-to-Dealer Incentives",
+              "year": 2004,
+              "role": "bonus"
+            },
+            {
+              "id": "sail-your-ship-by",
+              "title": "Sail Your Ship By",
+              "artist": "Count Zero",
+              "year": 2005,
+              "role": "bonus"
+            },
+            {
+              "id": "story-of-my-love",
+              "title": "Story of My Love",
+              "artist": "The Model Sons",
+              "year": 2005,
+              "role": "bonus"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "adaptations": [
+    {
+      "id": "unlock-rule",
+      "original": {
+        "pt": "Nas dificuldades mais baixas, 3 ou 4 músicas de um tier abrem o próximo; nas mais altas, as 5.",
+        "en": "On lower difficulties, 3 or 4 songs of a tier open the next one; on higher ones, all 5."
+      },
+      "adapted": {
+        "pt": "Exige concluir todas as músicas do tier anterior.",
+        "en": "Requires completing every song of the previous tier."
+      }
+    },
+    {
+      "id": "store",
+      "original": {
+        "pt": "Músicas bônus compradas na loja com o dinheiro ganho na carreira.",
+        "en": "Bonus songs bought in the store with money earned in the career."
+      },
+      "adapted": {
+        "pt": "Capítulo bônus liberado desde o início (o YARG não tem dinheiro nem loja).",
+        "en": "Bonus chapter unlocked from the start (YARG has no money or store)."
+      }
+    },
+    {
+      "id": "covers",
+      "original": {
+        "pt": "Parte das músicas são regravações (covers) feitas para o jogo.",
+        "en": "Some songs are re-recordings (covers) made for the game."
+      },
+      "adapted": {
+        "pt": "A versão aparece como informação. Qualquer chart da música serve, inclusive da gravação original.",
+        "en": "The version is shown for information. Any chart of the song works, including the original recording."
+      }
+    },
+    {
+      "id": "venue-size",
+      "original": {
+        "pt": "Cada tier acontece num local.",
+        "en": "Each tier happens at a venue."
+      },
+      "adapted": {
+        "pt": "O tamanho de palco (VenueSize) de cada capítulo foi escolhido pelo Career Studio para acompanhar a progressão.",
+        "en": "Each chapter's venue size (VenueSize) was chosen by Career Studio to follow the progression."
+      }
+    }
+  ],
+  "unverified": [
+    {
+      "pt": "A ordem dentro de cada tier segue a chave de ordenação da tabela da fonte; não foi conferida no jogo.",
+      "en": "The order within each tier follows the sort key of the source table; it was not checked in the game."
+    },
+    {
+      "pt": "Os nomes dos locais (venues) de cada tier não foram confirmados.",
+      "en": "The venue names of each tier were not confirmed."
+    },
+    {
+      "pt": "A ordem das músicas bônus não foi confirmada (usada a ordem alfabética).",
+      "en": "The order of the bonus songs was not confirmed (alphabetical order is used)."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/List_of_songs_in_Guitar_Hero",
+      "title": "List of songs in Guitar Hero (Wikipedia)",
+      "accessed": "2026-12-12"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Guitar_Hero_(video_game)",
+      "title": "Guitar Hero (video game) (Wikipedia)",
+      "accessed": "2026-12-12"
+    }
+  ]
+}

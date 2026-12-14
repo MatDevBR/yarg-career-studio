@@ -1,0 +1,57 @@
+# Empacotamento para Windows: instalador (NSIS) + executável portátil.
+# O bundle do electron-vite (out/) já contém todas as dependências; nada de node_modules no pacote.
+appId: com.yargcareerstudio.app
+productName: YARG Career Studio
+copyright: Copyright (c) 2026 MatDevBR — MIT (partes LGPL-3.0, ver THIRD-PARTY-NOTICES.md)
+directories:
+  output: release
+  buildResources: build
+files:
+  - out/**/*
+  - package.json
+asar: true
+# Templates do Game Careers (só JSON: títulos, artistas e estrutura; nenhuma música, chart ou capa).
+# O main lê de process.resourcesPath/catalog/games no app instalado.
+extraResources:
+  - from: ../../catalog/games
+    to: catalog/games
+    filter: ['**/*.json']
+  # Licenças: MIT do projeto + LGPL-3.0 dos trechos que reproduzem o YARG (a LGPL pede o texto junto do binário).
+  - from: ../../LICENSE
+    to: licenses/LICENSE
+  - from: ../../THIRD-PARTY-NOTICES.md
+    to: licenses/THIRD-PARTY-NOTICES.md
+  - from: ../../LICENSES
+    to: licenses
+# Mesma versão instalada (node_modules/electron); atualizar junto com o devDependency.
+electronVersion: 45.7.0
+win:
+  icon: build/icon.png
+  target:
+    - target: nsis
+      arch: [x64]
+    - target: portable
+      arch: [x64]
+nsis:
+  oneClick: false
+  perMachine: false
+  allowElevation: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: YARG Career Studio
+  # Os dados (campanhas, biblioteca, chaves) ficam em %APPDATA%\YARG Career Studio e nunca são apagados.
+  deleteAppDataOnUninstall: false
+  license: ../../LICENSE
+  artifactName: YARG-Career-Studio-Setup-${version}.${ext}
+portable:
+  artifactName: YARG-Career-Studio-${version}-portable.${ext}
+# Feed de atualização: releases publicadas num repositório PÚBLICO só de binários (o código pode
+# continuar privado). Gera resources/app-update.yml (lido pelo electron-updater) e latest.yml.
+# A publicação em si é feita pelo workflow de release (gh release create), nunca pelo build:
+# os scripts usam --publish never. Manter igual a apps/desktop/src/shared/update.ts.
+publish:
+  provider: github
+  owner: MatDevBR
+  repo: yarg-career-studio-releases
+  releaseType: release

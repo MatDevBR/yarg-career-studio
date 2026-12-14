@@ -1,0 +1,503 @@
+{
+  "$schema": "../../schema/game-career.schema.json",
+  "format": "ycs-game-career",
+  "formatVersion": 1,
+  "kind": "game-recreation",
+  "id": "gh-aerosmith",
+  "revision": 1,
+  "unofficial": true,
+  "game": {
+    "title": "Guitar Hero: Aerosmith",
+    "shortTitle": "GH Aerosmith",
+    "year": 2008,
+    "developer": "Neversoft",
+    "platforms": [
+      "PlayStation 2",
+      "PlayStation 3",
+      "Wii",
+      "Xbox 360",
+      "Windows",
+      "Mac"
+    ],
+    "platformReference": "Carreira de guitarra: 31 músicas em 6 tiers (igual em todas as plataformas segundo a fonte), mais as músicas da The Vault.",
+    "description": {
+      "pt": "A história do Aerosmith em 6 capítulos, da Nipmuc High School ao Rock and Roll Hall of Fame, com bandas de abertura, encores e a batalha contra Joe Perry.",
+      "en": "Aerosmith's story in 6 chapters, from Nipmuc High School to the Rock and Roll Hall of Fame, with opening acts, encores and the battle against Joe Perry."
+    },
+    "franchise": "guitar-hero"
+  },
+  "art": {
+    "accent": "#b8860b",
+    "coverHint": "Capa do jogo (importe uma imagem sua; o Career Studio não distribui capas)."
+  },
+  "careers": [
+    {
+      "id": "career",
+      "label": {
+        "pt": "Carreira (guitarra)",
+        "en": "Career (guitar)"
+      },
+      "instrument": "guitar",
+      "unlock": "songs",
+      "structure": "original",
+      "tiers": [
+        {
+          "id": "t1",
+          "name": "Getting the Band Together",
+          "venueSize": "Starter",
+          "isBonus": false,
+          "requirement": {
+            "kind": "start"
+          },
+          "venue": "Nipmuc High School",
+          "songs": [
+            {
+              "id": "dream-police",
+              "title": "Dream Police",
+              "artist": "Cheap Trick",
+              "year": 1979
+            },
+            {
+              "id": "all-the-young-dudes",
+              "title": "All the Young Dudes",
+              "artist": "Mott the Hoople",
+              "version": "cover (WaveGroup)",
+              "year": 1972
+            },
+            {
+              "id": "make-it",
+              "title": "Make It",
+              "artist": "Aerosmith",
+              "year": 1973
+            },
+            {
+              "id": "uncle-salty",
+              "title": "Uncle Salty",
+              "artist": "Aerosmith",
+              "year": 1975
+            },
+            {
+              "id": "draw-the-line",
+              "title": "Draw the Line",
+              "artist": "Aerosmith",
+              "year": 1977,
+              "role": "encore"
+            }
+          ]
+        },
+        {
+          "id": "t2",
+          "name": "First Taste of Success",
+          "venueSize": "Starter",
+          "isBonus": false,
+          "requirement": {
+            "kind": "previous-tier",
+            "complete": "all"
+          },
+          "venue": "Max’s Kansas City",
+          "songs": [
+            {
+              "id": "i-hate-myself-for-loving-you",
+              "title": "I Hate Myself for Loving You",
+              "artist": "Joan Jett",
+              "year": 1988
+            },
+            {
+              "id": "all-day-and-all-of-the-night",
+              "title": "All Day and All of the Night",
+              "artist": "The Kinks",
+              "version": "cover (WaveGroup)",
+              "year": 1964
+            },
+            {
+              "id": "no-surprize",
+              "title": "No Surprize",
+              "artist": "Aerosmith",
+              "year": 1979
+            },
+            {
+              "id": "movin-out",
+              "title": "Movin' Out",
+              "artist": "Aerosmith",
+              "year": 1973
+            },
+            {
+              "id": "sweet-emotion",
+              "title": "Sweet Emotion",
+              "artist": "Aerosmith",
+              "year": 1975,
+              "role": "encore"
+            }
+          ]
+        },
+        {
+          "id": "t3",
+          "name": "The Triumphant Return",
+          "venueSize": "Small",
+          "isBonus": false,
+          "requirement": {
+            "kind": "previous-tier",
+            "complete": "all"
+          },
+          "venue": "The Orpheum",
+          "songs": [
+            {
+              "id": "complete-control",
+              "title": "Complete Control",
+              "artist": "The Clash",
+              "year": 1977
+            },
+            {
+              "id": "personality-crisis",
+              "title": "Personality Crisis",
+              "artist": "New York Dolls",
+              "version": "cover (Steve Ouimette)",
+              "year": 1973
+            },
+            {
+              "id": "livin-on-the-edge",
+              "title": "Livin' on the Edge",
+              "artist": "Aerosmith",
+              "year": 1993
+            },
+            {
+              "id": "rag-doll",
+              "title": "Rag Doll",
+              "artist": "Aerosmith",
+              "year": 1987
+            },
+            {
+              "id": "love-in-an-elevator",
+              "title": "Love in an Elevator",
+              "artist": "Aerosmith",
+              "year": 1989,
+              "role": "encore"
+            }
+          ]
+        },
+        {
+          "id": "t4",
+          "name": "International Superstars",
+          "venueSize": "Medium",
+          "isBonus": false,
+          "requirement": {
+            "kind": "previous-tier",
+            "complete": "all"
+          },
+          "venue": "Moscow",
+          "songs": [
+            {
+              "id": "she-sells-sanctuary",
+              "title": "She Sells Sanctuary",
+              "artist": "The Cult",
+              "year": 1985
+            },
+            {
+              "id": "king-of-rock",
+              "title": "King of Rock",
+              "artist": "Run-D.M.C.",
+              "year": 1985
+            },
+            {
+              "id": "nobody-s-fault",
+              "title": "Nobody's Fault",
+              "artist": "Aerosmith",
+              "year": 1976
+            },
+            {
+              "id": "bright-light-fright",
+              "title": "Bright Light Fright",
+              "artist": "Aerosmith",
+              "year": 1977
+            },
+            {
+              "id": "walk-this-way",
+              "title": "Walk This Way",
+              "artist": "Aerosmith featuring Run-D.M.C.",
+              "year": 1986,
+              "role": "encore"
+            }
+          ]
+        },
+        {
+          "id": "t5",
+          "name": "The Great American Band",
+          "venueSize": "Large",
+          "isBonus": false,
+          "requirement": {
+            "kind": "previous-tier",
+            "complete": "all"
+          },
+          "venue": "Half Time Show",
+          "songs": [
+            {
+              "id": "hard-to-handle",
+              "title": "Hard to Handle",
+              "artist": "The Black Crowes",
+              "version": "cover (Steve Ouimette)",
+              "year": 1990
+            },
+            {
+              "id": "always-on-the-run",
+              "title": "Always on the Run",
+              "artist": "Lenny Kravitz and Slash",
+              "year": 1991
+            },
+            {
+              "id": "back-in-the-saddle",
+              "title": "Back in the Saddle",
+              "artist": "Aerosmith",
+              "year": 1976
+            },
+            {
+              "id": "beyond-beautiful",
+              "title": "Beyond Beautiful",
+              "artist": "Aerosmith",
+              "year": 2001
+            },
+            {
+              "id": "dream-on",
+              "title": "Dream On",
+              "artist": "Aerosmith",
+              "year": 1973,
+              "role": "encore"
+            }
+          ]
+        },
+        {
+          "id": "t6",
+          "name": "Rock N Roll Legends",
+          "venueSize": "Epic",
+          "isBonus": false,
+          "requirement": {
+            "kind": "previous-tier",
+            "complete": "all"
+          },
+          "venue": "Rock & Roll Hall of Fame",
+          "songs": [
+            {
+              "id": "cat-scratch-fever",
+              "title": "Cat Scratch Fever",
+              "artist": "Ted Nugent",
+              "year": 1977
+            },
+            {
+              "id": "sex-type-thing",
+              "title": "Sex Type Thing",
+              "artist": "Stone Temple Pilots",
+              "year": 1992
+            },
+            {
+              "id": "guitar-battle-vs-joe-perry",
+              "title": "Guitar Battle vs Joe Perry",
+              "artist": "Joe Perry",
+              "year": 2008,
+              "role": "battle"
+            },
+            {
+              "id": "mama-kin",
+              "title": "Mama Kin",
+              "artist": "Aerosmith",
+              "year": 1973
+            },
+            {
+              "id": "toys-in-the-attic",
+              "title": "Toys in the Attic",
+              "artist": "Aerosmith",
+              "year": 1975
+            },
+            {
+              "id": "train-kept-a-rollin",
+              "title": "Train Kept A-Rollin'",
+              "artist": "Aerosmith",
+              "year": 1974,
+              "role": "encore"
+            }
+          ]
+        },
+        {
+          "id": "bonus",
+          "name": "The Vault",
+          "venueSize": "NotSpecified",
+          "isBonus": true,
+          "requirement": {
+            "kind": "start"
+          },
+          "songs": [
+            {
+              "id": "combination",
+              "title": "Combination",
+              "artist": "Aerosmith",
+              "year": 1976,
+              "role": "bonus"
+            },
+            {
+              "id": "joe-perry-guitar-battle",
+              "title": "Joe Perry Guitar Battle",
+              "artist": "Joe Perry",
+              "year": 2007,
+              "role": "bonus"
+            },
+            {
+              "id": "kings-and-queens",
+              "title": "Kings and Queens",
+              "artist": "Aerosmith",
+              "year": 1977,
+              "role": "bonus"
+            },
+            {
+              "id": "let-the-music-do-the-talking",
+              "title": "Let the Music Do the Talking",
+              "artist": "Aerosmith",
+              "year": 1985,
+              "role": "bonus"
+            },
+            {
+              "id": "mercy",
+              "title": "Mercy",
+              "artist": "Joe Perry",
+              "year": 2005,
+              "role": "bonus"
+            },
+            {
+              "id": "pandora-s-box",
+              "title": "Pandora's Box",
+              "artist": "Aerosmith",
+              "year": 1974,
+              "role": "bonus"
+            },
+            {
+              "id": "pink",
+              "title": "Pink",
+              "artist": "Aerosmith",
+              "year": 1998,
+              "role": "bonus"
+            },
+            {
+              "id": "rats-in-the-cellar",
+              "title": "Rats in the Cellar",
+              "artist": "Aerosmith",
+              "year": 1976,
+              "role": "bonus"
+            },
+            {
+              "id": "shakin-my-cage",
+              "title": "Shakin' My Cage",
+              "artist": "Joe Perry",
+              "year": 2005,
+              "role": "bonus"
+            },
+            {
+              "id": "talk-talkin",
+              "title": "Talk Talkin",
+              "artist": "Joe Perry",
+              "year": 2005,
+              "role": "bonus"
+            },
+            {
+              "id": "walk-this-way-aerosmith",
+              "title": "Walk This Way",
+              "artist": "Aerosmith",
+              "year": 1975,
+              "role": "bonus"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "adaptations": [
+    {
+      "id": "opening-acts",
+      "original": {
+        "pt": "As duas primeiras músicas de cada tier são das bandas de abertura; depois vêm duas do Aerosmith ou de Joe Perry e o encore.",
+        "en": "The first two songs of each tier are by opening acts; then come two by Aerosmith or Joe Perry and the encore."
+      },
+      "adapted": {
+        "pt": "Mantida a ordem. O próximo tier exige concluir todas as músicas do anterior (no jogo, o encore podia ser recusado).",
+        "en": "The order is kept. The next tier requires completing every song of the previous one (in the game, the encore could be declined)."
+      }
+    },
+    {
+      "id": "encores",
+      "original": {
+        "pt": "O encore só aparece depois de tocar as outras músicas do tier.",
+        "en": "The encore only appears after playing the tier's other songs."
+      },
+      "adapted": {
+        "pt": "O encore é a última música do tier, marcada como \"Encore\". O YARG libera todas as músicas do capítulo juntas.",
+        "en": "The encore is the tier's last song, marked \"Encore\". YARG unlocks all of a chapter's songs together."
+      }
+    },
+    {
+      "id": "battles",
+      "original": {
+        "pt": "Batalhas ou duelos de guitarra contra um músico convidado.",
+        "en": "Guitar battles or duels against a guest musician."
+      },
+      "adapted": {
+        "pt": "Cada batalha vira uma música normal do tier (é preciso ter a chart). Sem ataques nem chefe.",
+        "en": "Each battle becomes a normal song of the tier (you need the chart). No attacks or boss."
+      }
+    },
+    {
+      "id": "store",
+      "original": {
+        "pt": "Músicas bônus compradas na The Vault com o dinheiro ganho na carreira.",
+        "en": "Bonus songs bought in The Vault with money earned in the career."
+      },
+      "adapted": {
+        "pt": "Capítulo bônus liberado desde o início (o YARG não tem dinheiro nem loja).",
+        "en": "Bonus chapter unlocked from the start (YARG has no money or store)."
+      }
+    },
+    {
+      "id": "covers",
+      "original": {
+        "pt": "Parte das músicas são regravações (covers) feitas para o jogo.",
+        "en": "Some songs are re-recordings (covers) made for the game."
+      },
+      "adapted": {
+        "pt": "A versão aparece como informação. Qualquer chart da música serve, inclusive da gravação original.",
+        "en": "The version is shown for information. Any chart of the song works, including the original recording."
+      }
+    },
+    {
+      "id": "venue-size",
+      "original": {
+        "pt": "Cada tier acontece num local.",
+        "en": "Each tier happens at a venue."
+      },
+      "adapted": {
+        "pt": "O tamanho de palco (VenueSize) de cada capítulo foi escolhido pelo Career Studio para acompanhar a progressão.",
+        "en": "Each chapter's venue size (VenueSize) was chosen by Career Studio to follow the progression."
+      }
+    }
+  ],
+  "unverified": [
+    {
+      "pt": "A ordem dentro de cada tier segue a chave de ordenação da tabela da fonte; não foi conferida no jogo.",
+      "en": "The order within each tier follows the sort key of the source table; it was not checked in the game."
+    },
+    {
+      "pt": "A fonte diz que são 10 músicas na The Vault, mas a tabela lista 11 (inclui a música da batalha de Joe Perry); as 11 foram mantidas.",
+      "en": "The source says The Vault has 10 songs, but the table lists 11 (including the Joe Perry battle song); all 11 are kept."
+    },
+    {
+      "pt": "A ordem das músicas bônus não foi confirmada (usada a ordem alfabética).",
+      "en": "The order of the bonus songs was not confirmed (alphabetical order is used)."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/List_of_songs_in_Guitar_Hero:_Aerosmith",
+      "title": "List of songs in Guitar Hero: Aerosmith (Wikipedia)",
+      "accessed": "2026-12-12"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Guitar_Hero:_Aerosmith",
+      "title": "Guitar Hero: Aerosmith (Wikipedia)",
+      "accessed": "2026-12-12"
+    }
+  ]
+}

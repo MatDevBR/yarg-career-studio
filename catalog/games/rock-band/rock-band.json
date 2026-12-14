@@ -1,0 +1,647 @@
+{
+  "$schema": "../../schema/game-career.schema.json",
+  "format": "ycs-game-career",
+  "formatVersion": 1,
+  "kind": "game-recreation",
+  "id": "rock-band",
+  "revision": 1,
+  "unofficial": true,
+  "game": {
+    "title": "Rock Band",
+    "shortTitle": "Rock Band",
+    "franchise": "rock-band",
+    "year": 2007,
+    "developer": "Harmonix",
+    "platforms": [
+      "Xbox 360",
+      "PlayStation 3",
+      "PlayStation 2",
+      "Wii"
+    ],
+    "platformReference": "Setlist do disco norte-americano de Xbox 360/PS3: 45 músicas principais e 13 bônus (Wii e a versão europeia têm músicas extras, não incluídas).",
+    "description": {
+      "pt": "As 58 músicas do primeiro Rock Band numa carreira de 9 tiers. A divisão original em tiers não está documentada nas fontes abertas: aqui os tiers seguem a ordem cronológica das músicas.",
+      "en": "The 58 songs of the first Rock Band in a 9-tier career. The original tier split is not documented in open sources: here the tiers follow the songs' chronological order."
+    }
+  },
+  "art": {
+    "accent": "#1f6feb",
+    "coverHint": "Capa do jogo (importe uma imagem sua; o Career Studio não distribui capas)."
+  },
+  "careers": [
+    {
+      "id": "chronological",
+      "label": {
+        "pt": "Carreira (tiers cronológicos)",
+        "en": "Career (chronological tiers)"
+      },
+      "instrument": null,
+      "platforms": [
+        "Xbox 360",
+        "PlayStation 3"
+      ],
+      "unlock": "songs",
+      "structure": "adapted",
+      "note": {
+        "pt": "Estrutura criada pelo Career Studio: 9 tiers de 5 músicas, como no jogo, mas agrupadas pelo ano de lançamento.",
+        "en": "Structure created by Career Studio: 9 tiers of 5 songs, as in the game, but grouped by release year."
+      },
+      "tiers": [
+        {
+          "id": "t1",
+          "name": "Tier 1: 1969–1972",
+          "venueSize": "Starter",
+          "isBonus": false,
+          "requirement": {
+            "kind": "start"
+          },
+          "songs": [
+            {
+              "id": "gimme-shelter",
+              "title": "Gimme Shelter",
+              "artist": "The Rolling Stones",
+              "year": 1969
+            },
+            {
+              "id": "mississippi-queen",
+              "title": "Mississippi Queen",
+              "artist": "Mountain",
+              "year": 1970,
+              "version": "cover (regravação da WaveGroup Sound)"
+            },
+            {
+              "id": "paranoid",
+              "title": "Paranoid",
+              "artist": "Black Sabbath",
+              "year": 1970,
+              "version": "cover (regravação da WaveGroup Sound)"
+            },
+            {
+              "id": "won-t-get-fooled-again",
+              "title": "Won't Get Fooled Again",
+              "artist": "The Who",
+              "year": 1971
+            },
+            {
+              "id": "highway-star",
+              "title": "Highway Star",
+              "artist": "Deep Purple",
+              "year": 1972
+            }
+          ]
+        },
+        {
+          "id": "t2",
+          "name": "Tier 2: 1972–1976",
+          "venueSize": "Starter",
+          "isBonus": false,
+          "requirement": {
+            "kind": "previous-tier",
+            "complete": "all"
+          },
+          "songs": [
+            {
+              "id": "suffragette-city",
+              "title": "Suffragette City",
+              "artist": "David Bowie",
+              "year": 1972
+            },
+            {
+              "id": "ballroom-blitz",
+              "title": "Ballroom Blitz",
+              "artist": "Sweet",
+              "year": 1973,
+              "version": "cover (regravação da WaveGroup Sound)",
+              "aliases": {
+                "artists": [
+                  "The Sweet"
+                ]
+              }
+            },
+            {
+              "id": "train-kept-a-rollin",
+              "title": "Train Kept A-Rollin'",
+              "artist": "Aerosmith",
+              "year": 1974,
+              "version": "cover (regravação da WaveGroup Sound)"
+            },
+            {
+              "id": "green-grass-and-high-tides",
+              "title": "Green Grass and High Tides",
+              "artist": "The Outlaws",
+              "year": 1975,
+              "version": "cover (regravação da WaveGroup Sound)"
+            },
+            {
+              "id": "blitzkrieg-bop",
+              "title": "Blitzkrieg Bop",
+              "artist": "Ramones",
+              "year": 1976,
+              "aliases": {
+                "artists": [
+                  "The Ramones"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "t3",
+          "name": "Tier 3: 1976–1979",
+          "venueSize": "Small",
+          "isBonus": false,
+          "requirement": {
+            "kind": "previous-tier",
+            "complete": "all"
+          },
+          "songs": [
+            {
+              "id": "detroit-rock-city",
+              "title": "Detroit Rock City",
+              "artist": "Kiss",
+              "year": 1976,
+              "aliases": {
+                "artists": [
+                  "KISS"
+                ]
+              }
+            },
+            {
+              "id": "don-t-fear-the-reaper",
+              "title": "(Don't Fear) The Reaper",
+              "artist": "Blue Öyster Cult",
+              "year": 1976
+            },
+            {
+              "id": "foreplay-long-time",
+              "title": "Foreplay/Long Time",
+              "artist": "Boston",
+              "year": 1977
+            },
+            {
+              "id": "next-to-you",
+              "title": "Next to You",
+              "artist": "The Police",
+              "year": 1978
+            },
+            {
+              "id": "flirtin-with-disaster",
+              "title": "Flirtin' with Disaster",
+              "artist": "Molly Hatchet",
+              "year": 1979
+            }
+          ]
+        },
+        {
+          "id": "t4",
+          "name": "Tier 4: 1981–1988",
+          "venueSize": "Small",
+          "isBonus": false,
+          "requirement": {
+            "kind": "previous-tier",
+            "complete": "all"
+          },
+          "songs": [
+            {
+              "id": "tom-sawyer",
+              "title": "Tom Sawyer",
+              "artist": "Rush",
+              "year": 1981,
+              "version": "cover (regravação da WaveGroup Sound)"
+            },
+            {
+              "id": "run-to-the-hills",
+              "title": "Run to the Hills",
+              "artist": "Iron Maiden",
+              "year": 1982,
+              "version": "cover (regravação da WaveGroup Sound)"
+            },
+            {
+              "id": "should-i-stay-or-should-i-go",
+              "title": "Should I Stay or Should I Go",
+              "artist": "The Clash",
+              "year": 1982
+            },
+            {
+              "id": "wanted-dead-or-alive",
+              "title": "Wanted Dead or Alive",
+              "artist": "Bon Jovi",
+              "year": 1986
+            },
+            {
+              "id": "orange-crush",
+              "title": "Orange Crush",
+              "artist": "R.E.M.",
+              "year": 1988
+            }
+          ]
+        },
+        {
+          "id": "t5",
+          "name": "Tier 5: 1989–1992",
+          "venueSize": "Medium",
+          "isBonus": false,
+          "requirement": {
+            "kind": "previous-tier",
+            "complete": "all"
+          },
+          "songs": [
+            {
+              "id": "epic",
+              "title": "Epic",
+              "artist": "Faith No More",
+              "year": 1989
+            },
+            {
+              "id": "wave-of-mutilation",
+              "title": "Wave of Mutilation",
+              "artist": "Pixies",
+              "year": 1989
+            },
+            {
+              "id": "enter-sandman",
+              "title": "Enter Sandman",
+              "artist": "Metallica",
+              "year": 1991
+            },
+            {
+              "id": "in-bloom",
+              "title": "In Bloom",
+              "artist": "Nirvana",
+              "year": 1991
+            },
+            {
+              "id": "creep",
+              "title": "Creep",
+              "artist": "Radiohead",
+              "year": 1992
+            }
+          ]
+        },
+        {
+          "id": "t6",
+          "name": "Tier 6: 1993–1994",
+          "venueSize": "Medium",
+          "isBonus": false,
+          "requirement": {
+            "kind": "previous-tier",
+            "complete": "all"
+          },
+          "songs": [
+            {
+              "id": "cherub-rock",
+              "title": "Cherub Rock",
+              "artist": "Smashing Pumpkins",
+              "year": 1993,
+              "aliases": {
+                "artists": [
+                  "The Smashing Pumpkins"
+                ]
+              }
+            },
+            {
+              "id": "black-hole-sun",
+              "title": "Black Hole Sun",
+              "artist": "Soundgarden",
+              "year": 1994
+            },
+            {
+              "id": "sabotage",
+              "title": "Sabotage",
+              "artist": "Beastie Boys",
+              "year": 1994
+            },
+            {
+              "id": "say-it-ain-t-so",
+              "title": "Say It Ain't So",
+              "artist": "Weezer",
+              "year": 1994
+            },
+            {
+              "id": "vasoline",
+              "title": "Vasoline",
+              "artist": "Stone Temple Pilots",
+              "year": 1994
+            }
+          ]
+        },
+        {
+          "id": "t7",
+          "name": "Tier 7: 1998–2002",
+          "venueSize": "Large",
+          "isBonus": false,
+          "requirement": {
+            "kind": "previous-tier",
+            "complete": "all"
+          },
+          "songs": [
+            {
+              "id": "celebrity-skin",
+              "title": "Celebrity Skin",
+              "artist": "Hole",
+              "year": 1998
+            },
+            {
+              "id": "i-think-i-m-paranoid",
+              "title": "I Think I'm Paranoid",
+              "artist": "Garbage",
+              "year": 1998
+            },
+            {
+              "id": "learn-to-fly",
+              "title": "Learn to Fly",
+              "artist": "Foo Fighters",
+              "year": 1999
+            },
+            {
+              "id": "main-offender",
+              "title": "Main Offender",
+              "artist": "The Hives",
+              "year": 2000
+            },
+            {
+              "id": "go-with-the-flow",
+              "title": "Go with the Flow",
+              "artist": "Queens of the Stone Age",
+              "year": 2002
+            }
+          ]
+        },
+        {
+          "id": "t8",
+          "name": "Tier 8: 2003",
+          "venueSize": "Large",
+          "isBonus": false,
+          "requirement": {
+            "kind": "previous-tier",
+            "complete": "all"
+          },
+          "songs": [
+            {
+              "id": "are-you-gonna-be-my-girl",
+              "title": "Are You Gonna Be My Girl",
+              "artist": "Jet",
+              "year": 2003
+            },
+            {
+              "id": "dead-on-arrival",
+              "title": "Dead on Arrival",
+              "artist": "Fall Out Boy",
+              "year": 2003
+            },
+            {
+              "id": "electric-version",
+              "title": "Electric Version",
+              "artist": "The New Pornographers",
+              "year": 2003
+            },
+            {
+              "id": "maps",
+              "title": "Maps",
+              "artist": "Yeah Yeah Yeahs",
+              "year": 2003
+            },
+            {
+              "id": "reptilia",
+              "title": "Reptilia",
+              "artist": "The Strokes",
+              "year": 2003
+            }
+          ]
+        },
+        {
+          "id": "t9",
+          "name": "Tier 9: 2005–2006",
+          "venueSize": "Epic",
+          "isBonus": false,
+          "requirement": {
+            "kind": "previous-tier",
+            "complete": "all"
+          },
+          "songs": [
+            {
+              "id": "the-hand-that-feeds",
+              "title": "The Hand That Feeds",
+              "artist": "Nine Inch Nails",
+              "year": 2005
+            },
+            {
+              "id": "here-it-goes-again",
+              "title": "Here It Goes Again",
+              "artist": "OK Go",
+              "year": 2005
+            },
+            {
+              "id": "welcome-home",
+              "title": "Welcome Home",
+              "artist": "Coheed and Cambria",
+              "year": 2005
+            },
+            {
+              "id": "dani-california",
+              "title": "Dani California",
+              "artist": "Red Hot Chili Peppers",
+              "year": 2006
+            },
+            {
+              "id": "when-you-were-young",
+              "title": "When You Were Young",
+              "artist": "The Killers",
+              "year": 2006
+            }
+          ]
+        },
+        {
+          "id": "bonus",
+          "name": "Bonus Songs",
+          "venueSize": "NotSpecified",
+          "isBonus": true,
+          "requirement": {
+            "kind": "start"
+          },
+          "songs": [
+            {
+              "id": "29-fingers",
+              "title": "29 Fingers",
+              "artist": "The Konks",
+              "year": 2005,
+              "role": "bonus"
+            },
+            {
+              "id": "blood-doll",
+              "title": "Blood Doll",
+              "artist": "Anarchy Club",
+              "year": 2007,
+              "role": "bonus"
+            },
+            {
+              "id": "brainpower",
+              "title": "Brainpower",
+              "artist": "Freezepop",
+              "year": 2007,
+              "role": "bonus"
+            },
+            {
+              "id": "can-t-let-go",
+              "title": "Can't Let Go",
+              "artist": "Death of the Cool",
+              "year": 2007,
+              "role": "bonus"
+            },
+            {
+              "id": "day-late-dollar-short",
+              "title": "Day Late, Dollar Short",
+              "artist": "The Acro-Brats",
+              "year": 2006,
+              "role": "bonus"
+            },
+            {
+              "id": "i-get-by",
+              "title": "I Get By",
+              "artist": "Honest Bob and the Factory to Dealer Incentives",
+              "year": 2007,
+              "role": "bonus"
+            },
+            {
+              "id": "i-m-so-sick",
+              "title": "I'm So Sick",
+              "artist": "Flyleaf",
+              "year": 2005,
+              "role": "bonus"
+            },
+            {
+              "id": "nightmare",
+              "title": "Nightmare",
+              "artist": "Crooked X",
+              "year": 2008,
+              "role": "bonus"
+            },
+            {
+              "id": "outside",
+              "title": "Outside",
+              "artist": "Tribe",
+              "year": 1989,
+              "role": "bonus"
+            },
+            {
+              "id": "pleasure-pleasure",
+              "title": "Pleasure (Pleasure)",
+              "artist": "Bang Camaro",
+              "year": 2007,
+              "role": "bonus"
+            },
+            {
+              "id": "seven",
+              "title": "Seven",
+              "artist": "Vagiant",
+              "year": 2007,
+              "role": "bonus"
+            },
+            {
+              "id": "time-we-had",
+              "title": "Time We Had",
+              "artist": "Mother Hips",
+              "year": 2007,
+              "aliases": {
+                "artists": [
+                  "The Mother Hips"
+                ]
+              },
+              "role": "bonus"
+            },
+            {
+              "id": "timmy-and-the-lords-of-the-underworld",
+              "title": "Timmy and the Lords of the Underworld",
+              "artist": "Timmy and the Lords of the Underworld",
+              "year": 2000,
+              "role": "bonus"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "adaptations": [
+    {
+      "id": "tiers",
+      "original": {
+        "pt": "No Solo Tour, cada instrumento tem a sua ordem de músicas, por dificuldade, em 9 tiers.",
+        "en": "In Solo Tour, each instrument has its own song order, by difficulty, in 9 tiers."
+      },
+      "adapted": {
+        "pt": "Como essa divisão não está documentada nas fontes abertas, os 9 tiers seguem a ordem cronológica das músicas (5 por tier).",
+        "en": "Since that split is not documented in open sources, the 9 tiers follow the songs' chronological order (5 per tier)."
+      }
+    },
+    {
+      "id": "unlock",
+      "original": {
+        "pt": "Cada música de um tier precisa ser concluída para passar ao próximo.",
+        "en": "Every song in a tier must be completed to move on to the next."
+      },
+      "adapted": {
+        "pt": "Mantido: o próximo tier exige concluir todas as músicas do anterior.",
+        "en": "Kept: the next tier requires completing every song of the previous one."
+      }
+    },
+    {
+      "id": "world-tour",
+      "original": {
+        "pt": "Band World Tour com cidades, fãs, dinheiro e veículos.",
+        "en": "Band World Tour with cities, fans, money and vehicles."
+      },
+      "adapted": {
+        "pt": "Não reproduzido (o YARG não tem fãs, dinheiro nem mapa).",
+        "en": "Not reproduced (YARG has no fans, money or map)."
+      }
+    },
+    {
+      "id": "bonus",
+      "original": {
+        "pt": "Músicas bônus no disco.",
+        "en": "Bonus songs on the disc."
+      },
+      "adapted": {
+        "pt": "Capítulo bônus liberado desde o início.",
+        "en": "Bonus chapter unlocked from the start."
+      }
+    },
+    {
+      "id": "venue-size",
+      "original": {
+        "pt": "Cada show acontece num local.",
+        "en": "Each show happens at a venue."
+      },
+      "adapted": {
+        "pt": "O tamanho de palco (VenueSize) de cada capítulo foi escolhido pelo Career Studio.",
+        "en": "Each chapter's venue size (VenueSize) was chosen by Career Studio."
+      }
+    }
+  ],
+  "unverified": [
+    {
+      "pt": "Os nomes dos tiers e as músicas de cada tier, por instrumento, não foram confirmados em fonte aberta.",
+      "en": "Tier names and each tier's songs, per instrument, were not confirmed in an open source."
+    },
+    {
+      "pt": "Como as músicas bônus são liberadas no jogo não foi confirmado.",
+      "en": "How bonus songs are unlocked in the game was not confirmed."
+    },
+    {
+      "pt": "As músicas extras do Wii e da versão europeia não foram incluídas.",
+      "en": "The extra songs of the Wii and European versions are not included."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/List_of_songs_in_Rock_Band",
+      "title": "List of songs in Rock Band (Wikipedia)",
+      "accessed": "2026-12-12"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Rock_Band_(video_game)",
+      "title": "Rock Band (video game) (Wikipedia)",
+      "accessed": "2026-12-12"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "@ycs/services",
+  "private": true,
+  "version": "0.5.0-alpha.2",
+  "type": "module",
+  "main": "src/index.ts",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.20.0",
+    "@google/genai": "^3.9.0",
+    "openai": "^7.73.0"
+  }
+}

@@ -1,0 +1,1244 @@
+{
+  "$schema": "../../schema/game-career.schema.json",
+  "format": "ycs-game-career",
+  "formatVersion": 1,
+  "kind": "game-recreation",
+  "id": "guitar-hero-5",
+  "revision": 2,
+  "unofficial": true,
+  "game": {
+    "title": "Guitar Hero 5",
+    "shortTitle": "GH5",
+    "year": 2009,
+    "developer": "Neversoft",
+    "platforms": [
+      "PlayStation 2",
+      "PlayStation 3",
+      "Wii",
+      "Xbox 360"
+    ],
+    "platformReference": "Setlist do disco: 85 músicas em 14 locais. A ordem é a mesma para qualquer instrumento ou banda.",
+    "description": {
+      "pt": "A carreira por locais do The 13th Rail ao Hypersphere. Abra cada local juntando estrelas, com qualquer instrumento ou banda.",
+      "en": "The venue career from The 13th Rail to Hypersphere. Open each venue by collecting stars, with any instrument or band."
+    },
+    "franchise": "guitar-hero"
+  },
+  "art": {
+    "accent": "#7d3cff",
+    "coverHint": "Capa do jogo (importe uma imagem sua; o Career Studio não distribui capas)."
+  },
+  "careers": [
+    {
+      "id": "career",
+      "label": {
+        "pt": "Carreira",
+        "en": "Career"
+      },
+      "instrument": null,
+      "unlock": "stars",
+      "structure": "original",
+      "tiers": [
+        {
+          "id": "t1",
+          "name": "The 13th Rail",
+          "venueSize": "Starter",
+          "isBonus": false,
+          "requirement": {
+            "kind": "start"
+          },
+          "songs": [
+            {
+              "id": "song-2",
+              "title": "Song 2",
+              "artist": "Blur",
+              "year": 1997
+            },
+            {
+              "id": "they-say",
+              "title": "They Say",
+              "artist": "Scars on Broadway",
+              "year": 2008
+            },
+            {
+              "id": "gamma-ray",
+              "title": "Gamma Ray",
+              "artist": "Beck",
+              "year": 2008
+            },
+            {
+              "id": "in-my-place",
+              "title": "In My Place",
+              "artist": "Coldplay",
+              "year": 2002
+            },
+            {
+              "id": "feel-good-inc",
+              "title": "Feel Good Inc.",
+              "artist": "Gorillaz",
+              "year": 2005
+            },
+            {
+              "id": "all-along-the-watchtower",
+              "title": "All Along the Watchtower",
+              "artist": "Bob Dylan",
+              "year": 1967
+            },
+            {
+              "id": "sympathy-for-the-devil",
+              "title": "Sympathy for the Devil",
+              "artist": "The Rolling Stones",
+              "year": 1968
+            }
+          ]
+        },
+        {
+          "id": "t2",
+          "name": "Club Boson",
+          "venueSize": "Starter",
+          "isBonus": false,
+          "requirement": {
+            "kind": "stars-per-song",
+            "value": 3
+          },
+          "songs": [
+            {
+              "id": "steady-as-she-goes",
+              "title": "Steady, As She Goes",
+              "artist": "The Raconteurs",
+              "year": 2006
+            },
+            {
+              "id": "blue-day",
+              "title": "Blue Day",
+              "artist": "Darker My Love",
+              "year": 2008
+            },
+            {
+              "id": "gratitude",
+              "title": "Gratitude",
+              "artist": "Beastie Boys",
+              "year": 1992
+            },
+            {
+              "id": "sowing-season-yeah",
+              "title": "Sowing Season (Yeah)",
+              "artist": "Brand New",
+              "year": 2006
+            },
+            {
+              "id": "only-happy-when-it-rains",
+              "title": "Only Happy When It Rains",
+              "artist": "Garbage",
+              "year": 1995
+            },
+            {
+              "id": "blue-orchid",
+              "title": "Blue Orchid",
+              "artist": "The White Stripes",
+              "year": 2005
+            },
+            {
+              "id": "hurts-so-good",
+              "title": "Hurts So Good",
+              "artist": "John Mellencamp",
+              "year": 1982
+            }
+          ]
+        },
+        {
+          "id": "t3",
+          "name": "Sideshow",
+          "venueSize": "Starter",
+          "isBonus": false,
+          "requirement": {
+            "kind": "stars-per-song",
+            "value": 3
+          },
+          "songs": [
+            {
+              "id": "play-that-funky-music",
+              "title": "Play That Funky Music",
+              "artist": "Wild Cherry",
+              "year": 1976
+            },
+            {
+              "id": "fame",
+              "title": "Fame",
+              "artist": "David Bowie",
+              "year": 1975
+            },
+            {
+              "id": "ex-girlfriend",
+              "title": "Ex-Girlfriend",
+              "artist": "No Doubt",
+              "year": 2000
+            },
+            {
+              "id": "cigarettes-wedding-bands",
+              "title": "Cigarettes, Wedding Bands",
+              "artist": "Band of Horses",
+              "year": 2007
+            },
+            {
+              "id": "woman-from-tokyo-99-remix",
+              "title": "Woman From Tokyo ('99 Remix)",
+              "artist": "Deep Purple",
+              "year": 1999
+            },
+            {
+              "id": "under-pressure",
+              "title": "Under Pressure",
+              "artist": "Queen and David Bowie",
+              "year": 1982
+            },
+            {
+              "id": "sex-on-fire",
+              "title": "Sex on Fire",
+              "artist": "Kings of Leon",
+              "year": 2008
+            }
+          ]
+        },
+        {
+          "id": "t4",
+          "name": "Angel's Crypt",
+          "venueSize": "Small",
+          "isBonus": false,
+          "requirement": {
+            "kind": "stars-per-song",
+            "value": 3
+          },
+          "songs": [
+            {
+              "id": "kryptonite",
+              "title": "Kryptonite",
+              "artist": "3 Doors Down",
+              "year": 2000
+            },
+            {
+              "id": "send-a-little-love-token",
+              "title": "Send a Little Love Token",
+              "artist": "The Duke Spirit",
+              "year": 2008
+            },
+            {
+              "id": "mirror-people",
+              "title": "Mirror People",
+              "artist": "Love and Rockets",
+              "year": 2008
+            },
+            {
+              "id": "comedown",
+              "title": "Comedown",
+              "artist": "Bush",
+              "year": 1994
+            },
+            {
+              "id": "never-miss-a-beat",
+              "title": "Never Miss a Beat",
+              "artist": "Kaiser Chiefs",
+              "year": 2008
+            },
+            {
+              "id": "dancing-with-myself",
+              "title": "Dancing with Myself",
+              "artist": "Billy Idol",
+              "year": 1982
+            },
+            {
+              "id": "shout-it-out-loud",
+              "title": "Shout It Out Loud",
+              "artist": "Kiss",
+              "year": 1976
+            }
+          ]
+        },
+        {
+          "id": "t5",
+          "name": "O'Connell's Corner",
+          "venueSize": "Small",
+          "isBonus": false,
+          "requirement": {
+            "kind": "stars-per-song",
+            "value": 3
+          },
+          "songs": [
+            {
+              "id": "you-give-love-a-bad-name",
+              "title": "You Give Love a Bad Name",
+              "artist": "Bon Jovi",
+              "year": 1986
+            },
+            {
+              "id": "in-the-meantime",
+              "title": "In the Meantime",
+              "artist": "Spacehog",
+              "year": 1995
+            },
+            {
+              "id": "you-and-me",
+              "title": "You and Me",
+              "artist": "Attack! Attack!",
+              "year": 2008
+            },
+            {
+              "id": "l-a",
+              "title": "L.A.",
+              "artist": "Elliott Smith",
+              "year": 2000
+            },
+            {
+              "id": "make-it-wit-chu",
+              "title": "Make It wit Chu",
+              "artist": "Queens of the Stone Age",
+              "year": 2007
+            },
+            {
+              "id": "plug-in-baby",
+              "title": "Plug In Baby",
+              "artist": "Muse",
+              "year": 2001
+            },
+            {
+              "id": "superstition",
+              "title": "Superstition",
+              "artist": "Stevie Wonder",
+              "year": 1972
+            },
+            {
+              "id": "sultans-of-swing",
+              "title": "Sultans of Swing",
+              "artist": "Dire Straits",
+              "year": 1978
+            }
+          ]
+        },
+        {
+          "id": "t6",
+          "name": "The Aqueduct",
+          "venueSize": "Small",
+          "isBonus": false,
+          "requirement": {
+            "kind": "stars-per-song",
+            "value": 3
+          },
+          "songs": [
+            {
+              "id": "why-bother",
+              "title": "Why Bother?",
+              "artist": "Weezer",
+              "year": 1996
+            },
+            {
+              "id": "jailbreak",
+              "title": "Jailbreak",
+              "artist": "Thin Lizzy",
+              "year": 1976
+            },
+            {
+              "id": "the-rock-show",
+              "title": "The Rock Show",
+              "artist": "Blink-182",
+              "year": 2001
+            },
+            {
+              "id": "bleed-american",
+              "title": "Bleed American",
+              "artist": "Jimmy Eat World",
+              "year": 2001
+            },
+            {
+              "id": "hungry-like-the-wolf",
+              "title": "Hungry Like the Wolf",
+              "artist": "Duran Duran",
+              "year": 1982
+            },
+            {
+              "id": "looks-that-kill",
+              "title": "Looks That Kill",
+              "artist": "Mötley Crüe",
+              "year": 1983
+            }
+          ]
+        },
+        {
+          "id": "t7",
+          "name": "Guitarhenge",
+          "venueSize": "Medium",
+          "isBonus": false,
+          "requirement": {
+            "kind": "stars-per-song",
+            "value": 3
+          },
+          "songs": [
+            {
+              "id": "lonely-is-the-night",
+              "title": "Lonely Is the Night",
+              "artist": "Billy Squier",
+              "year": 1981
+            },
+            {
+              "id": "wannabe-in-l-a",
+              "title": "Wannabe in L.A.",
+              "artist": "Eagles of Death Metal",
+              "year": 2008
+            },
+            {
+              "id": "nearly-lost-you",
+              "title": "Nearly Lost You",
+              "artist": "Screaming Trees",
+              "year": 1992
+            },
+            {
+              "id": "smells-like-teen-spirit",
+              "title": "Smells Like Teen Spirit",
+              "artist": "Nirvana",
+              "year": 1991
+            },
+            {
+              "id": "lithium-live",
+              "title": "Lithium (Live)",
+              "artist": "Nirvana",
+              "year": 1992
+            },
+            {
+              "id": "all-the-pretty-faces",
+              "title": "All The Pretty Faces",
+              "artist": "The Killers",
+              "year": 2006
+            }
+          ]
+        },
+        {
+          "id": "t8",
+          "name": "Neon Oasis",
+          "venueSize": "Medium",
+          "isBonus": false,
+          "requirement": {
+            "kind": "stars-per-song",
+            "value": 3
+          },
+          "songs": [
+            {
+              "id": "20th-century-boy",
+              "title": "20th Century Boy",
+              "artist": "T. Rex",
+              "year": 1973
+            },
+            {
+              "id": "what-i-got",
+              "title": "What I Got",
+              "artist": "Sublime",
+              "year": 1996
+            },
+            {
+              "id": "a-punk",
+              "title": "A-Punk",
+              "artist": "Vampire Weekend",
+              "year": 2008
+            },
+            {
+              "id": "seven",
+              "title": "Seven",
+              "artist": "Sunny Day Real Estate",
+              "year": 1994
+            },
+            {
+              "id": "bring-the-noise-20xx",
+              "title": "Bring the Noise 20XX",
+              "artist": "Public Enemy featuring Zakk Wylde",
+              "year": 2009
+            },
+            {
+              "id": "du-hast",
+              "title": "Du Hast",
+              "artist": "Rammstein",
+              "year": 1997
+            }
+          ]
+        },
+        {
+          "id": "t9",
+          "name": "Electric Honky Tonk",
+          "venueSize": "Medium",
+          "isBonus": false,
+          "requirement": {
+            "kind": "stars-per-song",
+            "value": 3
+          },
+          "songs": [
+            {
+              "id": "ring-of-fire",
+              "title": "Ring of Fire",
+              "artist": "Johnny Cash",
+              "year": 1963
+            },
+            {
+              "id": "disconnected",
+              "title": "Disconnected",
+              "artist": "Face to Face",
+              "year": 1995
+            },
+            {
+              "id": "bullet-with-butterfly-wings",
+              "title": "Bullet with Butterfly Wings",
+              "artist": "The Smashing Pumpkins",
+              "year": 1995
+            },
+            {
+              "id": "one-big-holiday",
+              "title": "One Big Holiday",
+              "artist": "My Morning Jacket",
+              "year": 2003
+            },
+            {
+              "id": "we-re-an-american-band",
+              "title": "We're an American Band",
+              "artist": "Grand Funk Railroad",
+              "year": 1973
+            }
+          ]
+        },
+        {
+          "id": "t10",
+          "name": "Calavera Square",
+          "venueSize": "Large",
+          "isBonus": false,
+          "requirement": {
+            "kind": "stars-per-song",
+            "value": 3
+          },
+          "songs": [
+            {
+              "id": "incinerate",
+              "title": "Incinerate",
+              "artist": "Sonic Youth",
+              "year": 2006
+            },
+            {
+              "id": "maiden-mother-and-crone",
+              "title": "Maiden, Mother & Crone",
+              "artist": "The Sword",
+              "year": 2008
+            },
+            {
+              "id": "wolf-like-me",
+              "title": "Wolf Like Me",
+              "artist": "TV on the Radio",
+              "year": 2006
+            },
+            {
+              "id": "so-lonely",
+              "title": "So Lonely",
+              "artist": "The Police",
+              "year": 1978
+            },
+            {
+              "id": "no-one-to-depend-on-live",
+              "title": "No One to Depend On (Live)",
+              "artist": "Santana",
+              "year": 1993
+            },
+            {
+              "id": "runnin-down-a-dream",
+              "title": "Runnin' Down a Dream",
+              "artist": "Tom Petty",
+              "year": 1989
+            }
+          ]
+        },
+        {
+          "id": "t11",
+          "name": "Cairo Bazaar",
+          "venueSize": "Large",
+          "isBonus": false,
+          "requirement": {
+            "kind": "stars-per-song",
+            "value": 3
+          },
+          "songs": [
+            {
+              "id": "saturday-night-s-alright-for-fighting",
+              "title": "Saturday Night's Alright for Fighting",
+              "artist": "Elton John",
+              "year": 1973
+            },
+            {
+              "id": "younk-funk",
+              "title": "Younk Funk",
+              "artist": "The Derek Trucks Band",
+              "year": 1998
+            },
+            {
+              "id": "sneak-out",
+              "title": "Sneak Out",
+              "artist": "Rose Hill Drive",
+              "year": 2008
+            },
+            {
+              "id": "streamline-woman",
+              "title": "Streamline Woman",
+              "artist": "Gov't Mule",
+              "year": 2006
+            },
+            {
+              "id": "back-round",
+              "title": "Back Round",
+              "artist": "Wolfmother",
+              "year": 2009
+            },
+            {
+              "id": "medicate",
+              "title": "Medicate",
+              "artist": "AFI",
+              "year": 2009
+            }
+          ]
+        },
+        {
+          "id": "t12",
+          "name": "The Golden Gate",
+          "venueSize": "Large",
+          "isBonus": false,
+          "requirement": {
+            "kind": "stars-per-song",
+            "value": 3
+          },
+          "songs": [
+            {
+              "id": "six-days-a-week",
+              "title": "Six Days a Week",
+              "artist": "The Bronx",
+              "year": 2008
+            },
+            {
+              "id": "american-girl",
+              "title": "American Girl",
+              "artist": "Tom Petty and the Heartbreakers",
+              "year": 1976
+            },
+            {
+              "id": "judith",
+              "title": "Judith",
+              "artist": "A Perfect Circle",
+              "year": 2000
+            },
+            {
+              "id": "deadbolt",
+              "title": "Deadbolt",
+              "artist": "Thrice",
+              "year": 2002
+            },
+            {
+              "id": "brianstorm",
+              "title": "Brianstorm",
+              "artist": "Arctic Monkeys",
+              "year": 2007
+            },
+            {
+              "id": "2-minutes-to-midnight",
+              "title": "2 Minutes to Midnight",
+              "artist": "Iron Maiden",
+              "year": 1984
+            }
+          ]
+        },
+        {
+          "id": "t13",
+          "name": "Fjord of Swords",
+          "venueSize": "Epic",
+          "isBonus": false,
+          "requirement": {
+            "kind": "stars-per-song",
+            "value": 3
+          },
+          "songs": [
+            {
+              "id": "lust-for-life-live",
+              "title": "Lust for Life (Live)",
+              "artist": "Iggy Pop",
+              "year": 1993
+            },
+            {
+              "id": "sweating-bullets",
+              "title": "Sweating Bullets",
+              "artist": "Megadeth",
+              "year": 1992
+            },
+            {
+              "id": "do-you-feel-like-we-do-live",
+              "title": "Do You Feel Like We Do? (Live)",
+              "artist": "Peter Frampton",
+              "year": 1976
+            },
+            {
+              "id": "demon-s",
+              "title": "Demon(s)",
+              "artist": "Darkest Hour",
+              "year": 2007
+            },
+            {
+              "id": "scatterbrain-live",
+              "title": "Scatterbrain (Live)",
+              "artist": "Jeff Beck",
+              "year": 2008
+            },
+            {
+              "id": "done-with-everything-die-for-nothing",
+              "title": "Done with Everything, Die for Nothing",
+              "artist": "Children of Bodom",
+              "year": 2008
+            },
+            {
+              "id": "the-spirit-of-radio-live",
+              "title": "The Spirit of Radio (Live)",
+              "artist": "Rush",
+              "year": 1980
+            }
+          ]
+        },
+        {
+          "id": "t14",
+          "name": "Hypersphere",
+          "venueSize": "Epic",
+          "isBonus": false,
+          "requirement": {
+            "kind": "stars-per-song",
+            "value": 3
+          },
+          "songs": [
+            {
+              "id": "21st-century-schizoid-man",
+              "title": "21st Century Schizoid Man",
+              "artist": "King Crimson",
+              "year": 1969
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dlc": {
+    "platforms": [],
+    "note": {
+      "pt": "Fora da loja desde 31/03/2014. A mesma biblioteca vale no Band Hero e no Warriors of Rock. 152 das 158 DLCs do World Tour também tocam no Guitar Hero 5; elas ficam listadas só no World Tour.",
+      "en": "Off the store since March 31, 2014. The same library works in Band Hero and Warriors of Rock. 152 of the 158 World Tour DLC songs also play in Guitar Hero 5; they are listed only under World Tour."
+    },
+    "packs": [
+      {
+        "id": "the-rolling-stones-live-track-pack", "name": "The Rolling Stones Live Track Pack", "released": "2009-09-03",
+        "songs": [
+          { "id": "dlc-prodigal-son", "title": "Prodigal Son", "artist": "The Rolling Stones", "version": "Live", "year": 1969 },
+          { "id": "dlc-you-gotta-move", "title": "You Gotta Move", "artist": "The Rolling Stones", "version": "Live", "year": 1969 },
+          { "id": "dlc-under-my-thumb", "title": "Under My Thumb", "artist": "The Rolling Stones", "version": "Live", "year": 1969 },
+          { "id": "dlc-im-free", "title": "I'm Free", "artist": "The Rolling Stones", "version": "Live", "year": 1969 },
+          { "id": "dlc-i-cant-get-no-satisfaction", "title": "(I Can't Get No) Satisfaction", "artist": "The Rolling Stones", "version": "Live", "year": 1969 }
+        ]
+      },
+      {
+        "id": "street-sweeper-social-club-track-pack", "name": "Street Sweeper Social Club Track Pack", "released": "2009-09-10",
+        "songs": [
+          { "id": "dlc-100-little-curses", "title": "100 Little Curses", "artist": "Street Sweeper Social Club", "year": 2009 },
+          { "id": "dlc-fight-smash-win", "title": "Fight! Smash! Win!", "artist": "Street Sweeper Social Club", "year": 2009 },
+          { "id": "dlc-somewhere-in-the-world-its-midnight", "title": "Somewhere in the World It's Midnight", "artist": "Street Sweeper Social Club", "year": 2009 }
+        ]
+      },
+      {
+        "id": "afi-track-pack", "name": "AFI Track Pack", "released": "2009-09-17",
+        "songs": [
+          { "id": "dlc-beautiful-thieves", "title": "Beautiful Thieves", "artist": "AFI", "year": 2009 },
+          { "id": "dlc-girls-not-grey", "title": "Girl's Not Grey", "artist": "AFI", "year": 2003 },
+          { "id": "dlc-the-missing-frame", "title": "The Missing Frame", "artist": "AFI", "year": 2006 }
+        ]
+      },
+      {
+        "id": "yeah-yeah-yeahs-the-faint-editors-track-pack", "name": "Yeah Yeah Yeahs/The Faint/Editors Track Pack", "released": "2009-09-24",
+        "songs": [
+          { "id": "dlc-munich", "title": "Munich", "artist": "Editors", "year": 2005 },
+          { "id": "dlc-the-geeks-were-right", "title": "The Geeks Were Right", "artist": "The Faint", "year": 2008 },
+          { "id": "dlc-dull-life", "title": "Dull Life", "artist": "Yeah Yeah Yeahs", "year": 2009 }
+        ]
+      },
+      {
+        "id": "queens-of-the-stone-age-track-pack", "name": "Queens of the Stone Age Track Pack", "released": "2009-10-01",
+        "songs": [
+          { "id": "dlc-mexicola", "title": "Mexicola", "artist": "Queens of the Stone Age", "year": 1998 },
+          { "id": "dlc-avon", "title": "Avon", "artist": "Queens of the Stone Age", "year": 1998 },
+          { "id": "dlc-how-to-handle-a-rope", "title": "How to Handle a Rope", "artist": "Queens of the Stone Age", "year": 1998 }
+        ]
+      },
+      {
+        "id": "billy-squier-track-pack", "name": "Billy Squier Track Pack", "released": "2009-10-08",
+        "songs": [
+          { "id": "dlc-the-stroke", "title": "The Stroke", "artist": "Billy Squier", "year": 1981 },
+          { "id": "dlc-everybody-wants-you", "title": "Everybody Wants You", "artist": "Billy Squier", "year": 1982 },
+          { "id": "dlc-when-she-comes-to-me", "title": "When She Comes to Me", "artist": "Billy Squier", "year": 2009 }
+        ]
+      },
+      {
+        "id": "wolfmother-track-pack", "name": "Wolfmother Track Pack", "released": "2009-10-15",
+        "songs": [
+          { "id": "dlc-pilgrim", "title": "Pilgrim", "artist": "Wolfmother", "year": 2009 },
+          { "id": "dlc-california-queen", "title": "California Queen", "artist": "Wolfmother", "year": 2009 },
+          { "id": "dlc-cosmic-egg", "title": "Cosmic Egg", "artist": "Wolfmother", "year": 2009 }
+        ]
+      },
+      {
+        "id": "classic-rock-2-track-pack", "name": "Classic Rock 2 Track Pack", "released": "2009-10-22",
+        "songs": [
+          { "id": "dlc-freeze-frame", "title": "Freeze Frame", "artist": "The J. Geils Band", "year": 1981 },
+          { "id": "dlc-show-me-the-way", "title": "Show Me the Way", "artist": "Peter Frampton", "version": "Live", "year": 1975 },
+          { "id": "dlc-lay-it-on-the-line", "title": "Lay It on the Line", "artist": "Triumph", "year": 1979 }
+        ]
+      },
+      {
+        "id": "all-hallows-eve-track-pack", "name": "All Hallows' Eve Track Pack", "released": "2009-10-29",
+        "songs": [
+          { "id": "dlc-gor-gor", "title": "Gor-Gor", "artist": "Gwar", "year": 1992 },
+          { "id": "dlc-the-beautiful-people", "title": "The Beautiful People", "artist": "Marilyn Manson", "year": 1996 },
+          { "id": "dlc-astro-zombies", "title": "Astro Zombies", "artist": "Misfits", "year": 1982 }
+        ]
+      },
+      {
+        "id": "lenny-kravitz-track-pack", "name": "Lenny Kravitz Track Pack", "released": "2009-11-12",
+        "songs": [
+          { "id": "dlc-fly-away", "title": "Fly Away", "artist": "Lenny Kravitz", "year": 1998 },
+          { "id": "dlc-lady", "title": "Lady", "artist": "Lenny Kravitz", "year": 2004 },
+          { "id": "dlc-let-love-rule", "title": "Let Love Rule", "artist": "Lenny Kravitz", "year": 1989 }
+        ]
+      },
+      {
+        "id": "kiss-track-pack", "name": "Kiss Track Pack", "released": "2009-11-19",
+        "songs": [
+          { "id": "dlc-i-was-made-for-lovin-you", "title": "I Was Made for Lovin' You", "artist": "Kiss", "year": 1979 },
+          { "id": "dlc-lick-it-up", "title": "Lick It Up", "artist": "Kiss", "year": 1983 },
+          { "id": "dlc-modern-day-delilah", "title": "Modern Day Delilah", "artist": "Kiss", "year": 2009 }
+        ]
+      },
+      {
+        "id": "neversoft-thanks-the-fans-track-pack", "name": "Neversoft Thanks the Fans Track Pack", "released": "2009-11-24",
+        "songs": [
+          { "id": "dlc-lemon-frosting", "title": "Lemon Frosting", "artist": "Bunny Knutson", "year": 2006 },
+          { "id": "dlc-rocknrola", "title": "RockNRola", "artist": "Nancy Fullforce", "year": 2009 },
+          { "id": "dlc-from-the-blue-point-of-no-return-t-t-r-t-s", "title": "From the Blue/Point of No Return/T.T.R.T.S", "artist": "An Endless Sporadic", "year": 2009 },
+          { "id": "dlc-love-holds-it-down", "title": "Love Holds It Down", "artist": "Dom Liberati", "year": 2009 },
+          { "id": "dlc-you-really-like-me", "title": "You Really Like Me", "artist": "Davidicus", "year": 2009 },
+          { "id": "dlc-guilty-pleasures", "title": "Guilty Pleasures", "artist": "Tony Solis", "year": 2009 }
+        ]
+      },
+      {
+        "id": "the-fall-of-troy-track-pack", "name": "The Fall of Troy Track Pack", "released": "2009-12-03",
+        "songs": [
+          { "id": "dlc-panic-attack", "title": "Panic Attack!", "artist": "The Fall of Troy", "year": 2009 },
+          { "id": "dlc-a-classic-case-of-transference", "title": "A Classic Case of Transference", "artist": "The Fall of Troy", "year": 2009 },
+          { "id": "dlc-single", "title": "Single", "artist": "The Fall of Troy", "year": 2009 }
+        ]
+      },
+      {
+        "id": "onerepublic-track-pack", "name": "OneRepublic Track Pack", "released": "2009-12",
+        "songs": [
+          { "id": "dlc-all-the-right-moves", "title": "All the Right Moves", "artist": "OneRepublic", "year": 2009 },
+          { "id": "dlc-everybody-loves-me", "title": "Everybody Loves Me", "artist": "OneRepublic", "year": 2009 },
+          { "id": "dlc-mercy", "title": "Mercy", "artist": "OneRepublic", "year": 2007 }
+        ]
+      },
+      {
+        "id": "indie-rock-track-pack", "name": "Indie Rock Track Pack", "released": "2009-12-17",
+        "songs": [
+          { "id": "dlc-hi-speed-soul", "title": "Hi-Speed Soul", "artist": "Nada Surf", "year": 2003 },
+          { "id": "dlc-cut-your-hair", "title": "Cut Your Hair", "artist": "Pavement", "year": 1994 },
+          { "id": "dlc-sister-jack", "title": "Sister Jack", "artist": "Spoon", "year": 2005 }
+        ]
+      },
+      {
+        "id": "single", "name": "Single", "released": "2009-12-22",
+        "songs": [
+          { "id": "dlc-hark-the-herald-angels-sing", "title": "Hark! The Herald Angels Sing", "artist": "Steve Ouimette", "year": 2008 }
+        ]
+      },
+      {
+        "id": "celebrity-new-years-rock-track-pack", "name": "Celebrity New Years Rock Track Pack", "released": "2009-12-22",
+        "songs": [
+          { "id": "dlc-our-song", "title": "Our Song", "artist": "Taylor Swift", "year": 2006 },
+          { "id": "dlc-harder-to-breathe", "title": "Harder to Breathe", "artist": "Maroon 5", "year": 2002 },
+          { "id": "dlc-new", "title": "New", "artist": "No Doubt", "year": 2000 }
+        ]
+      },
+      {
+        "id": "new-blues-masters-track-pack", "name": "New Blues Masters Track Pack", "released": "2010-01-07",
+        "songs": [
+          { "id": "dlc-lonesome-road-blues", "title": "Lonesome Road Blues", "artist": "Joe Bonamassa", "year": 2009 },
+          { "id": "dlc-who-i-am", "title": "Who I Am", "artist": "Tyler Bryant", "year": 2009 },
+          { "id": "dlc-broken-man", "title": "Broken Man", "artist": "Scott McKeon", "year": 2009 }
+        ]
+      },
+      {
+        "id": "vampire-weekend-track-pack", "name": "Vampire Weekend Track Pack", "released": "2010-01-14",
+        "songs": [
+          { "id": "dlc-holiday", "title": "Holiday", "artist": "Vampire Weekend", "year": 2010 },
+          { "id": "dlc-the-kids-dont-stand-a-chance", "title": "The Kids Don't Stand a Chance", "artist": "Vampire Weekend", "year": 2008 },
+          { "id": "dlc-cousins", "title": "Cousins", "artist": "Vampire Weekend", "year": 2010 }
+        ]
+      },
+      {
+        "id": "metal-track-pack", "name": "Metal Track Pack", "released": "2010-01-21",
+        "songs": [
+          { "id": "dlc-laser-cannon-deth-sentence", "title": "Laser Cannon Deth Sentence", "artist": "Dethklok", "year": 2009 },
+          { "id": "dlc-still-i-rise", "title": "Still I Rise", "artist": "Shadows Fall", "year": 2009 },
+          { "id": "dlc-twilight-of-the-thunder-god", "title": "Twilight of the Thunder God", "artist": "Amon Amarth", "year": 2009 }
+        ]
+      },
+      {
+        "id": "creedence-clearwater-revival-track-pack", "name": "Creedence Clearwater Revival Track Pack", "released": "2010-01-28",
+        "songs": [
+          { "id": "dlc-travelin-band", "title": "Travelin' Band", "artist": "Creedence Clearwater Revival", "year": 1970 },
+          { "id": "dlc-bad-moon-rising", "title": "Bad Moon Rising", "artist": "Creedence Clearwater Revival", "year": 1969 },
+          { "id": "dlc-proud-mary", "title": "Proud Mary", "artist": "Creedence Clearwater Revival", "year": 1969 }
+        ]
+      },
+      {
+        "id": "30-seconds-to-mars-track-pack", "name": "30 Seconds to Mars Track Pack", "released": "2010-02-04",
+        "songs": [
+          { "id": "dlc-attack", "title": "Attack", "artist": "Thirty Seconds to Mars", "year": 2005 },
+          { "id": "dlc-from-yesterday", "title": "From Yesterday", "artist": "Thirty Seconds to Mars", "year": 2005 },
+          { "id": "dlc-kings-and-queens", "title": "Kings and Queens", "artist": "Thirty Seconds to Mars", "year": 2009 }
+        ]
+      },
+      {
+        "id": "breaking-benjamin-track-pack", "name": "Breaking Benjamin Track Pack", "released": "2010-02-11",
+        "songs": [
+          { "id": "dlc-sooner-or-later", "title": "Sooner or Later", "artist": "Breaking Benjamin", "year": 2004 },
+          { "id": "dlc-until-the-end", "title": "Until the End", "artist": "Breaking Benjamin", "year": 2006 },
+          { "id": "dlc-give-me-a-sign", "title": "Give Me a Sign", "artist": "Breaking Benjamin", "year": 2009 }
+        ]
+      },
+      {
+        "id": "third-eye-blind-track-pack", "name": "Third Eye Blind Track Pack", "released": "2010-02-25",
+        "songs": [
+          { "id": "dlc-can-you-take-me", "title": "Can You Take Me", "artist": "Third Eye Blind", "year": 2009 },
+          { "id": "dlc-losing-a-whole-year", "title": "Losing a Whole Year", "artist": "Third Eye Blind", "year": 1997 },
+          { "id": "dlc-never-let-you-go", "title": "Never Let You Go", "artist": "Third Eye Blind", "year": 1999 }
+        ]
+      },
+      {
+        "id": "blink-182-track-pack", "name": "Blink-182 Track Pack", "released": "2010-03-04",
+        "songs": [
+          { "id": "dlc-first-date", "title": "First Date", "artist": "Blink-182", "year": 2001 },
+          { "id": "dlc-all-the-small-things", "title": "All the Small Things", "artist": "Blink-182", "year": 1999 },
+          { "id": "dlc-adams-song", "title": "Adam's Song", "artist": "Blink-182", "year": 1999 }
+        ]
+      },
+      {
+        "id": "ok-go-track-pack", "name": "OK Go Track Pack", "released": "2010-03-11",
+        "songs": [
+          { "id": "dlc-here-it-goes-again", "title": "Here It Goes Again", "artist": "OK Go", "year": 2005 },
+          { "id": "dlc-do-what-you-want", "title": "Do What You Want", "artist": "OK Go", "year": 2005 },
+          { "id": "dlc-get-over-it", "title": "Get Over It", "artist": "OK Go", "year": 2002 }
+        ]
+      },
+      {
+        "id": "flogging-molly-track-pack", "name": "Flogging Molly Track Pack", "released": "2010-03-18",
+        "songs": [
+          { "id": "dlc-requiem-for-a-dying-song", "title": "Requiem for a Dying Song", "artist": "Flogging Molly", "year": 2008 },
+          { "id": "dlc-no-more-paddys-lament", "title": "(No More) Paddy's Lament", "artist": "Flogging Molly", "year": 2008 },
+          { "id": "dlc-the-seven-deadly-sins", "title": "The Seven Deadly Sins", "artist": "Flogging Molly", "year": 2004 }
+        ]
+      },
+      {
+        "id": "80s-track-pack", "name": "80's Track Pack", "released": "2010-03-25",
+        "songs": [
+          { "id": "dlc-girls-girls-girls", "title": "Girls, Girls, Girls", "artist": "Mötley Crüe", "year": 1987 },
+          { "id": "dlc-we-got-the-beat", "title": "We Got the Beat", "artist": "The Go-Go's", "year": 1981 },
+          { "id": "dlc-sister-christian", "title": "Sister Christian", "artist": "Night Ranger", "year": 1983 }
+        ]
+      },
+      {
+        "id": "lynyrd-skynyrd-track-pack", "name": "Lynyrd Skynyrd Track Pack", "released": "2010-04-01",
+        "songs": [
+          { "id": "dlc-free-bird", "title": "Free Bird", "artist": "Lynyrd Skynyrd", "year": 1973 },
+          { "id": "dlc-simple-man", "title": "Simple Man", "artist": "Lynyrd Skynyrd", "year": 1973 },
+          { "id": "dlc-gimme-three-steps", "title": "Gimme Three Steps", "artist": "Lynyrd Skynyrd", "year": 1973 }
+        ]
+      },
+      {
+        "id": "fall-out-boy-track-pack", "name": "Fall Out Boy Track Pack", "released": "2010-04-08",
+        "songs": [
+          { "id": "dlc-thnks-fr-th-mmrs", "title": "Thnks fr th Mmrs", "artist": "Fall Out Boy", "year": 2007 },
+          { "id": "dlc-this-aint-a-scene-its-an-arms-race", "title": "This Ain't a Scene, It's an Arms Race", "artist": "Fall Out Boy", "year": 2007 },
+          { "id": "dlc-the-take-over-the-breaks-over", "title": "The Take Over, the Breaks Over", "artist": "Fall Out Boy", "year": 2007 }
+        ]
+      },
+      {
+        "id": "mixed-singles-1", "name": "Mixed Singles 1", "released": "2010-04-15",
+        "songs": [
+          { "id": "dlc-gives-you-hell", "title": "Gives You Hell", "artist": "The All-American Rejects", "year": 2008 },
+          { "id": "dlc-theres-no-other-way", "title": "There's No Other Way", "artist": "Blur", "year": 1991 },
+          { "id": "dlc-addicted", "title": "Addicted", "artist": "Saving Abel", "year": 2008 }
+        ]
+      },
+      {
+        "id": "phoenix-track-pack", "name": "Phoenix Track Pack", "released": "2010-04-22",
+        "songs": [
+          { "id": "dlc-everything-is-everything", "title": "Everything Is Everything", "artist": "Phoenix", "year": 2005 },
+          { "id": "dlc-1901", "title": "1901", "artist": "Phoenix", "year": 2009 },
+          { "id": "dlc-lisztomania", "title": "Lisztomania", "artist": "Phoenix", "year": 2009 }
+        ]
+      },
+      {
+        "id": "black-sabbath-track-pack", "name": "Black Sabbath Track Pack", "released": "2010-04-29",
+        "songs": [
+          { "id": "dlc-after-forever", "title": "After Forever", "artist": "Black Sabbath", "year": 1971 },
+          { "id": "dlc-into-the-void", "title": "Into the Void", "artist": "Black Sabbath", "year": 1971 },
+          { "id": "dlc-sweet-leaf", "title": "Sweet Leaf", "artist": "Black Sabbath", "year": 1971 }
+        ]
+      },
+      {
+        "id": "classic-rock-3-track-pack", "name": "Classic Rock 3 Track Pack", "released": "2010-05-06",
+        "songs": [
+          { "id": "dlc-juke-box-hero", "title": "Juke Box Hero", "artist": "Foreigner", "year": 1981 },
+          { "id": "dlc-sweet-home-alabama", "title": "Sweet Home Alabama", "artist": "Lynyrd Skynyrd", "version": "Live", "year": 1976 },
+          { "id": "dlc-take-the-money-and-run", "title": "Take the Money and Run", "artist": "Steve Miller Band", "year": 1976 }
+        ]
+      },
+      {
+        "id": "alternative-pop-1-track-pack", "name": "Alternative Pop 1 Track Pack", "released": "2010-05-11",
+        "songs": [
+          { "id": "dlc-face-down", "title": "Face Down", "artist": "Alpha Rev", "year": 2010 },
+          { "id": "dlc-low-day", "title": "Low Day", "artist": "Capra", "year": 2009 },
+          { "id": "dlc-youre-all-i-have", "title": "You're All I Have", "artist": "Snow Patrol", "year": 2006 }
+        ]
+      },
+      {
+        "id": "aerosmith-track-pack", "name": "Aerosmith Track Pack", "released": "2010-05-18",
+        "songs": [
+          { "id": "dlc-livin-on-the-edge", "title": "Livin' on the Edge", "artist": "Aerosmith", "year": 1993 },
+          { "id": "dlc-love-in-an-elevator", "title": "Love in an Elevator", "artist": "Aerosmith", "year": 1989 },
+          { "id": "dlc-rag-doll", "title": "Rag Doll", "artist": "Aerosmith", "year": 1987 }
+        ]
+      },
+      {
+        "id": "band-hero-1-track-pack", "name": "Band Hero 1 Track Pack", "released": "2010-05-18",
+        "songs": [
+          { "id": "dlc-7-things", "title": "7 Things", "artist": "Miley Cyrus", "year": 2008 },
+          { "id": "dlc-here-we-go-again", "title": "Here We Go Again", "artist": "Demi Lovato", "year": 2009 },
+          { "id": "dlc-falling-down", "title": "Falling Down", "artist": "Selena Gomez & the Scene", "year": 2009 }
+        ]
+      },
+      {
+        "id": "stone-temple-pilots-track-pack", "name": "Stone Temple Pilots Track Pack", "released": "2010-06-01",
+        "songs": [
+          { "id": "dlc-between-the-lines", "title": "Between the Lines", "artist": "Stone Temple Pilots", "year": 2010 },
+          { "id": "dlc-plush", "title": "Plush", "artist": "Stone Temple Pilots", "year": 1993 },
+          { "id": "dlc-sex-type-thing", "title": "Sex Type Thing", "artist": "Stone Temple Pilots", "year": 1992 }
+        ]
+      },
+      {
+        "id": "national-anthem-track-pack", "name": "National Anthem Track Pack", "released": "2010-06-08",
+        "songs": [
+          { "id": "dlc-god-save-the-queen", "title": "God Save the Queen", "artist": "Steve Ouimette", "version": "GH Version", "year": 2010 },
+          { "id": "dlc-il-canto-degli-italiani", "title": "Il Canto degli Italiani", "artist": "Steve Ouimette", "version": "GH Version", "year": 2010 },
+          { "id": "dlc-la-marseillaise", "title": "La Marseillaise", "artist": "Steve Ouimette", "version": "GH Version", "year": 2010 },
+          { "id": "dlc-lied-der-deutschen", "title": "Lied der Deutschen", "artist": "Steve Ouimette", "version": "GH Version", "year": 2010 },
+          { "id": "dlc-the-star-spangled-banner", "title": "The Star-Spangled Banner", "artist": "Steve Ouimette", "version": "GH Version", "year": 2010 }
+        ]
+      },
+      {
+        "id": "alice-cooper-track-pack", "name": "Alice Cooper Track Pack", "released": "2010-06-15",
+        "songs": [
+          { "id": "dlc-im-eighteen", "title": "I'm Eighteen", "artist": "Alice Cooper", "year": 1971 },
+          { "id": "dlc-schools-out", "title": "School's Out", "artist": "Alice Cooper", "year": 1972 },
+          { "id": "dlc-welcome-to-my-nightmare", "title": "Welcome to My Nightmare", "artist": "Alice Cooper", "year": 1975 }
+        ]
+      },
+      {
+        "id": "all-time-low-track-pack", "name": "All Time Low Track Pack", "released": "2010-06-22",
+        "songs": [
+          { "id": "dlc-dear-maria-count-me-in", "title": "Dear Maria, Count Me In", "artist": "All Time Low", "year": 2007 },
+          { "id": "dlc-weightless", "title": "Weightless", "artist": "All Time Low", "year": 2009 },
+          { "id": "dlc-damned-if-i-do-ya-damned-if-i-dont", "title": "Damned If I Do Ya (Damned If I Don't)", "artist": "All Time Low", "version": "Live", "year": 2010 }
+        ]
+      },
+      {
+        "id": "pop-1-track-pack", "name": "Pop 1 Track Pack", "released": "2010-06",
+        "songs": [
+          { "id": "dlc-fireflies", "title": "Fireflies", "artist": "Owl City", "year": 2009 },
+          { "id": "dlc-just-dance", "title": "Just Dance", "artist": "Lady Gaga (Feat. Colby O'Donis)", "year": 2008 },
+          { "id": "dlc-this-love", "title": "This Love", "artist": "Maroon 5", "year": 2002 }
+        ]
+      },
+      {
+        "id": "queen-2-track-pack", "name": "Queen 2 Track Pack", "released": "2010-07-06",
+        "songs": [
+          { "id": "dlc-crazy-little-thing-called-love", "title": "Crazy Little Thing Called Love", "artist": "Queen", "year": 1979 },
+          { "id": "dlc-killer-queen", "title": "Killer Queen", "artist": "Queen", "year": 1974 },
+          { "id": "dlc-somebody-to-love", "title": "Somebody to Love", "artist": "Queen", "year": 1976 }
+        ]
+      },
+      {
+        "id": "avenged-sevenfold-track-pack", "name": "Avenged Sevenfold Track Pack", "released": "2010-07-13",
+        "songs": [
+          { "id": "dlc-afterlife", "title": "Afterlife", "artist": "Avenged Sevenfold", "year": 2007 },
+          { "id": "dlc-almost-easy", "title": "Almost Easy", "artist": "Avenged Sevenfold", "year": 2007 },
+          { "id": "dlc-scream", "title": "Scream", "artist": "Avenged Sevenfold", "year": 2007 }
+        ]
+      },
+      {
+        "id": "disturbed-track-pack", "name": "Disturbed Track Pack", "released": "2010-07-20",
+        "songs": [
+          { "id": "dlc-down-with-the-sickness", "title": "Down With The Sickness", "artist": "Disturbed", "year": 2000 },
+          { "id": "dlc-indestructible", "title": "Indestructible", "artist": "Disturbed", "year": 2008 },
+          { "id": "dlc-stricken", "title": "Stricken", "artist": "Disturbed", "year": 2005 }
+        ]
+      },
+      {
+        "id": "shinedown-track-pack", "name": "Shinedown Track Pack", "released": "2010-07-27",
+        "songs": [
+          { "id": "dlc-devour", "title": "Devour", "artist": "Shinedown", "year": 2008 },
+          { "id": "dlc-second-chance", "title": "Second Chance", "artist": "Shinedown", "year": 2008 },
+          { "id": "dlc-sound-of-madness", "title": "Sound of Madness", "artist": "Shinedown", "year": 2008 }
+        ]
+      },
+      {
+        "id": "the-used-track-pack", "name": "The Used Track Pack", "released": "2010-08-03",
+        "songs": [
+          { "id": "dlc-the-taste-of-ink", "title": "The Taste of Ink", "artist": "The Used", "year": 2002 },
+          { "id": "dlc-the-bird-and-the-worm", "title": "The Bird and the Worm", "artist": "The Used", "year": 2007 },
+          { "id": "dlc-pretty-handsome-awkward", "title": "Pretty Handsome Awkward", "artist": "The Used", "year": 2007 }
+        ]
+      },
+      {
+        "id": "sum-41-track-pack", "name": "Sum 41 Track Pack", "released": "2010-08-10",
+        "songs": [
+          { "id": "dlc-fat-lip", "title": "Fat Lip", "artist": "Sum 41", "year": 2001 },
+          { "id": "dlc-in-too-deep", "title": "In Too Deep", "artist": "Sum 41", "year": 2001 },
+          { "id": "dlc-still-waiting", "title": "Still Waiting", "artist": "Sum 41", "year": 2002 }
+        ]
+      },
+      {
+        "id": "weezer-track-pack", "name": "Weezer Track Pack", "released": "2010-08-17",
+        "songs": [
+          { "id": "dlc-beverly-hills", "title": "Beverly Hills", "artist": "Weezer", "year": 2005 },
+          { "id": "dlc-pork-and-beans", "title": "Pork and Beans", "artist": "Weezer", "year": 2008 },
+          { "id": "dlc-island-in-the-sun", "title": "Island in the Sun", "artist": "Weezer", "year": 2001 }
+        ]
+      },
+      {
+        "id": "megadeth-track-pack", "name": "Megadeth Track Pack", "released": "2010-08-24",
+        "songs": [
+          { "id": "dlc-symphony-of-destruction", "title": "Symphony of Destruction", "artist": "Megadeth", "year": 1992 },
+          { "id": "dlc-hangar-18", "title": "Hangar 18", "artist": "Megadeth", "year": 1990 },
+          { "id": "dlc-peace-sells", "title": "Peace Sells", "artist": "Megadeth", "year": 1986 }
+        ]
+      },
+      {
+        "id": "p-o-d-track-pack", "name": "P.O.D. Track Pack", "released": "2010-08-31",
+        "songs": [
+          { "id": "dlc-southtown", "title": "Southtown", "artist": "P.O.D.", "year": 2000 },
+          { "id": "dlc-youth-of-the-nation", "title": "Youth of the Nation", "artist": "P.O.D.", "year": 2001 },
+          { "id": "dlc-boom", "title": "Boom", "artist": "P.O.D.", "year": 2002 }
+        ]
+      },
+      {
+        "id": "rock-1-track-pack", "name": "Rock 1 Track Pack", "released": "2010-09-07",
+        "songs": [
+          { "id": "dlc-i-stand-alone", "title": "I Stand Alone", "artist": "Godsmack", "year": 2003 },
+          { "id": "dlc-last-resort", "title": "Last Resort", "artist": "Papa Roach", "year": 2000 },
+          { "id": "dlc-the-dope-show", "title": "The Dope Show", "artist": "Marilyn Manson", "year": 1998 },
+          { "id": "dlc-blue-monday", "title": "Blue Monday", "artist": "Orgy", "year": 1998 },
+          { "id": "dlc-nookie", "title": "Nookie", "artist": "Limp Bizkit", "year": 1999 },
+          { "id": "dlc-epic", "title": "Epic", "artist": "Faith No More", "year": 1989 }
+        ]
+      }
+    ]
+  },
+  "adaptations": [
+    {
+      "id": "star-totals",
+      "original": {
+        "pt": "Cada tier exige um total de estrelas obtidas nas músicas anteriores.",
+        "en": "Each tier requires a total of stars earned on earlier songs."
+      },
+      "adapted": {
+        "pt": "Os totais exatos não foram encontrados nas fontes: o Career Studio usa uma média de 3 estrelas por música anterior.",
+        "en": "The exact totals were not found in the sources: Career Studio uses an average of 3 stars per earlier song."
+      }
+    },
+    {
+      "id": "challenges",
+      "original": {
+        "pt": "Até 9 estrelas por música, com desafios e shows patrocinados.",
+        "en": "Up to 9 stars per song, with challenges and sponsored gigs."
+      },
+      "adapted": {
+        "pt": "Não reproduzido: o YARG dá até 5 estrelas, e os desafios não existem.",
+        "en": "Not reproduced: YARG gives up to 5 stars, and challenges do not exist."
+      }
+    },
+    {
+      "id": "venue-size",
+      "original": {
+        "pt": "Cada tier acontece num local.",
+        "en": "Each tier happens at a venue."
+      },
+      "adapted": {
+        "pt": "O tamanho de palco (VenueSize) de cada capítulo foi escolhido pelo Career Studio para acompanhar a progressão.",
+        "en": "Each chapter's venue size (VenueSize) was chosen by Career Studio to follow the progression."
+      }
+    },
+    {
+      "id": "dlc-chapters",
+      "original": {
+        "pt": "As músicas de DLC não fazem parte dos tiers da carreira do jogo.",
+        "en": "DLC songs are not part of the game's career tiers."
+      },
+      "adapted": {
+        "pt": "Se você escolher, o Career Studio inclui as DLCs que estão na sua biblioteca como capítulos à parte, um por ano de lançamento, liberados desde o início ou depois da carreira.",
+        "en": "If you choose to, Career Studio adds the DLC songs in your library as separate chapters, one per release year, unlocked from the start or after the career."
+      }
+    }
+  ],
+  "unverified": [
+    {
+      "pt": "A ordem dentro de cada tier segue a chave de ordenação da tabela da fonte; não foi conferida no jogo.",
+      "en": "The order within each tier follows the sort key of the source table; it was not checked in the game."
+    },
+    {
+      "pt": "Os totais de estrelas exigidos por tier não foram encontrados.",
+      "en": "The star totals required per tier were not found."
+    },
+    {
+      "pt": "Os shows patrocinados (escolha livre de música) não estão incluídos.",
+      "en": "The sponsored gigs (free song choice) are not included."
+    },
+    {
+      "pt": "DLC \"OneRepublic Track Pack\": a fonte traz duas datas (2009-12-12 na ordenação e December 10, 2009 no texto); ficou só o mês, dezembro de 2009.",
+      "en": "DLC \"OneRepublic Track Pack\": the source gives two dates (2009-12-12 in the sort key and December 10, 2009 in the text); only the month was kept, December 2009."
+    },
+    {
+      "pt": "DLC \"Pop 1 Track Pack\": a fonte traz duas datas (2010-06-22 na ordenação e June 29, 2010 no texto); ficou só o mês, junho de 2010.",
+      "en": "DLC \"Pop 1 Track Pack\": the source gives two dates (2010-06-22 in the sort key and June 29, 2010 in the text); only the month was kept, June 2010."
+    },
+    {
+      "pt": "DLC: a ordem dentro de cada ano segue a data de lançamento da fonte. Cada música foi conferida só na tabela da fonte, não no jogo.",
+      "en": "DLC: the order within each year follows the source's release dates. Each song was checked only against the source table, not in the game."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/List_of_songs_in_Guitar_Hero_5",
+      "title": "List of songs in Guitar Hero 5 (Wikipedia)",
+      "accessed": "2026-12-12"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Guitar_Hero_5",
+      "title": "Guitar Hero 5 (Wikipedia)",
+      "accessed": "2026-12-12"
+    },
+    {
+      "url": "https://en.wikipedia.org/w/index.php?title=List_of_songs_in_Guitar_Hero_5&oldid=1391079366#Downloadable_content",
+      "title": "List of songs in Guitar Hero 5 — Downloadable content (Wikipedia), rev. 1391079366",
+      "accessed": "2026-12-12"
+    }
+  ]
+}

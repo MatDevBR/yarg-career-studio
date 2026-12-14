@@ -1,0 +1,246 @@
+{
+  "$schema": "../../schema/game-career.schema.json",
+  "format": "ycs-game-career",
+  "formatVersion": 1,
+  "kind": "game-recreation",
+  "id": "gh-metallica",
+  "revision": 1,
+  "unofficial": true,
+  "game": {
+    "title": "Guitar Hero: Metallica",
+    "shortTitle": "GH Metallica",
+    "franchise": "guitar-hero",
+    "year": 2009,
+    "developer": "Neversoft",
+    "platforms": ["PlayStation 2", "PlayStation 3", "Wii", "Xbox 360"],
+    "platformReference": "Carreira de banda. PS3/Xbox 360: 49 músicas em 8 tiers. PS2/Wii: + 3 músicas do Death Magnetic no disco, no tier 9.",
+    "description": {
+      "pt": "A carreira de banda pelos palcos da história do Metallica, do The Forum ao Donington Park, com a Ice Cave e a The Stone Nightclub.",
+      "en": "The band career across the stages of Metallica's history, from The Forum to Donington Park, with The Ice Cave and The Stone Nightclub."
+    }
+  },
+  "art": { "accent": "#8a8f98", "coverHint": "Capa do jogo (importe uma imagem sua; o Career Studio não distribui capas)." },
+  "careers": [
+    {
+      "id": "band-ps3-x360",
+      "label": { "pt": "Carreira de banda (PS3/Xbox 360)", "en": "Band career (PS3/Xbox 360)" },
+      "instrument": null,
+      "platforms": ["PlayStation 3", "Xbox 360"],
+      "unlock": "stars",
+      "structure": "original",
+      "tiers": [
+        { "id": "t1", "name": "The Forum", "venue": "The Forum (Los Angeles)", "venueSize": "Large", "isBonus": false,
+          "requirement": { "kind": "start" },
+          "songs": [
+            { "id": "for-whom-the-bell-tolls", "title": "For Whom the Bell Tolls", "artist": "Metallica", "year": 1984 },
+            { "id": "the-unforgiven", "title": "The Unforgiven", "artist": "Metallica", "year": 1991 }
+          ] },
+        { "id": "t2", "name": "Tushino Air Field", "venue": "Tushino Airfield (Moscow)", "venueSize": "Starter", "isBonus": false,
+          "requirement": { "kind": "stars-per-song", "value": 3 },
+          "songs": [
+            { "id": "demon-cleaner", "title": "Demon Cleaner", "artist": "Kyuss", "year": 1994 },
+            { "id": "mother-of-mercy", "title": "Mother of Mercy", "artist": "Samhain", "year": 1986 },
+            { "id": "no-excuses", "title": "No Excuses", "artist": "Alice in Chains", "year": 1994 },
+            { "id": "tuesdays-gone", "title": "Tuesday's Gone", "artist": "Lynyrd Skynyrd", "year": 1973 },
+            { "id": "turn-the-page", "title": "Turn the Page", "artist": "Bob Seger and the Silver Bullet Band", "version": "Live", "year": 1976, "aliases": { "titles": ["Turn the Page (Live)"], "artists": ["Bob Seger & the Silver Bullet Band"] } }
+          ] },
+        { "id": "t3", "name": "Metallica at Tushino", "venue": "Tushino Airfield (Moscow)", "venueSize": "Epic", "isBonus": false,
+          "requirement": { "kind": "stars-per-song", "value": 3 },
+          "songs": [
+            { "id": "enter-sandman", "title": "Enter Sandman", "artist": "Metallica", "year": 1991 },
+            { "id": "king-nothing", "title": "King Nothing", "artist": "Metallica", "year": 1996 },
+            { "id": "no-leaf-clover", "title": "No Leaf Clover", "artist": "Metallica", "year": 1999 },
+            { "id": "nothing-else-matters", "title": "Nothing Else Matters", "artist": "Metallica", "year": 1991 },
+            { "id": "sad-but-true", "title": "Sad but True", "artist": "Metallica", "year": 1991 }
+          ] },
+        { "id": "t4", "name": "Hammersmith Apollo", "venue": "Hammersmith Odeon (London)", "venueSize": "Medium", "isBonus": false,
+          "requirement": { "kind": "stars-per-song", "value": 3 },
+          "songs": [
+            { "id": "albatross", "title": "Albatross", "artist": "Corrosion of Conformity", "year": 1994 },
+            { "id": "armed-and-ready", "title": "Armed and Ready", "artist": "Michael Schenker Group", "year": 1980 },
+            { "id": "the-boys-are-back-in-town", "title": "The Boys Are Back in Town", "artist": "Thin Lizzy", "year": 1976 },
+            { "id": "fade-to-black", "title": "Fade to Black", "artist": "Metallica", "year": 1984 },
+            { "id": "orion", "title": "Orion", "artist": "Metallica", "year": 1986 },
+            { "id": "the-memory-remains", "title": "The Memory Remains", "artist": "Metallica", "year": 1997 },
+            { "id": "stacked-actors", "title": "Stacked Actors", "artist": "Foo Fighters", "year": 1999 },
+            { "id": "toxicity", "title": "Toxicity", "artist": "System of a Down", "year": 2001 },
+            { "id": "welcome-home-sanitarium", "title": "Welcome Home (Sanitarium)", "artist": "Metallica", "year": 1986 },
+            { "id": "wherever-i-may-roam", "title": "Wherever I May Roam", "artist": "Metallica", "year": 1991 }
+          ] },
+        { "id": "t5", "name": "Damaged Justice Tour", "venueSize": "Large", "isBonus": false,
+          "requirement": { "kind": "stars-per-song", "value": 3 },
+          "songs": [
+            { "id": "ace-of-spades", "title": "Ace of Spades", "artist": "Motörhead", "version": "regravada pela banda para o jogo (2008)", "year": 2008 },
+            { "id": "all-nightmare-long", "title": "All Nightmare Long", "artist": "Metallica", "year": 2008 },
+            { "id": "the-black-river", "title": "The Black River", "artist": "The Sword", "year": 2008 },
+            { "id": "frantic", "title": "Frantic", "artist": "Metallica", "year": 2003 },
+            { "id": "fuel", "title": "Fuel", "artist": "Metallica", "year": 1997 },
+            { "id": "hell-bent-for-leather", "title": "Hell Bent for Leather", "artist": "Judas Priest", "year": 1978 },
+            { "id": "hit-the-lights", "title": "Hit the Lights", "artist": "Metallica", "year": 1983 },
+            { "id": "mommys-little-monster", "title": "Mommy's Little Monster", "artist": "Social Distortion", "version": "Live", "year": 1998, "aliases": { "titles": ["Mommy's Little Monster (Live)"] } },
+            { "id": "one", "title": "One", "artist": "Metallica", "year": 1988 },
+            { "id": "war-inside-my-head", "title": "War Inside My Head", "artist": "Suicidal Tendencies", "year": 1990 }
+          ] },
+        { "id": "t6", "name": "The Meadowlands", "venueSize": "Large", "isBonus": false,
+          "requirement": { "kind": "stars-per-song", "value": 3 },
+          "songs": [
+            { "id": "am-i-evil", "title": "Am I Evil?", "artist": "Diamond Head", "year": 1982 },
+            { "id": "battery", "title": "Battery", "artist": "Metallica", "year": 1986 },
+            { "id": "blood-and-thunder", "title": "Blood and Thunder", "artist": "Mastodon", "year": 2004 },
+            { "id": "creeping-death", "title": "Creeping Death", "artist": "Metallica", "year": 1984 },
+            { "id": "master-of-puppets", "title": "Master of Puppets", "artist": "Metallica", "year": 1986 },
+            { "id": "mercyful-fate", "title": "Mercyful Fate", "artist": "Metallica", "year": 1998 },
+            { "id": "seek-and-destroy", "title": "Seek & Destroy", "artist": "Metallica", "year": 1983 },
+            { "id": "stone-cold-crazy", "title": "Stone Cold Crazy", "artist": "Queen", "year": 1974 }
+          ] },
+        { "id": "t7", "name": "Donington Park", "venueSize": "Epic", "isBonus": false,
+          "requirement": { "kind": "stars-per-song", "value": 3 },
+          "songs": [
+            { "id": "beautiful-mourning", "title": "Beautiful Mourning", "artist": "Machine Head", "year": 2007 },
+            { "id": "disposable-heroes", "title": "Disposable Heroes", "artist": "Metallica", "year": 1986 },
+            { "id": "dyers-eve", "title": "Dyers Eve", "artist": "Metallica", "year": 1988 },
+            { "id": "evil", "title": "Evil", "artist": "Mercyful Fate", "version": "regravada pela banda para o jogo (2008)", "year": 2008 },
+            { "id": "fight-fire-with-fire", "title": "Fight Fire With Fire", "artist": "Metallica", "year": 1984 },
+            { "id": "the-shortest-straw", "title": "The Shortest Straw", "artist": "Metallica", "year": 1988 },
+            { "id": "war-ensemble", "title": "War Ensemble", "artist": "Slayer", "year": 1990 },
+            { "id": "whiplash", "title": "Whiplash", "artist": "Metallica", "year": 1983 }
+          ] },
+        { "id": "t8", "name": "The Ice Cave", "venueSize": "Epic", "isBonus": false,
+          "requirement": { "kind": "stars-per-song", "value": 3 },
+          "note": { "pt": "Fase dos créditos.", "en": "The credits stage." },
+          "songs": [
+            { "id": "the-thing-that-should-not-be", "title": "The Thing That Should Not Be", "artist": "Metallica", "year": 1986 }
+          ] }
+      ]
+    },
+    {
+      "id": "band-ps2-wii",
+      "label": { "pt": "Carreira de banda (PS2/Wii)", "en": "Band career (PS2/Wii)" },
+      "instrument": null,
+      "platforms": ["PlayStation 2", "Wii"],
+      "unlock": "stars",
+      "structure": "original",
+      "note": { "pt": "Igual à de PS3/Xbox 360, mais o tier 9 com as músicas do Death Magnetic que vêm no disco destas versões.", "en": "Same as PS3/Xbox 360, plus tier 9 with the Death Magnetic songs included on these versions' disc." },
+      "tiers": [
+        { "id": "t1", "name": "The Forum", "venue": "The Forum (Los Angeles)", "venueSize": "Large", "isBonus": false,
+          "requirement": { "kind": "start" },
+          "songs": [
+            { "id": "for-whom-the-bell-tolls", "title": "For Whom the Bell Tolls", "artist": "Metallica", "year": 1984 },
+            { "id": "the-unforgiven", "title": "The Unforgiven", "artist": "Metallica", "year": 1991 }
+          ] },
+        { "id": "t2", "name": "Tushino Air Field", "venue": "Tushino Airfield (Moscow)", "venueSize": "Starter", "isBonus": false,
+          "requirement": { "kind": "stars-per-song", "value": 3 },
+          "songs": [
+            { "id": "demon-cleaner", "title": "Demon Cleaner", "artist": "Kyuss", "year": 1994 },
+            { "id": "mother-of-mercy", "title": "Mother of Mercy", "artist": "Samhain", "year": 1986 },
+            { "id": "no-excuses", "title": "No Excuses", "artist": "Alice in Chains", "year": 1994 },
+            { "id": "tuesdays-gone", "title": "Tuesday's Gone", "artist": "Lynyrd Skynyrd", "year": 1973 },
+            { "id": "turn-the-page", "title": "Turn the Page", "artist": "Bob Seger and the Silver Bullet Band", "version": "Live", "year": 1976, "aliases": { "titles": ["Turn the Page (Live)"], "artists": ["Bob Seger & the Silver Bullet Band"] } }
+          ] },
+        { "id": "t3", "name": "Metallica at Tushino", "venue": "Tushino Airfield (Moscow)", "venueSize": "Epic", "isBonus": false,
+          "requirement": { "kind": "stars-per-song", "value": 3 },
+          "songs": [
+            { "id": "enter-sandman", "title": "Enter Sandman", "artist": "Metallica", "year": 1991 },
+            { "id": "king-nothing", "title": "King Nothing", "artist": "Metallica", "year": 1996 },
+            { "id": "no-leaf-clover", "title": "No Leaf Clover", "artist": "Metallica", "year": 1999 },
+            { "id": "nothing-else-matters", "title": "Nothing Else Matters", "artist": "Metallica", "year": 1991 },
+            { "id": "sad-but-true", "title": "Sad but True", "artist": "Metallica", "year": 1991 }
+          ] },
+        { "id": "t4", "name": "Hammersmith Apollo", "venue": "Hammersmith Odeon (London)", "venueSize": "Medium", "isBonus": false,
+          "requirement": { "kind": "stars-per-song", "value": 3 },
+          "songs": [
+            { "id": "albatross", "title": "Albatross", "artist": "Corrosion of Conformity", "year": 1994 },
+            { "id": "armed-and-ready", "title": "Armed and Ready", "artist": "Michael Schenker Group", "year": 1980 },
+            { "id": "the-boys-are-back-in-town", "title": "The Boys Are Back in Town", "artist": "Thin Lizzy", "year": 1976 },
+            { "id": "fade-to-black", "title": "Fade to Black", "artist": "Metallica", "year": 1984 },
+            { "id": "orion", "title": "Orion", "artist": "Metallica", "year": 1986 },
+            { "id": "the-memory-remains", "title": "The Memory Remains", "artist": "Metallica", "year": 1997 },
+            { "id": "stacked-actors", "title": "Stacked Actors", "artist": "Foo Fighters", "year": 1999 },
+            { "id": "toxicity", "title": "Toxicity", "artist": "System of a Down", "year": 2001 },
+            { "id": "welcome-home-sanitarium", "title": "Welcome Home (Sanitarium)", "artist": "Metallica", "year": 1986 },
+            { "id": "wherever-i-may-roam", "title": "Wherever I May Roam", "artist": "Metallica", "year": 1991 }
+          ] },
+        { "id": "t5", "name": "Damaged Justice Tour", "venueSize": "Large", "isBonus": false,
+          "requirement": { "kind": "stars-per-song", "value": 3 },
+          "songs": [
+            { "id": "ace-of-spades", "title": "Ace of Spades", "artist": "Motörhead", "version": "regravada pela banda para o jogo (2008)", "year": 2008 },
+            { "id": "all-nightmare-long", "title": "All Nightmare Long", "artist": "Metallica", "year": 2008 },
+            { "id": "the-black-river", "title": "The Black River", "artist": "The Sword", "year": 2008 },
+            { "id": "frantic", "title": "Frantic", "artist": "Metallica", "year": 2003 },
+            { "id": "fuel", "title": "Fuel", "artist": "Metallica", "year": 1997 },
+            { "id": "hell-bent-for-leather", "title": "Hell Bent for Leather", "artist": "Judas Priest", "year": 1978 },
+            { "id": "hit-the-lights", "title": "Hit the Lights", "artist": "Metallica", "year": 1983 },
+            { "id": "mommys-little-monster", "title": "Mommy's Little Monster", "artist": "Social Distortion", "version": "Live", "year": 1998, "aliases": { "titles": ["Mommy's Little Monster (Live)"] } },
+            { "id": "one", "title": "One", "artist": "Metallica", "year": 1988 },
+            { "id": "war-inside-my-head", "title": "War Inside My Head", "artist": "Suicidal Tendencies", "year": 1990 }
+          ] },
+        { "id": "t6", "name": "The Meadowlands", "venueSize": "Large", "isBonus": false,
+          "requirement": { "kind": "stars-per-song", "value": 3 },
+          "songs": [
+            { "id": "am-i-evil", "title": "Am I Evil?", "artist": "Diamond Head", "year": 1982 },
+            { "id": "battery", "title": "Battery", "artist": "Metallica", "year": 1986 },
+            { "id": "blood-and-thunder", "title": "Blood and Thunder", "artist": "Mastodon", "year": 2004 },
+            { "id": "creeping-death", "title": "Creeping Death", "artist": "Metallica", "year": 1984 },
+            { "id": "master-of-puppets", "title": "Master of Puppets", "artist": "Metallica", "year": 1986 },
+            { "id": "mercyful-fate", "title": "Mercyful Fate", "artist": "Metallica", "year": 1998 },
+            { "id": "seek-and-destroy", "title": "Seek & Destroy", "artist": "Metallica", "year": 1983 },
+            { "id": "stone-cold-crazy", "title": "Stone Cold Crazy", "artist": "Queen", "year": 1974 }
+          ] },
+        { "id": "t7", "name": "Donington Park", "venueSize": "Epic", "isBonus": false,
+          "requirement": { "kind": "stars-per-song", "value": 3 },
+          "songs": [
+            { "id": "beautiful-mourning", "title": "Beautiful Mourning", "artist": "Machine Head", "year": 2007 },
+            { "id": "disposable-heroes", "title": "Disposable Heroes", "artist": "Metallica", "year": 1986 },
+            { "id": "dyers-eve", "title": "Dyers Eve", "artist": "Metallica", "year": 1988 },
+            { "id": "evil", "title": "Evil", "artist": "Mercyful Fate", "version": "regravada pela banda para o jogo (2008)", "year": 2008 },
+            { "id": "fight-fire-with-fire", "title": "Fight Fire With Fire", "artist": "Metallica", "year": 1984 },
+            { "id": "the-shortest-straw", "title": "The Shortest Straw", "artist": "Metallica", "year": 1988 },
+            { "id": "war-ensemble", "title": "War Ensemble", "artist": "Slayer", "year": 1990 },
+            { "id": "whiplash", "title": "Whiplash", "artist": "Metallica", "year": 1983 }
+          ] },
+        { "id": "t8", "name": "The Ice Cave", "venueSize": "Epic", "isBonus": false,
+          "requirement": { "kind": "stars-per-song", "value": 3 },
+          "note": { "pt": "Fase dos créditos.", "en": "The credits stage." },
+          "songs": [
+            { "id": "the-thing-that-should-not-be", "title": "The Thing That Should Not Be", "artist": "Metallica", "year": 1986 }
+          ] },
+        { "id": "t9", "name": "The Stone Nightclub", "venue": "The Stone (San Francisco)", "venueSize": "Small", "isBonus": false,
+          "requirement": { "kind": "stars-per-song", "value": 3 },
+          "note": { "pt": "No jogo, liberado depois da Ice Cave.", "en": "In the game, unlocked after The Ice Cave." },
+          "songs": [
+            { "id": "broken-beat-and-scarred", "title": "Broken, Beat & Scarred", "artist": "Metallica", "year": 2008 },
+            { "id": "cyanide", "title": "Cyanide", "artist": "Metallica", "year": 2008 },
+            { "id": "my-apocalypse", "title": "My Apocalypse", "artist": "Metallica", "year": 2008 }
+          ] }
+      ]
+    }
+  ],
+  "adaptations": [
+    {
+      "id": "star-totals",
+      "original": { "pt": "Cada tier exige um total de estrelas obtidas nas músicas disponíveis.", "en": "Each tier requires a total number of stars earned from the available songs." },
+      "adapted": { "pt": "Os totais exatos não foram encontrados nas fontes: o Career Studio usa uma média de 3 estrelas por música anterior.", "en": "The exact totals were not found in the sources: Career Studio uses an average of 3 stars per earlier song." }
+    },
+    {
+      "id": "band-career",
+      "original": { "pt": "Carreira de banda e carreiras individuais por instrumento, com ordens de dificuldade diferentes.", "en": "Band career and individual per-instrument careers, with different difficulty orders." },
+      "adapted": { "pt": "Só a carreira de banda está documentada. Escolha o instrumento no YARG; o Career Studio confere se suas charts o têm.", "en": "Only the band career is documented. Pick your instrument in YARG; Career Studio checks that your charts have it." }
+    },
+    {
+      "id": "venue-size",
+      "original": { "pt": "Cada tier acontece num local real ou fictício.", "en": "Each tier takes place at a real or fictional venue." },
+      "adapted": { "pt": "O tamanho de palco (VenueSize) de cada capítulo foi escolhido pelo Career Studio.", "en": "Each chapter's venue size (VenueSize) was chosen by Career Studio." }
+    }
+  ],
+  "unverified": [
+    { "pt": "A ordem das músicas dentro de cada tier não foi confirmada: a fonte lista em ordem alfabética.", "en": "The song order within each tier was not confirmed: the source lists them alphabetically." },
+    { "pt": "Os totais de estrelas exigidos por tier não foram encontrados.", "en": "The star totals required per tier were not found." },
+    { "pt": "As carreiras individuais por instrumento (outra ordem de tiers) não estão documentadas nas fontes usadas.", "en": "The individual per-instrument careers (different tier order) are not documented in the sources used." },
+    { "pt": "Nomes de local: a fonte cita \"Hammersmith Odeon\" no texto e \"Hammersmith Apollo\" na tabela; o template usa o da tabela como nome do tier.", "en": "Venue names: the source says \"Hammersmith Odeon\" in the text and \"Hammersmith Apollo\" in the table; the template uses the table's name for the tier." },
+    { "pt": "No PS3/Xbox 360, as músicas do Death Magnetic eram conteúdo baixável tocado na The Stone Nightclub; esta variante não as inclui.", "en": "On PS3/Xbox 360, the Death Magnetic songs were downloadable content played at The Stone Nightclub; this variant does not include them." }
+  ],
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/List_of_songs_in_Guitar_Hero:_Metallica", "title": "List of songs in Guitar Hero: Metallica (Wikipedia)", "accessed": "2026-12-12" },
+    { "url": "https://en.wikipedia.org/wiki/Guitar_Hero:_Metallica", "title": "Guitar Hero: Metallica (Wikipedia)", "accessed": "2026-12-12" }
+  ]
+}

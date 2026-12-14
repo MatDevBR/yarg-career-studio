@@ -1,0 +1,456 @@
+{
+ "found": 7,
+ "out_of": 7,
+ "page": 1,
+ "data": [
+  {
+   "chartId": 412434,
+   "md5": "05820beabd28cb74e5ec7bc621fc3bc5",
+   "chartHash": "iUfdkdAvUZdOnVDBjJuJ3SyVaOtIa_ULVhUrTYp8VD0=",
+   "groupId": -412434,
+   "name": "Paint it Black (The Rolling Stones cover)",
+   "artist": "The Black Dahlia Murder",
+   "album": "A Cold-Blooded Epitaph",
+   "genre": "Melodic Death Metal",
+   "year": "2002",
+   "charter": "SamLittlehorns",
+   "song_length": 158352,
+   "diff_guitar": 5,
+   "diff_bass": -1,
+   "diff_rhythm": -1,
+   "diff_drums": -1,
+   "diff_drums_real": -1,
+   "diff_keys": -1,
+   "diff_vocals": -1,
+   "diff_guitarghl": -1,
+   "diff_bassghl": -1,
+   "albumArtMd5": "b171d8d877681eb9c94c0ac3a56f0fec",
+   "hasVideoBackground": false,
+   "modifiedTime": "2023-03-09T06:58:30.000Z",
+   "icon": "slh",
+   "packName": null,
+   "pro_drums": false,
+   "five_lane_drums": false,
+   "notesData": {
+    "instruments": [
+     "guitar"
+    ],
+    "drumType": null,
+    "hasVocals": false,
+    "has2xKick": false,
+    "noteCounts": [
+     {
+      "instrument": "guitar",
+      "difficulty": "expert",
+      "count": 1234
+     }
+    ]
+   }
+  },
+  {
+   "chartId": 593362,
+   "md5": "99a249a6be706f31ea80f2b0b584fde5",
+   "chartHash": "30-VmfnTuVyTSBwe996aLmEV_PoWTb5aPf4RepXVK00=",
+   "groupId": -593362,
+   "name": "Paint It Black",
+   "artist": "The Rolling Stones",
+   "album": "Aftermath",
+   "genre": "Classic Rock",
+   "year": "1966",
+   "charter": "Neversoft & JohnieCanine",
+   "song_length": 233000,
+   "diff_guitar": 3,
+   "diff_bass": 3,
+   "diff_rhythm": 3,
+   "diff_drums": 2,
+   "diff_drums_real": -1,
+   "diff_keys": -1,
+   "diff_vocals": -1,
+   "diff_guitarghl": -1,
+   "diff_bassghl": -1,
+   "albumArtMd5": "6dfb0b1a9bc6f6a42d47830756b85fd5",
+   "hasVideoBackground": false,
+   "modifiedTime": "2026-03-31T20:45:19.207Z",
+   "icon": "johniecanine",
+   "packName": null,
+   "pro_drums": false,
+   "five_lane_drums": false,
+   "notesData": {
+    "instruments": [
+     "guitar",
+     "rhythm",
+     "drums"
+    ],
+    "drumType": 1,
+    "hasVocals": false,
+    "has2xKick": false,
+    "noteCounts": [
+     {
+      "instrument": "guitar",
+      "difficulty": "expert",
+      "count": 942
+     },
+     {
+      "instrument": "guitar",
+      "difficulty": "hard",
+      "count": 706
+     },
+     {
+      "instrument": "guitar",
+      "difficulty": "medium",
+      "count": 601
+     },
+     {
+      "instrument": "guitar",
+      "difficulty": "easy",
+      "count": 393
+     },
+     {
+      "instrument": "rhythm",
+      "difficulty": "expert",
+      "count": 1007
+     },
+     {
+      "instrument": "drums",
+      "difficulty": "expert",
+      "count": 1988
+     }
+    ]
+   }
+  },
+  {
+   "chartId": 451327,
+   "md5": "b6dfb3f889893712092bf0df16430ec1",
+   "chartHash": "bxD9oZcMAiIg3PAxqf-NHm-xUHSd_3y2u-mrk_t03_8=",
+   "groupId": -451327,
+   "name": "Paint It Black",
+   "artist": "The Rolling Stones",
+   "album": "Aftermath",
+   "genre": "Raga Rock",
+   "year": "1966",
+   "charter": "Youngblood",
+   "song_length": 226182,
+   "diff_guitar": -1,
+   "diff_bass": -1,
+   "diff_rhythm": -1,
+   "diff_drums": 3,
+   "diff_drums_real": -1,
+   "diff_keys": -1,
+   "diff_vocals": -1,
+   "diff_guitarghl": -1,
+   "diff_bassghl": -1,
+   "albumArtMd5": "24c12ce1a15758c79f2ac5e70ca04edd",
+   "hasVideoBackground": false,
+   "modifiedTime": "2025-10-16T20:45:02.200Z",
+   "icon": "drumhero",
+   "packName": null,
+   "pro_drums": true,
+   "five_lane_drums": false,
+   "notesData": {
+    "instruments": [
+     "drums"
+    ],
+    "drumType": 1,
+    "hasVocals": false,
+    "has2xKick": false,
+    "noteCounts": [
+     {
+      "instrument": "drums",
+      "difficulty": "expert",
+      "count": 1654
+     }
+    ]
+   }
+  },
+  {
+   "chartId": 795767,
+   "md5": "b3d9c436bd89c38e4068318fd3a1ae08",
+   "chartHash": "zT_5uR7zAJF7gB9Hj_n8H7DvvnXwqtpGHFq1A9dn-rM=",
+   "groupId": -795767,
+   "name": "Paint It Black",
+   "artist": "The Rolling Stones",
+   "album": "Aftermath",
+   "genre": "Raga Rock",
+   "year": "1966",
+   "charter": "FreeStyleGames, Youngblood",
+   "song_length": 226182,
+   "diff_guitar": 5,
+   "diff_bass": -1,
+   "diff_rhythm": -1,
+   "diff_drums": 3,
+   "diff_drums_real": -1,
+   "diff_keys": -1,
+   "diff_vocals": -1,
+   "diff_guitarghl": -1,
+   "diff_bassghl": -1,
+   "albumArtMd5": "24c12ce1a15758c79f2ac5e70ca04edd",
+   "hasVideoBackground": false,
+   "modifiedTime": "2026-11-11T17:22:18.776Z",
+   "icon": "ghtv5fret",
+   "packName": null,
+   "pro_drums": true,
+   "five_lane_drums": false,
+   "notesData": {
+    "instruments": [
+     "guitar",
+     "drums"
+    ],
+    "drumType": 1,
+    "hasVocals": false,
+    "has2xKick": false,
+    "noteCounts": [
+     {
+      "instrument": "guitar",
+      "difficulty": "expert",
+      "count": 748
+     },
+     {
+      "instrument": "guitar",
+      "difficulty": "hard",
+      "count": 604
+     },
+     {
+      "instrument": "guitar",
+      "difficulty": "medium",
+      "count": 415
+     },
+     {
+      "instrument": "guitar",
+      "difficulty": "easy",
+      "count": 320
+     },
+     {
+      "instrument": "drums",
+      "difficulty": "expert",
+      "count": 1654
+     },
+     {
+      "instrument": "drums",
+      "difficulty": "hard",
+      "count": 1593
+     },
+     {
+      "instrument": "drums",
+      "difficulty": "medium",
+      "count": 692
+     },
+     {
+      "instrument": "drums",
+      "difficulty": "easy",
+      "count": 536
+     }
+    ]
+   }
+  },
+  {
+   "chartId": 348560,
+   "md5": "ea98d105e9871fd3b8607c36a9d5c852",
+   "chartHash": "w7YmJUnsQO2BYzWhU0OqFG8GVGX0saYf4PBo231jE2E=",
+   "groupId": -348560,
+   "name": "Paint It Black",
+   "artist": "The Rolling Stones",
+   "album": "Aftermath",
+   "genre": "Rock",
+   "year": "1966",
+   "charter": "FreeStyleGames",
+   "song_length": 231779,
+   "diff_guitar": 4,
+   "diff_bass": -1,
+   "diff_rhythm": -1,
+   "diff_drums": -1,
+   "diff_drums_real": -1,
+   "diff_keys": -1,
+   "diff_vocals": -1,
+   "diff_guitarghl": 4,
+   "diff_bassghl": -1,
+   "albumArtMd5": "812340c4cb418797b45919688c89fe49",
+   "hasVideoBackground": true,
+   "modifiedTime": "2025-02-13T23:34:50.000Z",
+   "icon": "ghl",
+   "packName": "Guitar Hero Live",
+   "pro_drums": false,
+   "five_lane_drums": false,
+   "notesData": {
+    "instruments": [
+     "guitar",
+     "guitarghl"
+    ],
+    "drumType": null,
+    "hasVocals": true,
+    "has2xKick": false,
+    "noteCounts": [
+     {
+      "instrument": "guitar",
+      "difficulty": "expert",
+      "count": 751
+     },
+     {
+      "instrument": "guitar",
+      "difficulty": "hard",
+      "count": 606
+     },
+     {
+      "instrument": "guitar",
+      "difficulty": "medium",
+      "count": 414
+     },
+     {
+      "instrument": "guitar",
+      "difficulty": "easy",
+      "count": 320
+     },
+     {
+      "instrument": "guitarghl",
+      "difficulty": "expert",
+      "count": 751
+     },
+     {
+      "instrument": "guitarghl",
+      "difficulty": "hard",
+      "count": 606
+     },
+     {
+      "instrument": "guitarghl",
+      "difficulty": "medium",
+      "count": 416
+     },
+     {
+      "instrument": "guitarghl",
+      "difficulty": "easy",
+      "count": 321
+     }
+    ]
+   }
+  },
+  {
+   "chartId": 382040,
+   "md5": "a9b0ac6a7696abe3cbf85070fe1470b0",
+   "chartHash": "Jdw2teMa4gxfQF2kHjC_AaGFQQOd-B1TbuGcACYeQOM=",
+   "groupId": -382040,
+   "name": "Paint It, Black",
+   "artist": "The Rolling Stones",
+   "album": "Aftermath",
+   "genre": "Rock",
+   "year": "1966",
+   "charter": "Debugmod12",
+   "song_length": 203937,
+   "diff_guitar": 2,
+   "diff_bass": -1,
+   "diff_rhythm": -1,
+   "diff_drums": 2,
+   "diff_drums_real": -1,
+   "diff_keys": -1,
+   "diff_vocals": -1,
+   "diff_guitarghl": -1,
+   "diff_bassghl": -1,
+   "albumArtMd5": "aa5aa00dc426dff7ee6d8df5da522f7d",
+   "hasVideoBackground": false,
+   "modifiedTime": "2023-11-21T15:05:43.411Z",
+   "icon": "",
+   "packName": null,
+   "pro_drums": false,
+   "five_lane_drums": false,
+   "notesData": {
+    "instruments": [
+     "guitar",
+     "drums"
+    ],
+    "drumType": 1,
+    "hasVocals": false,
+    "has2xKick": false,
+    "noteCounts": [
+     {
+      "instrument": "guitar",
+      "difficulty": "expert",
+      "count": 552
+     },
+     {
+      "instrument": "drums",
+      "difficulty": "expert",
+      "count": 1335
+     }
+    ]
+   }
+  },
+  {
+   "chartId": 372287,
+   "md5": "b876558476bd1b53b97f2303ba213dc2",
+   "chartHash": "qzU7iqZ3xYxWimHoGUcxHYIbdyia7M_kSXxDRL71auI=",
+   "groupId": -372287,
+   "name": "Paint It Black",
+   "artist": "The Rolling Stones",
+   "album": "Aftermath",
+   "genre": "Classic Rock",
+   "year": "1966",
+   "charter": "Neversoft",
+   "song_length": 233000,
+   "diff_guitar": -1,
+   "diff_bass": -1,
+   "diff_rhythm": -1,
+   "diff_drums": -1,
+   "diff_drums_real": -1,
+   "diff_keys": -1,
+   "diff_vocals": -1,
+   "diff_guitarghl": -1,
+   "diff_bassghl": -1,
+   "albumArtMd5": "6dfb0b1a9bc6f6a42d47830756b85fd5",
+   "hasVideoBackground": false,
+   "modifiedTime": "2020-04-21T08:18:20.000Z",
+   "icon": "gh3",
+   "packName": "Guitar Hero III - Legends of Rock",
+   "pro_drums": false,
+   "five_lane_drums": false,
+   "notesData": {
+    "instruments": [
+     "guitar",
+     "bass"
+    ],
+    "drumType": null,
+    "hasVocals": false,
+    "has2xKick": false,
+    "noteCounts": [
+     {
+      "instrument": "guitar",
+      "difficulty": "expert",
+      "count": 942
+     },
+     {
+      "instrument": "guitar",
+      "difficulty": "hard",
+      "count": 706
+     },
+     {
+      "instrument": "guitar",
+      "difficulty": "medium",
+      "count": 601
+     },
+     {
+      "instrument": "guitar",
+      "difficulty": "easy",
+      "count": 393
+     },
+     {
+      "instrument": "bass",
+      "difficulty": "expert",
+      "count": 901
+     },
+     {
+      "instrument": "bass",
+      "difficulty": "hard",
+      "count": 675
+     },
+     {
+      "instrument": "bass",
+      "difficulty": "medium",
+      "count": 573
+     },
+     {
+      "instrument": "bass",
+      "difficulty": "easy",
+      "count": 375
+     }
+    ]
+   }
+  }
+ ]
+}

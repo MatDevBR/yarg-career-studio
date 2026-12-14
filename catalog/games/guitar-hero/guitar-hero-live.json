@@ -1,0 +1,535 @@
+{
+  "$schema": "../../schema/game-career.schema.json",
+  "format": "ycs-game-career",
+  "formatVersion": 1,
+  "kind": "game-recreation",
+  "id": "guitar-hero-live",
+  "revision": 1,
+  "unofficial": true,
+  "game": {
+    "title": "Guitar Hero Live",
+    "shortTitle": "GH Live",
+    "year": 2015,
+    "developer": "FreeStyleGames",
+    "platforms": [
+      "PlayStation 3",
+      "PlayStation 4",
+      "Wii U",
+      "Xbox 360",
+      "Xbox One",
+      "iOS"
+    ],
+    "platformReference": "Modo GH Live (disco): 42 músicas em 13 sets de bandas fictícias, em dois festivais. O GHTV não está incluído.",
+    "description": {
+      "pt": "Os sets do modo GH Live nos festivais Rock the Block e Sounddial, cada um tocado por uma banda fictícia.",
+      "en": "The GH Live mode sets at the Rock the Block and Sounddial festivals, each played by a fictional band."
+    },
+    "franchise": "guitar-hero"
+  },
+  "art": {
+    "accent": "#2b2d42",
+    "coverHint": "Capa do jogo (importe uma imagem sua; o Career Studio não distribui capas)."
+  },
+  "careers": [
+    {
+      "id": "gh-live",
+      "label": {
+        "pt": "GH Live (sets)",
+        "en": "GH Live (sets)"
+      },
+      "instrument": "guitar",
+      "unlock": "songs",
+      "structure": "reconstructed",
+      "note": {
+        "pt": "Um capítulo por set (local e banda), como a fonte registra para cada música. A ordem dos sets não está documentada.",
+        "en": "One chapter per set (venue and band), as the source records for each song. The order of the sets is not documented."
+      },
+      "tiers": [
+        {
+          "id": "set-1",
+          "name": "Broken Tide (Rock The Block: Cactus Joe's)",
+          "venue": "Rock The Block: Cactus Joe's",
+          "venueSize": "Starter",
+          "isBonus": false,
+          "requirement": {
+            "kind": "start"
+          },
+          "songs": [
+            {
+              "id": "keep-on-swinging",
+              "title": "Keep on Swinging",
+              "artist": "Rival Sons",
+              "year": 2012
+            },
+            {
+              "id": "r-u-mine",
+              "title": "R U Mine?",
+              "artist": "Arctic Monkeys",
+              "year": 2013
+            },
+            {
+              "id": "sundial",
+              "title": "Sundial",
+              "artist": "Wolfmother",
+              "year": 2009
+            }
+          ]
+        },
+        {
+          "id": "set-2",
+          "name": "VIP Party (Rock The Block: Cactus Joe's)",
+          "venue": "Rock The Block: Cactus Joe's",
+          "venueSize": "Starter",
+          "isBonus": false,
+          "requirement": {
+            "kind": "previous-tier",
+            "complete": "all"
+          },
+          "songs": [
+            {
+              "id": "paint-it-black",
+              "title": "Paint It Black",
+              "artist": "The Rolling Stones",
+              "year": 1966
+            },
+            {
+              "id": "tie-your-mother-down",
+              "title": "Tie Your Mother Down",
+              "artist": "Queen",
+              "year": 1976
+            },
+            {
+              "id": "won-t-get-fooled-again",
+              "title": "Won't Get Fooled Again",
+              "artist": "The Who",
+              "year": 1971
+            }
+          ]
+        },
+        {
+          "id": "set-3",
+          "name": "Fighthound (Rock The Block: Roadblock)",
+          "venue": "Rock The Block: Roadblock",
+          "venueSize": "Starter",
+          "isBonus": false,
+          "requirement": {
+            "kind": "previous-tier",
+            "complete": "all"
+          },
+          "songs": [
+            {
+              "id": "been-away-too-long",
+              "title": "Been Away Too Long",
+              "artist": "Soundgarden",
+              "year": 2012
+            },
+            {
+              "id": "mind-your-manners",
+              "title": "Mind Your Manners",
+              "artist": "Pearl Jam",
+              "year": 2013
+            },
+            {
+              "id": "nuclear-family",
+              "title": "Nuclear Family",
+              "artist": "Green Day",
+              "year": 2012
+            }
+          ]
+        },
+        {
+          "id": "set-4",
+          "name": "Vivid Screams (Rock The Block: Roadblock)",
+          "venue": "Rock The Block: Roadblock",
+          "venueSize": "Small",
+          "isBonus": false,
+          "requirement": {
+            "kind": "previous-tier",
+            "complete": "all"
+          },
+          "songs": [
+            {
+              "id": "lies",
+              "title": "Lies",
+              "artist": "Deap Vally",
+              "year": 2013
+            },
+            {
+              "id": "love-bites-so-do-i",
+              "title": "Love Bites (So Do I)",
+              "artist": "Halestorm",
+              "year": 2012
+            },
+            {
+              "id": "now",
+              "title": "Now",
+              "artist": "Paramore",
+              "year": 2013
+            }
+          ]
+        },
+        {
+          "id": "set-5",
+          "name": "The Jephson Hangout (Rock The Block: Strictland Park)",
+          "venue": "Rock The Block: Strictland Park",
+          "venueSize": "Small",
+          "isBonus": false,
+          "requirement": {
+            "kind": "previous-tier",
+            "complete": "all"
+          },
+          "songs": [
+            {
+              "id": "girls",
+              "title": "Girls",
+              "artist": "The 1975",
+              "year": 2013
+            },
+            {
+              "id": "grounds-for-divorce",
+              "title": "Grounds for Divorce",
+              "artist": "Elbow",
+              "year": 2008
+            },
+            {
+              "id": "lazaretto",
+              "title": "Lazaretto",
+              "artist": "Jack White",
+              "year": 2014
+            }
+          ]
+        },
+        {
+          "id": "set-6",
+          "name": "The Out-Outs (Rock The Block: Strictland Park)",
+          "venue": "Rock The Block: Strictland Park",
+          "venueSize": "Small",
+          "isBonus": false,
+          "requirement": {
+            "kind": "previous-tier",
+            "complete": "all"
+          },
+          "songs": [
+            {
+              "id": "california-king-bed",
+              "title": "California King Bed",
+              "artist": "Rihanna",
+              "year": 2010
+            },
+            {
+              "id": "here-s-to-never-growing-up",
+              "title": "Here's to Never Growing Up",
+              "artist": "Avril Lavigne",
+              "year": 2013
+            },
+            {
+              "id": "waking-up-in-vegas",
+              "title": "Waking Up in Vegas",
+              "artist": "Katy Perry",
+              "year": 2008
+            }
+          ]
+        },
+        {
+          "id": "set-7",
+          "name": "Quantum Freqs (Rock The Block: The Ledges)",
+          "venue": "Rock The Block: The Ledges",
+          "venueSize": "Medium",
+          "isBonus": false,
+          "requirement": {
+            "kind": "previous-tier",
+            "complete": "all"
+          },
+          "songs": [
+            {
+              "id": "bangarang-ft-sirah",
+              "title": "Bangarang (ft. Sirah)",
+              "artist": "Skrillex",
+              "year": 2011
+            },
+            {
+              "id": "berzerk",
+              "title": "Berzerk",
+              "artist": "Eminem",
+              "year": 2013
+            },
+            {
+              "id": "club-foot",
+              "title": "Club Foot",
+              "artist": "Kasabian",
+              "year": 2004
+            },
+            {
+              "id": "wastelands",
+              "title": "Wastelands",
+              "artist": "Linkin Park",
+              "year": 2014
+            }
+          ]
+        },
+        {
+          "id": "set-8",
+          "name": "Yearbook Ghosts (Rock The Block: The Ledges)",
+          "venue": "Rock The Block: The Ledges",
+          "venueSize": "Medium",
+          "isBonus": false,
+          "requirement": {
+            "kind": "previous-tier",
+            "complete": "all"
+          },
+          "songs": [
+            {
+              "id": "the-anthem",
+              "title": "The Anthem",
+              "artist": "Good Charlotte",
+              "year": 2002
+            },
+            {
+              "id": "everybody-talks",
+              "title": "Everybody Talks",
+              "artist": "Neon Trees",
+              "year": 2011
+            },
+            {
+              "id": "the-rock-show",
+              "title": "The Rock Show",
+              "artist": "Blink-182",
+              "year": 2001
+            }
+          ]
+        },
+        {
+          "id": "set-9",
+          "name": "Portland Cloud Orchestra (Sounddial: Barn Stage)",
+          "venue": "Sounddial: Barn Stage",
+          "venueSize": "Large",
+          "isBonus": false,
+          "requirement": {
+            "kind": "previous-tier",
+            "complete": "all"
+          },
+          "songs": [
+            {
+              "id": "ho-hey",
+              "title": "Ho Hey",
+              "artist": "The Lumineers",
+              "year": 2012
+            },
+            {
+              "id": "i-will-wait",
+              "title": "I Will Wait",
+              "artist": "Mumford & Sons",
+              "year": 2012
+            },
+            {
+              "id": "mountain-sound",
+              "title": "Mountain Sound",
+              "artist": "Of Monsters and Men",
+              "year": 2012
+            }
+          ]
+        },
+        {
+          "id": "set-10",
+          "name": "The Jephson Hangout (Sounddial: Barn Stage)",
+          "venue": "Sounddial: Barn Stage",
+          "venueSize": "Large",
+          "isBonus": false,
+          "requirement": {
+            "kind": "previous-tier",
+            "complete": "all"
+          },
+          "songs": [
+            {
+              "id": "counting-stars",
+              "title": "Counting Stars",
+              "artist": "OneRepublic",
+              "year": 2013
+            },
+            {
+              "id": "demons",
+              "title": "Demons",
+              "artist": "Imagine Dragons",
+              "year": 2012
+            },
+            {
+              "id": "when-you-were-young",
+              "title": "When You Were Young",
+              "artist": "The Killers",
+              "year": 2006
+            }
+          ]
+        },
+        {
+          "id": "set-11",
+          "name": "Broken Tide (Sounddial: Castle Stage)",
+          "venue": "Sounddial: Castle Stage",
+          "venueSize": "Large",
+          "isBonus": false,
+          "requirement": {
+            "kind": "previous-tier",
+            "complete": "all"
+          },
+          "songs": [
+            {
+              "id": "45",
+              "title": "45",
+              "artist": "The Gaslight Anthem",
+              "year": 2012
+            },
+            {
+              "id": "gold-on-the-ceiling",
+              "title": "Gold on the Ceiling",
+              "artist": "The Black Keys",
+              "year": 2011
+            },
+            {
+              "id": "little-monster",
+              "title": "Little Monster",
+              "artist": "Royal Blood",
+              "year": 2014
+            },
+            {
+              "id": "tragedy-time",
+              "title": "Tragedy + Time",
+              "artist": "Rise Against",
+              "year": 2014
+            },
+            {
+              "id": "victory-over-the-sun",
+              "title": "Victory Over the Sun",
+              "artist": "Biffy Clyro",
+              "year": 2013
+            }
+          ]
+        },
+        {
+          "id": "set-12",
+          "name": "Blackout Conspiracy (Sounddial: Fire Pit)",
+          "venue": "Sounddial: Fire Pit",
+          "venueSize": "Epic",
+          "isBonus": false,
+          "requirement": {
+            "kind": "previous-tier",
+            "complete": "all"
+          },
+          "songs": [
+            {
+              "id": "bones-exposed",
+              "title": "Bones Exposed",
+              "artist": "Of Mice & Men",
+              "year": 2014
+            },
+            {
+              "id": "king-for-a-day-ft-kellin-quinn",
+              "title": "King for a Day (ft. Kellin Quinn)",
+              "artist": "Pierce the Veil",
+              "year": 2012
+            },
+            {
+              "id": "shadow-moses",
+              "title": "Shadow Moses",
+              "artist": "Bring Me the Horizon",
+              "year": 2013
+            }
+          ]
+        },
+        {
+          "id": "set-13",
+          "name": "Our Pasts Collide (Sounddial: Fire Pit)",
+          "venue": "Sounddial: Fire Pit",
+          "venueSize": "Epic",
+          "isBonus": false,
+          "requirement": {
+            "kind": "previous-tier",
+            "complete": "all"
+          },
+          "songs": [
+            {
+              "id": "the-kill",
+              "title": "The Kill",
+              "artist": "Thirty Seconds to Mars",
+              "year": 2005
+            },
+            {
+              "id": "lived-a-lie",
+              "title": "Lived a Lie",
+              "artist": "You Me at Six",
+              "year": 2014
+            },
+            {
+              "id": "my-songs-know-what-you-did-in-the-dark-light-em-up",
+              "title": "My Songs Know What You Did in the Dark (Light Em Up)",
+              "artist": "Fall Out Boy",
+              "year": 2013
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "adaptations": [
+    {
+      "id": "six-fret",
+      "original": {
+        "pt": "O jogo usa uma guitarra de 6 botões (3 brancos e 3 pretos).",
+        "en": "The game uses a 6-button guitar (3 white and 3 black)."
+      },
+      "adapted": {
+        "pt": "Use qualquer chart da música que você tenha. O controle de 6 botões não é exigido nem conferido.",
+        "en": "Use any chart of the song you have. The 6-button controller is neither required nor checked."
+      }
+    },
+    {
+      "id": "sets",
+      "original": {
+        "pt": "Sets contínuos de 3 a 5 músicas, liberados em ordem.",
+        "en": "Continuous sets of 3 to 5 songs, unlocked in order."
+      },
+      "adapted": {
+        "pt": "Cada set vira um capítulo; o próximo exige concluir todas as músicas do anterior.",
+        "en": "Each set becomes a chapter; the next requires completing every song of the previous one."
+      }
+    },
+    {
+      "id": "video",
+      "original": {
+        "pt": "Vídeo em primeira pessoa com público e banda reagindo.",
+        "en": "First-person video with crowd and band reacting."
+      },
+      "adapted": {
+        "pt": "Não reproduzido.",
+        "en": "Not reproduced."
+      }
+    },
+    {
+      "id": "venue-size",
+      "original": {
+        "pt": "Cada tier acontece num local.",
+        "en": "Each tier happens at a venue."
+      },
+      "adapted": {
+        "pt": "O tamanho de palco (VenueSize) de cada capítulo foi escolhido pelo Career Studio para acompanhar a progressão.",
+        "en": "Each chapter's venue size (VenueSize) was chosen by Career Studio to follow the progression."
+      }
+    }
+  ],
+  "unverified": [
+    {
+      "pt": "A ordem dos sets e a ordem das músicas dentro de cada set não foram confirmadas: os sets seguem a ordem alfabética do local e da banda, e as músicas, a da fonte.",
+      "en": "The order of the sets and of the songs within each set were not confirmed: sets follow the alphabetical order of venue and band, and songs follow the source."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/List_of_songs_in_Guitar_Hero_Live",
+      "title": "List of songs in Guitar Hero Live (Wikipedia)",
+      "accessed": "2026-12-12"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Guitar_Hero_Live",
+      "title": "Guitar Hero Live (Wikipedia)",
+      "accessed": "2026-12-12"
+    }
+  ]
+}

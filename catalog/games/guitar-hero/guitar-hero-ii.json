@@ -1,0 +1,1429 @@
+{
+  "$schema": "../../schema/game-career.schema.json",
+  "format": "ycs-game-career",
+  "formatVersion": 1,
+  "kind": "game-recreation",
+  "id": "guitar-hero-ii",
+  "revision": 2,
+  "unofficial": true,
+  "game": {
+    "title": "Guitar Hero II",
+    "shortTitle": "GH2",
+    "year": 2006,
+    "developer": "Harmonix",
+    "platforms": [
+      "PlayStation 2",
+      "Xbox 360"
+    ],
+    "platformReference": "PS2: 40 músicas em 8 tiers. Xbox 360: 48 músicas em 8 tiers, com outra ordem e 2 bônus a mais.",
+    "description": {
+      "pt": "A carreira de guitarra em 8 tiers, de \"Opening Licks\" a \"Face-Melters\", com encores, nas versões de PlayStation 2 e Xbox 360.",
+      "en": "The guitar career in 8 tiers, from \"Opening Licks\" to \"Face-Melters\", with encores, in the PlayStation 2 and Xbox 360 versions."
+    },
+    "franchise": "guitar-hero"
+  },
+  "art": {
+    "accent": "#f26522",
+    "coverHint": "Capa do jogo (importe uma imagem sua; o Career Studio não distribui capas)."
+  },
+  "careers": [
+    {
+      "id": "career-ps2",
+      "label": {
+        "pt": "Carreira (PlayStation 2)",
+        "en": "Career (PlayStation 2)"
+      },
+      "instrument": "guitar",
+      "platforms": [
+        "PlayStation 2"
+      ],
+      "unlock": "songs",
+      "structure": "original",
+      "tiers": [
+        {
+          "id": "t1",
+          "name": "Opening Licks",
+          "venueSize": "Starter",
+          "isBonus": false,
+          "requirement": {
+            "kind": "start"
+          },
+          "songs": [
+            {
+              "id": "shout-at-the-devil",
+              "title": "Shout at the Devil",
+              "artist": "Mötley Crüe",
+              "version": "cover (WaveGroup Sound)",
+              "year": 1983
+            },
+            {
+              "id": "mother",
+              "title": "Mother",
+              "artist": "Danzig",
+              "version": "cover (WaveGroup Sound)",
+              "year": 1988
+            },
+            {
+              "id": "surrender",
+              "title": "Surrender",
+              "artist": "Cheap Trick",
+              "version": "cover (WaveGroup Sound)",
+              "year": 1978
+            },
+            {
+              "id": "woman",
+              "title": "Woman",
+              "artist": "Wolfmother",
+              "version": "cover (WaveGroup Sound)",
+              "year": 2006
+            },
+            {
+              "id": "tonight-i-m-gonna-rock-you-tonight",
+              "title": "Tonight I'm Gonna Rock You Tonight",
+              "artist": "Spinal Tap",
+              "version": "cover (WaveGroup Sound)",
+              "year": 1984,
+              "role": "encore"
+            }
+          ]
+        },
+        {
+          "id": "t2",
+          "name": "Amp Warmers",
+          "venueSize": "Starter",
+          "isBonus": false,
+          "requirement": {
+            "kind": "previous-tier",
+            "complete": "all"
+          },
+          "songs": [
+            {
+              "id": "strutter",
+              "title": "Strutter",
+              "artist": "Kiss",
+              "version": "cover (WaveGroup Sound)",
+              "year": 1974
+            },
+            {
+              "id": "heart-shaped-box",
+              "title": "Heart-Shaped Box",
+              "artist": "Nirvana",
+              "version": "cover (WaveGroup Sound)",
+              "year": 1993
+            },
+            {
+              "id": "message-in-a-bottle",
+              "title": "Message in a Bottle",
+              "artist": "The Police",
+              "version": "cover (WaveGroup Sound)",
+              "year": 1979
+            },
+            {
+              "id": "you-really-got-me",
+              "title": "You Really Got Me",
+              "artist": "Van Halen",
+              "version": "cover (WaveGroup Sound)",
+              "year": 1978
+            },
+            {
+              "id": "carry-on-wayward-son",
+              "title": "Carry On Wayward Son",
+              "artist": "Kansas",
+              "version": "cover (WaveGroup Sound)",
+              "year": 1976,
+              "role": "encore"
+            }
+          ]
+        },
+        {
+          "id": "t3",
+          "name": "String-Snappers",
+          "venueSize": "Small",
+          "isBonus": false,
+          "requirement": {
+            "kind": "previous-tier",
+            "complete": "all"
+          },
+          "songs": [
+            {
+              "id": "monkey-wrench",
+              "title": "Monkey Wrench",
+              "artist": "Foo Fighters",
+              "version": "cover (WaveGroup Sound)",
+              "year": 1997
+            },
+            {
+              "id": "them-bones",
+              "title": "Them Bones",
+              "artist": "Alice in Chains",
+              "version": "cover (WaveGroup Sound)",
+              "year": 1992
+            },
+            {
+              "id": "search-and-destroy",
+              "title": "Search and Destroy",
+              "artist": "Iggy Pop and the Stooges",
+              "version": "cover (WaveGroup Sound)",
+              "year": 1973
+            },
+            {
+              "id": "tattooed-love-boys",
+              "title": "Tattooed Love Boys",
+              "artist": "The Pretenders",
+              "version": "cover (WaveGroup Sound)",
+              "year": 1980
+            },
+            {
+              "id": "war-pigs",
+              "title": "War Pigs",
+              "artist": "Black Sabbath",
+              "version": "cover (WaveGroup Sound)",
+              "year": 1970,
+              "role": "encore"
+            }
+          ]
+        },
+        {
+          "id": "t4",
+          "name": "Thrash and Burn",
+          "venueSize": "Small",
+          "isBonus": false,
+          "requirement": {
+            "kind": "previous-tier",
+            "complete": "all"
+          },
+          "songs": [
+            {
+              "id": "cherry-pie",
+              "title": "Cherry Pie",
+              "artist": "Warrant",
+              "version": "cover (WaveGroup Sound)",
+              "year": 1990
+            },
+            {
+              "id": "who-was-in-my-room-last-night",
+              "title": "Who Was in My Room Last Night?",
+              "artist": "The Butthole Surfers",
+              "version": "cover (WaveGroup Sound)",
+              "year": 1993
+            },
+            {
+              "id": "girlfriend",
+              "title": "Girlfriend",
+              "artist": "Matthew Sweet",
+              "version": "cover (WaveGroup Sound)",
+              "year": 1991
+            },
+            {
+              "id": "can-t-you-hear-me-knockin",
+              "title": "Can't You Hear Me Knockin'",
+              "artist": "The Rolling Stones",
+              "version": "cover (WaveGroup Sound)",
+              "year": 1971
+            },
+            {
+              "id": "sweet-child-o-mine",
+              "title": "Sweet Child o' Mine",
+              "artist": "Guns N' Roses",
+              "version": "cover (WaveGroup Sound)",
+              "year": 1987,
+              "role": "encore"
+            }
+          ]
+        },
+        {
+          "id": "t5",
+          "name": "Return of the Shred",
+          "venueSize": "Medium",
+          "isBonus": false,
+          "requirement": {
+            "kind": "previous-tier",
+            "complete": "all"
+          },
+          "songs": [
+            {
+              "id": "killing-in-the-name",
+              "title": "Killing in the Name",
+              "artist": "Rage Against the Machine",
+              "version": "cover (WaveGroup Sound)",
+              "year": 1992
+            },
+            {
+              "id": "john-the-fisherman",
+              "title": "John the Fisherman",
+              "artist": "Primus",
+              "year": 1990
+            },
+            {
+              "id": "freya",
+              "title": "Freya",
+              "artist": "The Sword",
+              "version": "cover (WaveGroup Sound)",
+              "year": 2006
+            },
+            {
+              "id": "bad-reputation",
+              "title": "Bad Reputation",
+              "artist": "Thin Lizzy",
+              "version": "cover (WaveGroup Sound)",
+              "year": 1977
+            },
+            {
+              "id": "last-child",
+              "title": "Last Child",
+              "artist": "Aerosmith",
+              "version": "cover (WaveGroup Sound)",
+              "year": 1976,
+              "role": "encore"
+            }
+          ]
+        },
+        {
+          "id": "t6",
+          "name": "Relentless Riffs",
+          "venueSize": "Large",
+          "isBonus": false,
+          "requirement": {
+            "kind": "previous-tier",
+            "complete": "all"
+          },
+          "songs": [
+            {
+              "id": "crazy-on-you",
+              "title": "Crazy on You",
+              "artist": "Heart",
+              "version": "cover (WaveGroup Sound)",
+              "year": 1976
+            },
+            {
+              "id": "trippin-on-a-hole-in-a-paper-heart",
+              "title": "Trippin' on a Hole in a Paper Heart",
+              "artist": "Stone Temple Pilots",
+              "version": "cover (WaveGroup Sound)",
+              "year": 1996
+            },
+            {
+              "id": "rock-this-town",
+              "title": "Rock This Town",
+              "artist": "Stray Cats",
+              "version": "cover (WaveGroup Sound)",
+              "year": 1981
+            },
+            {
+              "id": "jessica",
+              "title": "Jessica",
+              "artist": "The Allman Brothers Band",
+              "version": "cover (WaveGroup Sound)",
+              "year": 1973
+            },
+            {
+              "id": "stop",
+              "title": "Stop",
+              "artist": "Jane's Addiction",
+              "year": 1990,
+              "role": "encore"
+            }
+          ]
+        },
+        {
+          "id": "t7",
+          "name": "Furious Fretwork",
+          "venueSize": "Large",
+          "isBonus": false,
+          "requirement": {
+            "kind": "previous-tier",
+            "complete": "all"
+          },
+          "songs": [
+            {
+              "id": "madhouse",
+              "title": "Madhouse",
+              "artist": "Anthrax",
+              "version": "cover (WaveGroup Sound)",
+              "year": 1985
+            },
+            {
+              "id": "carry-me-home",
+              "title": "Carry Me Home",
+              "artist": "The Living End",
+              "version": "cover (WaveGroup Sound)",
+              "year": 2000
+            },
+            {
+              "id": "laid-to-rest",
+              "title": "Laid to Rest",
+              "artist": "Lamb of God",
+              "version": "cover (WaveGroup Sound)",
+              "year": 2004
+            },
+            {
+              "id": "psychobilly-freakout",
+              "title": "Psychobilly Freakout",
+              "artist": "Reverend Horton Heat",
+              "version": "cover (WaveGroup Sound)",
+              "year": 1990
+            },
+            {
+              "id": "yyz",
+              "title": "YYZ",
+              "artist": "Rush",
+              "version": "cover (WaveGroup Sound)",
+              "year": 1981,
+              "role": "encore"
+            }
+          ]
+        },
+        {
+          "id": "t8",
+          "name": "Face-Melters",
+          "venueSize": "Epic",
+          "isBonus": false,
+          "requirement": {
+            "kind": "previous-tier",
+            "complete": "all"
+          },
+          "songs": [
+            {
+              "id": "beast-and-the-harlot",
+              "title": "Beast and the Harlot",
+              "artist": "Avenged Sevenfold",
+              "version": "cover (WaveGroup Sound)",
+              "year": 2006
+            },
+            {
+              "id": "institutionalized",
+              "title": "Institutionalized",
+              "artist": "Suicidal Tendencies",
+              "version": "cover (WaveGroup Sound)",
+              "year": 1983
+            },
+            {
+              "id": "misirlou",
+              "title": "Misirlou",
+              "artist": "Dick Dale",
+              "version": "cover (WaveGroup Sound)",
+              "year": 1962
+            },
+            {
+              "id": "hangar-18",
+              "title": "Hangar 18",
+              "artist": "Megadeth",
+              "version": "cover (WaveGroup Sound)",
+              "year": 1990
+            },
+            {
+              "id": "free-bird",
+              "title": "Free Bird",
+              "artist": "Lynyrd Skynyrd",
+              "version": "cover (WaveGroup Sound)",
+              "year": 1973,
+              "role": "encore"
+            }
+          ]
+        },
+        {
+          "id": "bonus",
+          "name": "Bonus Songs",
+          "venueSize": "NotSpecified",
+          "isBonus": true,
+          "requirement": {
+            "kind": "start"
+          },
+          "songs": [
+            {
+              "id": "arterial-black",
+              "title": "Arterial Black",
+              "artist": "Drist",
+              "year": 2006,
+              "role": "bonus"
+            },
+            {
+              "id": "collide",
+              "title": "Collide",
+              "artist": "Anarchy Club",
+              "year": 2006,
+              "role": "bonus"
+            },
+            {
+              "id": "elephant-bones",
+              "title": "Elephant Bones",
+              "artist": "That Handsome Devil",
+              "year": 2006,
+              "role": "bonus"
+            },
+            {
+              "id": "fall-of-pangea",
+              "title": "Fall of Pangea",
+              "artist": "Valient Thorr",
+              "year": 2006,
+              "role": "bonus"
+            },
+            {
+              "id": "ftk",
+              "title": "FTK",
+              "artist": "VAGIANT",
+              "year": 2006,
+              "role": "bonus"
+            },
+            {
+              "id": "gemini",
+              "title": "Gemini",
+              "artist": "Brian Kahanek",
+              "year": 2004,
+              "role": "bonus"
+            },
+            {
+              "id": "jordan",
+              "title": "Jordan",
+              "artist": "Buckethead",
+              "year": 2006,
+              "role": "bonus"
+            },
+            {
+              "id": "laughtrack",
+              "title": "Laughtrack",
+              "artist": "The Acro-Brats",
+              "year": 2006,
+              "role": "bonus"
+            },
+            {
+              "id": "less-talk-more-rokk",
+              "title": "Less Talk More Rokk",
+              "artist": "Freezepop",
+              "year": 2006,
+              "role": "bonus"
+            },
+            {
+              "id": "the-light-that-blinds",
+              "title": "The Light That Blinds",
+              "artist": "Shadows Fall",
+              "year": 2004,
+              "role": "bonus"
+            },
+            {
+              "id": "mr-fix-it",
+              "title": "Mr. Fix It",
+              "artist": "The Amazing Crowns",
+              "year": 2000,
+              "role": "bonus"
+            },
+            {
+              "id": "the-new-black",
+              "title": "The New Black",
+              "artist": "Every Time I Die",
+              "year": 2006,
+              "role": "bonus"
+            },
+            {
+              "id": "one-for-the-road",
+              "title": "One for the Road",
+              "artist": "The Breaking Wheel",
+              "year": 2006,
+              "role": "bonus"
+            },
+            {
+              "id": "parasite",
+              "title": "Parasite",
+              "artist": "The Neighborhoods",
+              "year": 2006,
+              "role": "bonus"
+            },
+            {
+              "id": "push-push-lady-lightning",
+              "title": "Push Push (Lady Lightning)",
+              "artist": "Bang Camaro",
+              "year": 2006,
+              "role": "bonus"
+            },
+            {
+              "id": "radium-eyes",
+              "title": "Radium Eyes",
+              "artist": "Count Zero",
+              "year": 2006,
+              "role": "bonus"
+            },
+            {
+              "id": "raw-dog",
+              "title": "Raw Dog",
+              "artist": "The Last Vegas",
+              "year": 2006,
+              "role": "bonus"
+            },
+            {
+              "id": "red-lottery",
+              "title": "Red Lottery",
+              "artist": "Megasus",
+              "year": 2006,
+              "role": "bonus"
+            },
+            {
+              "id": "six",
+              "title": "Six",
+              "artist": "All That Remains",
+              "year": 2006,
+              "role": "bonus"
+            },
+            {
+              "id": "soy-bomb",
+              "title": "Soy Bomb",
+              "artist": "Honest Bob and the Factory-to-Dealer Incentives",
+              "year": 2006,
+              "role": "bonus"
+            },
+            {
+              "id": "thunderhorse",
+              "title": "Thunderhorse",
+              "artist": "Dethklok",
+              "year": 2006,
+              "role": "bonus"
+            },
+            {
+              "id": "trogdor",
+              "title": "Trogdor",
+              "artist": "Strong Bad",
+              "year": 2003,
+              "role": "bonus"
+            },
+            {
+              "id": "x-stream",
+              "title": "X-Stream",
+              "artist": "Voivod",
+              "year": 2006,
+              "role": "bonus"
+            },
+            {
+              "id": "yes-we-can",
+              "title": "Yes We Can",
+              "artist": "Made in Mexico",
+              "year": 2006,
+              "role": "bonus"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "career-x360",
+      "label": {
+        "pt": "Carreira (Xbox 360)",
+        "en": "Career (Xbox 360)"
+      },
+      "instrument": "guitar",
+      "platforms": [
+        "Xbox 360"
+      ],
+      "unlock": "songs",
+      "structure": "original",
+      "note": {
+        "pt": "Tem 8 músicas a mais na carreira e outra distribuição entre os tiers.",
+        "en": "Has 8 more career songs and a different split between tiers."
+      },
+      "tiers": [
+        {
+          "id": "t1",
+          "name": "Opening Licks",
+          "venueSize": "Starter",
+          "isBonus": false,
+          "requirement": {
+            "kind": "start"
+          },
+          "songs": [
+            {
+              "id": "surrender",
+              "title": "Surrender",
+              "artist": "Cheap Trick",
+              "version": "cover (WaveGroup Sound)",
+              "year": 1978
+            },
+            {
+              "id": "possum-kingdom",
+              "title": "Possum Kingdom",
+              "artist": "Toadies",
+              "year": 1994
+            },
+            {
+              "id": "heart-shaped-box",
+              "title": "Heart-Shaped Box",
+              "artist": "Nirvana",
+              "version": "cover (WaveGroup Sound)",
+              "year": 1993
+            },
+            {
+              "id": "salvation",
+              "title": "Salvation",
+              "artist": "Rancid",
+              "version": "cover (WaveGroup Sound)",
+              "year": 1994
+            },
+            {
+              "id": "strutter",
+              "title": "Strutter",
+              "artist": "Kiss",
+              "version": "cover (WaveGroup Sound)",
+              "year": 1974
+            },
+            {
+              "id": "shout-at-the-devil",
+              "title": "Shout at the Devil",
+              "artist": "Mötley Crüe",
+              "version": "cover (WaveGroup Sound)",
+              "year": 1983,
+              "role": "encore"
+            }
+          ]
+        },
+        {
+          "id": "t2",
+          "name": "Amp Warmers",
+          "venueSize": "Starter",
+          "isBonus": false,
+          "requirement": {
+            "kind": "previous-tier",
+            "complete": "all"
+          },
+          "songs": [
+            {
+              "id": "mother",
+              "title": "Mother",
+              "artist": "Danzig",
+              "version": "cover (WaveGroup Sound)",
+              "year": 1988
+            },
+            {
+              "id": "life-wasted",
+              "title": "Life Wasted",
+              "artist": "Pearl Jam",
+              "version": "cover (WaveGroup Sound)",
+              "year": 2006
+            },
+            {
+              "id": "cherry-pie",
+              "title": "Cherry Pie",
+              "artist": "Warrant",
+              "version": "cover (WaveGroup Sound)",
+              "year": 1990
+            },
+            {
+              "id": "woman",
+              "title": "Woman",
+              "artist": "Wolfmother",
+              "version": "cover (WaveGroup Sound)",
+              "year": 2006
+            },
+            {
+              "id": "you-really-got-me",
+              "title": "You Really Got Me",
+              "artist": "Van Halen",
+              "version": "cover (WaveGroup Sound)",
+              "year": 1978
+            },
+            {
+              "id": "tonight-i-m-gonna-rock-you-tonight",
+              "title": "Tonight I'm Gonna Rock You Tonight",
+              "artist": "Spinal Tap",
+              "version": "cover (WaveGroup Sound)",
+              "year": 1984,
+              "role": "encore"
+            }
+          ]
+        },
+        {
+          "id": "t3",
+          "name": "String-Snappers",
+          "venueSize": "Small",
+          "isBonus": false,
+          "requirement": {
+            "kind": "previous-tier",
+            "complete": "all"
+          },
+          "songs": [
+            {
+              "id": "carry-on-wayward-son",
+              "title": "Carry On Wayward Son",
+              "artist": "Kansas",
+              "version": "cover (WaveGroup Sound)",
+              "year": 1976
+            },
+            {
+              "id": "search-and-destroy",
+              "title": "Search and Destroy",
+              "artist": "Iggy Pop and the Stooges",
+              "version": "cover (WaveGroup Sound)",
+              "year": 1973
+            },
+            {
+              "id": "message-in-a-bottle",
+              "title": "Message in a Bottle",
+              "artist": "The Police",
+              "version": "cover (WaveGroup Sound)",
+              "year": 1979
+            },
+            {
+              "id": "billion-dollar-babies",
+              "title": "Billion Dollar Babies",
+              "artist": "Alice Cooper",
+              "version": "cover (WaveGroup Sound)",
+              "year": 1973
+            },
+            {
+              "id": "them-bones",
+              "title": "Them Bones",
+              "artist": "Alice in Chains",
+              "version": "cover (WaveGroup Sound)",
+              "year": 1992
+            },
+            {
+              "id": "war-pigs",
+              "title": "War Pigs",
+              "artist": "Black Sabbath",
+              "version": "cover (WaveGroup Sound)",
+              "year": 1970,
+              "role": "encore"
+            }
+          ]
+        },
+        {
+          "id": "t4",
+          "name": "Thrash and Burn",
+          "venueSize": "Small",
+          "isBonus": false,
+          "requirement": {
+            "kind": "previous-tier",
+            "complete": "all"
+          },
+          "songs": [
+            {
+              "id": "monkey-wrench",
+              "title": "Monkey Wrench",
+              "artist": "Foo Fighters",
+              "version": "cover (WaveGroup Sound)",
+              "year": 1997
+            },
+            {
+              "id": "hush",
+              "title": "Hush",
+              "artist": "Deep Purple",
+              "version": "cover (WaveGroup Sound)",
+              "year": 1968
+            },
+            {
+              "id": "girlfriend",
+              "title": "Girlfriend",
+              "artist": "Matthew Sweet",
+              "version": "cover (WaveGroup Sound)",
+              "year": 1991
+            },
+            {
+              "id": "who-was-in-my-room-last-night",
+              "title": "Who Was in My Room Last Night?",
+              "artist": "The Butthole Surfers",
+              "version": "cover (WaveGroup Sound)",
+              "year": 1993
+            },
+            {
+              "id": "can-t-you-hear-me-knockin",
+              "title": "Can't You Hear Me Knockin'",
+              "artist": "The Rolling Stones",
+              "version": "cover (WaveGroup Sound)",
+              "year": 1971
+            },
+            {
+              "id": "sweet-child-o-mine",
+              "title": "Sweet Child o' Mine",
+              "artist": "Guns N' Roses",
+              "version": "cover (WaveGroup Sound)",
+              "year": 1987,
+              "role": "encore"
+            }
+          ]
+        },
+        {
+          "id": "t5",
+          "name": "Return of the Shred",
+          "venueSize": "Medium",
+          "isBonus": false,
+          "requirement": {
+            "kind": "previous-tier",
+            "complete": "all"
+          },
+          "songs": [
+            {
+              "id": "rock-and-roll-hoochie-koo",
+              "title": "Rock and Roll, Hoochie Koo",
+              "artist": "Rick Derringer",
+              "version": "cover (WaveGroup Sound)",
+              "year": 1973
+            },
+            {
+              "id": "tattooed-love-boys",
+              "title": "Tattooed Love Boys",
+              "artist": "The Pretenders",
+              "version": "cover (WaveGroup Sound)",
+              "year": 1980
+            },
+            {
+              "id": "john-the-fisherman",
+              "title": "John the Fisherman",
+              "artist": "Primus",
+              "year": 1990
+            },
+            {
+              "id": "jessica",
+              "title": "Jessica",
+              "artist": "The Allman Brothers Band",
+              "version": "cover (WaveGroup Sound)",
+              "year": 1973
+            },
+            {
+              "id": "bad-reputation",
+              "title": "Bad Reputation",
+              "artist": "Thin Lizzy",
+              "version": "cover (WaveGroup Sound)",
+              "year": 1977
+            },
+            {
+              "id": "last-child",
+              "title": "Last Child",
+              "artist": "Aerosmith",
+              "version": "cover (WaveGroup Sound)",
+              "year": 1976,
+              "role": "encore"
+            }
+          ]
+        },
+        {
+          "id": "t6",
+          "name": "Relentless Riffs",
+          "venueSize": "Large",
+          "isBonus": false,
+          "requirement": {
+            "kind": "previous-tier",
+            "complete": "all"
+          },
+          "songs": [
+            {
+              "id": "crazy-on-you",
+              "title": "Crazy on You",
+              "artist": "Heart",
+              "version": "cover (WaveGroup Sound)",
+              "year": 1976
+            },
+            {
+              "id": "trippin-on-a-hole-in-a-paper-heart",
+              "title": "Trippin' on a Hole in a Paper Heart",
+              "artist": "Stone Temple Pilots",
+              "version": "cover (WaveGroup Sound)",
+              "year": 1996
+            },
+            {
+              "id": "dead",
+              "title": "Dead!",
+              "artist": "My Chemical Romance",
+              "year": 2006
+            },
+            {
+              "id": "killing-in-the-name",
+              "title": "Killing in the Name",
+              "artist": "Rage Against the Machine",
+              "version": "cover (WaveGroup Sound)",
+              "year": 1992
+            },
+            {
+              "id": "freya",
+              "title": "Freya",
+              "artist": "The Sword",
+              "version": "cover (WaveGroup Sound)",
+              "year": 2006
+            },
+            {
+              "id": "stop",
+              "title": "Stop",
+              "artist": "Jane's Addiction",
+              "year": 1990,
+              "role": "encore"
+            }
+          ]
+        },
+        {
+          "id": "t7",
+          "name": "Furious Fretwork",
+          "venueSize": "Large",
+          "isBonus": false,
+          "requirement": {
+            "kind": "previous-tier",
+            "complete": "all"
+          },
+          "songs": [
+            {
+              "id": "madhouse",
+              "title": "Madhouse",
+              "artist": "Anthrax",
+              "version": "cover (WaveGroup Sound)",
+              "year": 1985
+            },
+            {
+              "id": "the-trooper",
+              "title": "The Trooper",
+              "artist": "Iron Maiden",
+              "version": "cover (WaveGroup Sound)",
+              "year": 1983
+            },
+            {
+              "id": "rock-this-town",
+              "title": "Rock This Town",
+              "artist": "Stray Cats",
+              "version": "cover (WaveGroup Sound)",
+              "year": 1981
+            },
+            {
+              "id": "laid-to-rest",
+              "title": "Laid to Rest",
+              "artist": "Lamb of God",
+              "version": "cover (WaveGroup Sound)",
+              "year": 2004
+            },
+            {
+              "id": "psychobilly-freakout",
+              "title": "Psychobilly Freakout",
+              "artist": "Reverend Horton Heat",
+              "version": "cover (WaveGroup Sound)",
+              "year": 1990
+            },
+            {
+              "id": "yyz",
+              "title": "YYZ",
+              "artist": "Rush",
+              "version": "cover (WaveGroup Sound)",
+              "year": 1981,
+              "role": "encore"
+            }
+          ]
+        },
+        {
+          "id": "t8",
+          "name": "Face-Melters",
+          "venueSize": "Epic",
+          "isBonus": false,
+          "requirement": {
+            "kind": "previous-tier",
+            "complete": "all"
+          },
+          "songs": [
+            {
+              "id": "beast-and-the-harlot",
+              "title": "Beast and the Harlot",
+              "artist": "Avenged Sevenfold",
+              "version": "cover (WaveGroup Sound)",
+              "year": 2006
+            },
+            {
+              "id": "carry-me-home",
+              "title": "Carry Me Home",
+              "artist": "The Living End",
+              "version": "cover (WaveGroup Sound)",
+              "year": 2000
+            },
+            {
+              "id": "institutionalized",
+              "title": "Institutionalized",
+              "artist": "Suicidal Tendencies",
+              "version": "cover (WaveGroup Sound)",
+              "year": 1983
+            },
+            {
+              "id": "misirlou",
+              "title": "Misirlou",
+              "artist": "Dick Dale",
+              "version": "cover (WaveGroup Sound)",
+              "year": 1962
+            },
+            {
+              "id": "hangar-18",
+              "title": "Hangar 18",
+              "artist": "Megadeth",
+              "version": "cover (WaveGroup Sound)",
+              "year": 1990
+            },
+            {
+              "id": "free-bird",
+              "title": "Free Bird",
+              "artist": "Lynyrd Skynyrd",
+              "version": "cover (WaveGroup Sound)",
+              "year": 1973,
+              "role": "encore"
+            }
+          ]
+        },
+        {
+          "id": "bonus",
+          "name": "Bonus Songs",
+          "venueSize": "NotSpecified",
+          "isBonus": true,
+          "requirement": {
+            "kind": "start"
+          },
+          "songs": [
+            {
+              "id": "arterial-black",
+              "title": "Arterial Black",
+              "artist": "Drist",
+              "year": 2006,
+              "role": "bonus"
+            },
+            {
+              "id": "collide",
+              "title": "Collide",
+              "artist": "Anarchy Club",
+              "year": 2006,
+              "role": "bonus"
+            },
+            {
+              "id": "drink-up",
+              "title": "Drink Up",
+              "artist": "Ounce of Self",
+              "year": 2006,
+              "role": "bonus"
+            },
+            {
+              "id": "elephant-bones",
+              "title": "Elephant Bones",
+              "artist": "That Handsome Devil",
+              "year": 2006,
+              "role": "bonus"
+            },
+            {
+              "id": "fall-of-pangea",
+              "title": "Fall of Pangea",
+              "artist": "Valient Thorr",
+              "year": 2006,
+              "role": "bonus"
+            },
+            {
+              "id": "ftk",
+              "title": "FTK",
+              "artist": "VAGIANT",
+              "year": 2006,
+              "role": "bonus"
+            },
+            {
+              "id": "gemini",
+              "title": "Gemini",
+              "artist": "Brian Kahanek",
+              "year": 2004,
+              "role": "bonus"
+            },
+            {
+              "id": "jordan",
+              "title": "Jordan",
+              "artist": "Buckethead",
+              "year": 2006,
+              "role": "bonus"
+            },
+            {
+              "id": "kicked-to-the-curb",
+              "title": "Kicked to the Curb",
+              "artist": "Noble Rot",
+              "year": 2006,
+              "role": "bonus"
+            },
+            {
+              "id": "laughtrack",
+              "title": "Laughtrack",
+              "artist": "The Acro-Brats",
+              "year": 2006,
+              "role": "bonus"
+            },
+            {
+              "id": "less-talk-more-rokk",
+              "title": "Less Talk More Rokk",
+              "artist": "Freezepop",
+              "year": 2006,
+              "role": "bonus"
+            },
+            {
+              "id": "the-light-that-blinds",
+              "title": "The Light That Blinds",
+              "artist": "Shadows Fall",
+              "year": 2004,
+              "role": "bonus"
+            },
+            {
+              "id": "mr-fix-it",
+              "title": "Mr. Fix It",
+              "artist": "The Amazing Crowns",
+              "year": 2000,
+              "role": "bonus"
+            },
+            {
+              "id": "the-new-black",
+              "title": "The New Black",
+              "artist": "Every Time I Die",
+              "year": 2006,
+              "role": "bonus"
+            },
+            {
+              "id": "one-for-the-road",
+              "title": "One for the Road",
+              "artist": "The Breaking Wheel",
+              "year": 2006,
+              "role": "bonus"
+            },
+            {
+              "id": "parasite",
+              "title": "Parasite",
+              "artist": "The Neighborhoods",
+              "year": 2006,
+              "role": "bonus"
+            },
+            {
+              "id": "push-push-lady-lightning",
+              "title": "Push Push (Lady Lightning)",
+              "artist": "Bang Camaro",
+              "year": 2006,
+              "role": "bonus"
+            },
+            {
+              "id": "radium-eyes",
+              "title": "Radium Eyes",
+              "artist": "Count Zero",
+              "year": 2006,
+              "role": "bonus"
+            },
+            {
+              "id": "raw-dog",
+              "title": "Raw Dog",
+              "artist": "The Last Vegas",
+              "year": 2006,
+              "role": "bonus"
+            },
+            {
+              "id": "red-lottery",
+              "title": "Red Lottery",
+              "artist": "Megasus",
+              "year": 2006,
+              "role": "bonus"
+            },
+            {
+              "id": "six",
+              "title": "Six",
+              "artist": "All That Remains",
+              "year": 2006,
+              "role": "bonus"
+            },
+            {
+              "id": "soy-bomb",
+              "title": "Soy Bomb",
+              "artist": "Honest Bob and the Factory-to-Dealer Incentives",
+              "year": 2006,
+              "role": "bonus"
+            },
+            {
+              "id": "thunderhorse",
+              "title": "Thunderhorse",
+              "artist": "Dethklok",
+              "year": 2006,
+              "role": "bonus"
+            },
+            {
+              "id": "trogdor",
+              "title": "Trogdor",
+              "artist": "Strong Bad",
+              "year": 2003,
+              "role": "bonus"
+            },
+            {
+              "id": "x-stream",
+              "title": "X-Stream",
+              "artist": "Voivod",
+              "year": 2006,
+              "role": "bonus"
+            },
+            {
+              "id": "yes-we-can",
+              "title": "Yes We Can",
+              "artist": "Made in Mexico",
+              "year": 2006,
+              "role": "bonus"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dlc": {
+    "platforms": ["Xbox 360"],
+    "note": {
+      "pt": "Só na versão de Xbox 360, em pacotes de 3 músicas ou avulsas; fora da loja desde 1º/04/2014. Os Track Packs 1 a 4 são covers (coluna \"Master recording?\" da fonte) e trazem músicas do primeiro Guitar Hero.",
+      "en": "Xbox 360 version only, in 3-song packs or as singles; off the store since April 1, 2014. Track Packs 1 to 4 are covers (the source's \"Master recording?\" column) and bring songs from the first Guitar Hero."
+    },
+    "packs": [
+      {
+        "id": "guitar-hero-track-pack-1", "name": "Guitar Hero Track Pack 1", "released": "2007-04-11",
+        "songs": [
+          { "id": "dlc-bark-at-the-moon", "title": "Bark at the Moon", "artist": "Ozzy Osbourne", "version": "cover", "year": 1983 },
+          { "id": "dlc-hey-you", "title": "Hey You", "artist": "The Exies", "version": "cover", "year": 2004 },
+          { "id": "dlc-ace-of-spades", "title": "Ace of Spades", "artist": "Motörhead", "version": "cover", "year": 1980 }
+        ]
+      },
+      {
+        "id": "guitar-hero-track-pack-2", "name": "Guitar Hero Track Pack 2", "released": "2007-04-11",
+        "songs": [
+          { "id": "dlc-killer-queen", "title": "Killer Queen", "artist": "Queen", "version": "cover", "year": 1974 },
+          { "id": "dlc-take-it-off", "title": "Take It Off", "artist": "The Donnas", "version": "cover", "year": 2002 },
+          { "id": "dlc-frankenstein", "title": "Frankenstein", "artist": "The Edgar Winter Group", "version": "cover", "year": 1973 }
+        ]
+      },
+      {
+        "id": "guitar-hero-track-pack-3", "name": "Guitar Hero Track Pack 3", "released": "2007-04-11",
+        "songs": [
+          { "id": "dlc-higher-ground", "title": "Higher Ground", "artist": "Red Hot Chili Peppers", "version": "cover", "year": 1989 },
+          { "id": "dlc-infected", "title": "Infected", "artist": "Bad Religion", "version": "cover", "year": 1994 },
+          { "id": "dlc-stellar", "title": "Stellar", "artist": "Incubus", "version": "cover", "year": 2000 }
+        ]
+      },
+      {
+        "id": "guitar-hero-track-pack-4", "name": "Guitar Hero Track Pack 4", "released": "2007-07-11",
+        "songs": [
+          { "id": "dlc-i-wanna-be-sedated", "title": "I Wanna Be Sedated", "artist": "The Ramones", "version": "cover", "year": 1978 },
+          { "id": "dlc-smoke-on-the-water", "title": "Smoke on the Water", "artist": "Deep Purple", "version": "cover", "year": 1972 },
+          { "id": "dlc-youve-got-another-thing-comin", "title": "You've Got Another Thing Comin'", "artist": "Judas Priest", "version": "cover", "year": 1982 }
+        ]
+      },
+      {
+        "id": "my-chemical-romance-pack", "name": "My Chemical Romance Pack", "released": "2007-08-14",
+        "songs": [
+          { "id": "dlc-famous-last-words", "title": "Famous Last Words", "artist": "My Chemical Romance", "year": 2006 },
+          { "id": "dlc-teenagers", "title": "Teenagers", "artist": "My Chemical Romance", "year": 2006 },
+          { "id": "dlc-this-is-how-i-disappear", "title": "This Is How I Disappear", "artist": "My Chemical Romance", "year": 2006 }
+        ]
+      },
+      {
+        "id": "guitar-hero-indie-label-pack", "name": "Guitar Hero Indie Label Pack", "released": "2007-09-28",
+        "songs": [
+          { "id": "dlc-detonation", "title": "Detonation", "artist": "Trivium", "year": 2006 },
+          { "id": "dlc-exs-and-ohs", "title": "Ex's And Oh's", "artist": "Atreyu", "year": 2006 },
+          { "id": "dlc-bury-the-hatchet", "title": "Bury the Hatchet", "artist": "Protest the Hero", "year": 2005 }
+        ]
+      },
+      {
+        "id": "single", "name": "Single", "released": "2007-10-15",
+        "songs": [
+          { "id": "dlc-sin-documentos", "title": "Sin Documentos", "artist": "Los Rodríguez", "year": 1993 },
+          { "id": "dlc-sept", "title": "Sept", "artist": "Pleymo", "year": 2006 },
+          { "id": "dlc-exile", "title": "Exile", "artist": "Soilwork", "year": 2007 }
+        ]
+      },
+      {
+        "id": "guitar-hero-indie-label-pack-ii", "name": "Guitar Hero Indie Label Pack II", "released": "2007-11-29",
+        "songs": [
+          { "id": "dlc-the-state-of-massachusetts", "title": "The State of Massachusetts", "artist": "Dropkick Murphys", "year": 2007 },
+          { "id": "dlc-you-should-be-ashamed-of-myself", "title": "You Should Be Ashamed of Myself", "artist": "The Bled", "year": 2007 },
+          { "id": "dlc-memories-of-the-grove", "title": "Memories of the Grove", "artist": "Maylene and the Sons of Disaster", "year": 2007 }
+        ]
+      }
+    ]
+  },
+  "adaptations": [
+    {
+      "id": "encores",
+      "original": {
+        "pt": "O encore só aparece depois de tocar as outras músicas do tier.",
+        "en": "The encore only appears after playing the tier's other songs."
+      },
+      "adapted": {
+        "pt": "O encore é a última música do tier, marcada como \"Encore\". O YARG libera todas as músicas do capítulo juntas.",
+        "en": "The encore is the tier's last song, marked \"Encore\". YARG unlocks all of a chapter's songs together."
+      }
+    },
+    {
+      "id": "unlock-rule",
+      "original": {
+        "pt": "Um tier é concluído com 3 a 5 músicas (conforme a dificuldade) e o encore.",
+        "en": "A tier is completed with 3 to 5 songs (depending on difficulty) and the encore."
+      },
+      "adapted": {
+        "pt": "Exige concluir todas as músicas do tier anterior, encore incluído.",
+        "en": "Requires completing every song of the previous tier, encore included."
+      }
+    },
+    {
+      "id": "store",
+      "original": {
+        "pt": "Músicas bônus compradas na loja com o dinheiro ganho na carreira.",
+        "en": "Bonus songs bought in the store with money earned in the career."
+      },
+      "adapted": {
+        "pt": "Capítulo bônus liberado desde o início (o YARG não tem dinheiro nem loja).",
+        "en": "Bonus chapter unlocked from the start (YARG has no money or store)."
+      }
+    },
+    {
+      "id": "covers",
+      "original": {
+        "pt": "Parte das músicas são regravações (covers) feitas para o jogo.",
+        "en": "Some songs are re-recordings (covers) made for the game."
+      },
+      "adapted": {
+        "pt": "A versão aparece como informação. Qualquer chart da música serve, inclusive da gravação original.",
+        "en": "The version is shown for information. Any chart of the song works, including the original recording."
+      }
+    },
+    {
+      "id": "venue-size",
+      "original": {
+        "pt": "Cada tier acontece num local.",
+        "en": "Each tier happens at a venue."
+      },
+      "adapted": {
+        "pt": "O tamanho de palco (VenueSize) de cada capítulo foi escolhido pelo Career Studio para acompanhar a progressão.",
+        "en": "Each chapter's venue size (VenueSize) was chosen by Career Studio to follow the progression."
+      }
+    },
+    {
+      "id": "dlc-chapters",
+      "original": {
+        "pt": "As músicas de DLC não fazem parte dos tiers da carreira do jogo.",
+        "en": "DLC songs are not part of the game's career tiers."
+      },
+      "adapted": {
+        "pt": "Se você escolher, o Career Studio inclui as DLCs que estão na sua biblioteca como capítulos à parte, um por ano de lançamento, liberados desde o início ou depois da carreira.",
+        "en": "If you choose to, Career Studio adds the DLC songs in your library as separate chapters, one per release year, unlocked from the start or after the career."
+      }
+    }
+  ],
+  "unverified": [
+    {
+      "pt": "A ordem dentro de cada tier segue a chave de ordenação da tabela da fonte; não foi conferida no jogo.",
+      "en": "The order within each tier follows the sort key of the source table; it was not checked in the game."
+    },
+    {
+      "pt": "A fonte cita 8 locais (de Nilbog High School a Stonehenge), mas não diz qual tier acontece em cada um.",
+      "en": "The source names 8 venues (from Nilbog High School to Stonehenge) but does not say which tier happens at each."
+    },
+    {
+      "pt": "A ordem das músicas bônus não foi confirmada (usada a ordem alfabética).",
+      "en": "The order of the bonus songs was not confirmed (alphabetical order is used)."
+    },
+    {
+      "pt": "DLC: a ordem dentro de cada ano segue a data de lançamento da fonte. Cada música foi conferida só na tabela da fonte, não no jogo.",
+      "en": "DLC: the order within each year follows the source's release dates. Each song was checked only against the source table, not in the game."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/List_of_songs_in_Guitar_Hero_II",
+      "title": "List of songs in Guitar Hero II (Wikipedia)",
+      "accessed": "2026-12-12"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Guitar_Hero_II",
+      "title": "Guitar Hero II (Wikipedia)",
+      "accessed": "2026-12-12"
+    },
+    {
+      "url": "https://en.wikipedia.org/w/index.php?title=List_of_songs_in_Guitar_Hero_II&oldid=1391080527#Downloadable_content",
+      "title": "List of songs in Guitar Hero II — Downloadable content (Wikipedia), rev. 1391080527",
+      "accessed": "2026-12-12"
+    }
+  ]
+}

@@ -1,0 +1,813 @@
+{
+ "found": 23,
+ "out_of": 23,
+ "page": 1,
+ "data": [
+  {
+   "chartId": 434614,
+   "md5": "0f9d8f1ac3194d5850ad5e101be9cdf5",
+   "chartHash": "ds5MxiDoPbaT4Uvzbcav0hFpJIiQfTjeb4Ez2oQJHa4=",
+   "groupId": -434614,
+   "name": "Through the Fire and Flames (DragonForce Cover)",
+   "artist": "Melodicka Bros",
+   "album": "Through the Fire and Flames (DragonForce Cover) - Single",
+   "genre": "Acoustic",
+   "year": "2020",
+   "charter": "thyhappylittletree",
+   "song_length": 326839,
+   "diff_guitar": 4,
+   "diff_bass": -1,
+   "diff_rhythm": -1,
+   "diff_drums": -1,
+   "diff_drums_real": -1,
+   "diff_keys": -1,
+   "diff_vocals": -1,
+   "diff_guitarghl": -1,
+   "diff_bassghl": -1,
+   "albumArtMd5": "748b973571659a5f8ac7e319ba7c1801",
+   "hasVideoBackground": false,
+   "modifiedTime": "2025-07-02T23:58:45.000Z",
+   "icon": "indp",
+   "packName": "Small Charters United",
+   "pro_drums": false,
+   "five_lane_drums": false,
+   "notesData": {
+    "instruments": [
+     "guitar"
+    ],
+    "drumType": null,
+    "hasVocals": false,
+    "has2xKick": false,
+    "noteCounts": [
+     {
+      "instrument": "guitar",
+      "difficulty": "expert",
+      "count": 1819
+     }
+    ]
+   }
+  },
+  {
+   "chartId": 593417,
+   "md5": "88c8f711b69068d130e0aac98f589dfa",
+   "chartHash": "cz8C7l8Uo7XEo6-_Zl6t1mxPEsM8jpA66SFJoKGNH4g=",
+   "groupId": -593417,
+   "name": "Through The Fire & Flames",
+   "artist": "Dragonforce",
+   "album": "Inhuman Rampage",
+   "genre": "Power Metal/Speed Metal",
+   "year": "2006",
+   "charter": "Neversoft & JohnieCanine",
+   "song_length": 442363,
+   "diff_guitar": 6,
+   "diff_bass": 3,
+   "diff_rhythm": 6,
+   "diff_drums": 6,
+   "diff_drums_real": -1,
+   "diff_keys": -1,
+   "diff_vocals": -1,
+   "diff_guitarghl": -1,
+   "diff_bassghl": -1,
+   "albumArtMd5": "88ec7c42c7a9914e6e7f505d2a95352a",
+   "hasVideoBackground": false,
+   "modifiedTime": "2026-03-31T23:51:41.222Z",
+   "icon": "johniecanine",
+   "packName": null,
+   "pro_drums": false,
+   "five_lane_drums": false,
+   "notesData": {
+    "instruments": [
+     "guitar",
+     "guitarcoop",
+     "rhythm",
+     "bass",
+     "drums"
+    ],
+    "drumType": 1,
+    "hasVocals": false,
+    "has2xKick": true,
+    "noteCounts": [
+     {
+      "instrument": "guitar",
+      "difficulty": "expert",
+      "count": 3722
+     },
+     {
+      "instrument": "guitar",
+      "difficulty": "hard",
+      "count": 2723
+     },
+     {
+      "instrument": "guitar",
+      "difficulty": "medium",
+      "count": 1823
+     },
+     {
+      "instrument": "guitar",
+      "difficulty": "easy",
+      "count": 1102
+     },
+     {
+      "instrument": "guitarcoop",
+      "difficulty": "expert",
+      "count": 3587
+     },
+     {
+      "instrument": "guitarcoop",
+      "difficulty": "hard",
+      "count": 2700
+     },
+     {
+      "instrument": "guitarcoop",
+      "difficulty": "medium",
+      "count": 1803
+     },
+     {
+      "instrument": "guitarcoop",
+      "difficulty": "easy",
+      "count": 1110
+     },
+     {
+      "instrument": "rhythm",
+      "difficulty": "expert",
+      "count": 3251
+     },
+     {
+      "instrument": "rhythm",
+      "difficulty": "hard",
+      "count": 2494
+     },
+     {
+      "instrument": "rhythm",
+      "difficulty": "medium",
+      "count": 1638
+     },
+     {
+      "instrument": "rhythm",
+      "difficulty": "easy",
+      "count": 1013
+     },
+     {
+      "instrument": "bass",
+      "difficulty": "expert",
+      "count": 2388
+     },
+     {
+      "instrument": "drums",
+      "difficulty": "expert",
+      "count": 5468
+     }
+    ]
+   }
+  },
+  {
+   "chartId": 372247,
+   "md5": "5d507f0a02821ac2e5569c4697c452c7",
+   "chartHash": "A7BQGgdhfB4DKDUH6tR7hb4G16dHFoUMG2YAwe3DiLU=",
+   "groupId": -372247,
+   "name": "Through The Fire & Flames",
+   "artist": "Dragonforce",
+   "album": "Inhuman Rampage",
+   "genre": "Power Metal/Speed Metal",
+   "year": "2006",
+   "charter": "Neversoft",
+   "song_length": 442363,
+   "diff_guitar": -1,
+   "diff_bass": -1,
+   "diff_rhythm": -1,
+   "diff_drums": -1,
+   "diff_drums_real": -1,
+   "diff_keys": -1,
+   "diff_vocals": -1,
+   "diff_guitarghl": -1,
+   "diff_bassghl": -1,
+   "albumArtMd5": "88ec7c42c7a9914e6e7f505d2a95352a",
+   "hasVideoBackground": false,
+   "modifiedTime": "2020-04-21T08:18:19.000Z",
+   "icon": "gh3",
+   "packName": "Guitar Hero III - Legends of Rock",
+   "pro_drums": false,
+   "five_lane_drums": false,
+   "notesData": {
+    "instruments": [
+     "guitar"
+    ],
+    "drumType": null,
+    "hasVocals": false,
+    "has2xKick": false,
+    "noteCounts": [
+     {
+      "instrument": "guitar",
+      "difficulty": "expert",
+      "count": 3722
+     },
+     {
+      "instrument": "guitar",
+      "difficulty": "hard",
+      "count": 2723
+     },
+     {
+      "instrument": "guitar",
+      "difficulty": "medium",
+      "count": 1823
+     },
+     {
+      "instrument": "guitar",
+      "difficulty": "easy",
+      "count": 1102
+     }
+    ]
+   }
+  },
+  {
+   "chartId": 407242,
+   "md5": "72f4b27c6f4522eb25d839e44efea8f7",
+   "chartHash": "Vo0H96YyLtqoiePEhXdG7M54OTTWJ5qJfbyQveFQsU0=",
+   "groupId": -407242,
+   "name": "Through the Fire & Flames (DragonForce cover)",
+   "artist": "Housebound Ska Collective",
+   "album": "Single",
+   "genre": "Ska",
+   "year": "2021",
+   "charter": "SanicStudios",
+   "song_length": 442800,
+   "diff_guitar": 4,
+   "diff_bass": -1,
+   "diff_rhythm": -1,
+   "diff_drums": -1,
+   "diff_drums_real": -1,
+   "diff_keys": -1,
+   "diff_vocals": -1,
+   "diff_guitarghl": -1,
+   "diff_bassghl": -1,
+   "albumArtMd5": "5b79187f3f8deb55e10c8a3f56e2cab7",
+   "hasVideoBackground": false,
+   "modifiedTime": "2024-02-01T19:32:24.000Z",
+   "icon": "ss",
+   "packName": null,
+   "pro_drums": false,
+   "five_lane_drums": false,
+   "notesData": {
+    "instruments": [
+     "guitar"
+    ],
+    "drumType": null,
+    "hasVocals": false,
+    "has2xKick": false,
+    "noteCounts": [
+     {
+      "instrument": "guitar",
+      "difficulty": "expert",
+      "count": 1942
+     }
+    ]
+   }
+  },
+  {
+   "chartId": 392437,
+   "md5": "2c82ffa4ebdfde3c5ad60f44dee2f3f4",
+   "chartHash": "NVhteYPTAPY8Oiuih7GlqFR3oMm09ffneeIOErsyJmU=",
+   "groupId": -392437,
+   "name": "Through The Fire And Flames SHITTYFLUTED",
+   "artist": "Shittyflute",
+   "album": "Dragonforce Medleys Pack",
+   "genre": "Extreme Flute Metal",
+   "year": "2016",
+   "charter": "GHX",
+   "song_length": 440728,
+   "diff_guitar": 12,
+   "diff_bass": -1,
+   "diff_rhythm": -1,
+   "diff_drums": -1,
+   "diff_drums_real": -1,
+   "diff_keys": -1,
+   "diff_vocals": -1,
+   "diff_guitarghl": -1,
+   "diff_bassghl": -1,
+   "albumArtMd5": "0e7fa0c2825156c9568d014fde0da2ff",
+   "hasVideoBackground": false,
+   "modifiedTime": "2023-09-16T07:53:19.000Z",
+   "icon": "ghx2setlist",
+   "packName": "Custom Songs Central",
+   "pro_drums": false,
+   "five_lane_drums": false,
+   "notesData": {
+    "instruments": [
+     "guitar"
+    ],
+    "drumType": null,
+    "hasVocals": false,
+    "has2xKick": false,
+    "noteCounts": [
+     {
+      "instrument": "guitar",
+      "difficulty": "expert",
+      "count": 3263
+     }
+    ]
+   }
+  },
+  {
+   "chartId": 372561,
+   "md5": "1bf5b410c16f0a4782ba67d476c42b8e",
+   "chartHash": "wYp39VYw03_e_BbL-dJ3jPwh4J0idm5MlEWQC-3-r0M=",
+   "groupId": -372561,
+   "name": "Through the Fire and Flames (Live)",
+   "artist": "DragonForce",
+   "album": "In the Line of Fire... Larger Than Live",
+   "genre": "Power Metal",
+   "year": "2015",
+   "charter": "GuitarZero132",
+   "song_length": 459160,
+   "diff_guitar": 6,
+   "diff_bass": -1,
+   "diff_rhythm": -1,
+   "diff_drums": -1,
+   "diff_drums_real": -1,
+   "diff_keys": -1,
+   "diff_vocals": -1,
+   "diff_guitarghl": -1,
+   "diff_bassghl": -1,
+   "albumArtMd5": "710e5d0fe4e73e9339c990c693632a03",
+   "hasVideoBackground": false,
+   "modifiedTime": "2021-06-19T17:38:07.000Z",
+   "icon": "guitarzerodlc",
+   "packName": null,
+   "pro_drums": false,
+   "five_lane_drums": false,
+   "notesData": {
+    "instruments": [
+     "guitar"
+    ],
+    "drumType": null,
+    "hasVocals": false,
+    "has2xKick": false,
+    "noteCounts": [
+     {
+      "instrument": "guitar",
+      "difficulty": "expert",
+      "count": 3252
+     },
+     {
+      "instrument": "guitar",
+      "difficulty": "hard",
+      "count": 2353
+     },
+     {
+      "instrument": "guitar",
+      "difficulty": "medium",
+      "count": 1603
+     },
+     {
+      "instrument": "guitar",
+      "difficulty": "easy",
+      "count": 1070
+     }
+    ]
+   }
+  },
+  {
+   "chartId": 372561,
+   "md5": "1bf5b410c16f0a4782ba67d476c42b8e",
+   "chartHash": "wYp39VYw03_e_BbL-dJ3jPwh4J0idm5MlEWQC-3-r0M=",
+   "groupId": -372561,
+   "name": "Through the Fire and Flames (Live)",
+   "artist": "DragonForce",
+   "album": "In the Line of Fire... Larger Than Live",
+   "genre": "Power Metal",
+   "year": "2015",
+   "charter": "GuitarZero132",
+   "song_length": 459160,
+   "diff_guitar": 6,
+   "diff_bass": -1,
+   "diff_rhythm": -1,
+   "diff_drums": -1,
+   "diff_drums_real": -1,
+   "diff_keys": -1,
+   "diff_vocals": -1,
+   "diff_guitarghl": -1,
+   "diff_bassghl": -1,
+   "albumArtMd5": "710e5d0fe4e73e9339c990c693632a03",
+   "hasVideoBackground": false,
+   "modifiedTime": "2023-09-16T07:26:04.000Z",
+   "icon": "guitarzerodlc",
+   "packName": "Custom Songs Central",
+   "pro_drums": false,
+   "five_lane_drums": false,
+   "notesData": {
+    "instruments": [
+     "guitar"
+    ],
+    "drumType": null,
+    "hasVocals": false,
+    "has2xKick": false,
+    "noteCounts": [
+     {
+      "instrument": "guitar",
+      "difficulty": "expert",
+      "count": 3252
+     },
+     {
+      "instrument": "guitar",
+      "difficulty": "hard",
+      "count": 2353
+     },
+     {
+      "instrument": "guitar",
+      "difficulty": "medium",
+      "count": 1603
+     },
+     {
+      "instrument": "guitar",
+      "difficulty": "easy",
+      "count": 1070
+     }
+    ]
+   }
+  },
+  {
+   "chartId": 792564,
+   "md5": "b45d4d41f2d6cbaa34b456a250d1bcf6",
+   "chartHash": "nOr1MZZySEmGwgIMHberrsbrhQCYe0DxBxbdCUoVfcQ=",
+   "groupId": -792564,
+   "name": "Through the Fire and Flames",
+   "artist": "Dragonforce",
+   "album": "Inhuman Rampage",
+   "genre": "Power Metal",
+   "year": "2006",
+   "charter": "Youngblood",
+   "song_length": 441182,
+   "diff_guitar": -1,
+   "diff_bass": -1,
+   "diff_rhythm": -1,
+   "diff_drums": 5,
+   "diff_drums_real": -1,
+   "diff_keys": -1,
+   "diff_vocals": -1,
+   "diff_guitarghl": -1,
+   "diff_bassghl": -1,
+   "albumArtMd5": "eaf77268dc79131ecca9c4455a965e65",
+   "hasVideoBackground": false,
+   "modifiedTime": "2026-10-08T21:31:24.000Z",
+   "icon": "drumhero",
+   "packName": null,
+   "pro_drums": true,
+   "five_lane_drums": false,
+   "notesData": {
+    "instruments": [
+     "drums"
+    ],
+    "drumType": 1,
+    "hasVocals": false,
+    "has2xKick": true,
+    "noteCounts": [
+     {
+      "instrument": "drums",
+      "difficulty": "expert",
+      "count": 5431
+     }
+    ]
+   }
+  },
+  {
+   "chartId": 526735,
+   "md5": "8d84952963e7ed46a593d3e6877a19aa",
+   "chartHash": "CvWDnrVqzdmSCtYpK_Jx99F66w6rF6P4FYxSmukVg_A=",
+   "groupId": -526735,
+   "name": "Through The Fire and Flames",
+   "artist": "Dragonforce",
+   "album": "Inhuman Rampage",
+   "genre": "Power Metal",
+   "year": "2006",
+   "charter": "MrOriginalityCH",
+   "song_length": 441236,
+   "diff_guitar": 7,
+   "diff_bass": 7,
+   "diff_rhythm": -1,
+   "diff_drums": 7,
+   "diff_drums_real": -1,
+   "diff_keys": 7,
+   "diff_vocals": -1,
+   "diff_guitarghl": 7,
+   "diff_bassghl": 7,
+   "albumArtMd5": "d6cf88e9d7c92ada13f166b916bce1c8",
+   "hasVideoBackground": false,
+   "modifiedTime": "2026-01-25T07:19:43.000Z",
+   "icon": "originality",
+   "packName": null,
+   "pro_drums": false,
+   "five_lane_drums": false,
+   "notesData": {
+    "instruments": [
+     "guitar"
+    ],
+    "drumType": null,
+    "hasVocals": false,
+    "has2xKick": false,
+    "noteCounts": [
+     {
+      "instrument": "guitar",
+      "difficulty": "expert",
+      "count": 3953
+     }
+    ]
+   }
+  },
+  {
+   "chartId": 414754,
+   "md5": "c3139751c384487e89452f98a0609e3d",
+   "chartHash": "xAQRFwHMve2ItkXLTlxXoK2NTJOOzePx9NCoauVRcsw=",
+   "groupId": -414754,
+   "name": "Through the Fire and Flames",
+   "artist": "Dragonforce",
+   "album": "Inhuman Rampage",
+   "genre": "Metal",
+   "year": "2006",
+   "charter": "FreeStyleGames",
+   "song_length": 301325,
+   "diff_guitar": -1,
+   "diff_bass": -1,
+   "diff_rhythm": -1,
+   "diff_drums": -1,
+   "diff_drums_real": -1,
+   "diff_keys": -1,
+   "diff_vocals": -1,
+   "diff_guitarghl": 5,
+   "diff_bassghl": -1,
+   "albumArtMd5": "1f070f17df22d24bf67027ded9ed772d",
+   "hasVideoBackground": false,
+   "modifiedTime": "2024-03-28T23:46:03.000Z",
+   "icon": "ghtv",
+   "packName": "Guitar Hero TV",
+   "pro_drums": false,
+   "five_lane_drums": false,
+   "notesData": {
+    "instruments": [
+     "guitarghl"
+    ],
+    "drumType": null,
+    "hasVocals": true,
+    "has2xKick": false,
+    "noteCounts": [
+     {
+      "instrument": "guitarghl",
+      "difficulty": "expert",
+      "count": 2389
+     },
+     {
+      "instrument": "guitarghl",
+      "difficulty": "hard",
+      "count": 1729
+     },
+     {
+      "instrument": "guitarghl",
+      "difficulty": "medium",
+      "count": 1132
+     },
+     {
+      "instrument": "guitarghl",
+      "difficulty": "easy",
+      "count": 741
+     }
+    ]
+   }
+  },
+  {
+   "chartId": 343464,
+   "md5": "734c4f28019094f8469dead03f5bda83",
+   "chartHash": "kQJCY3ZLcXhFNcTE1Osx_Gd3rNliBPDaCRI7KzZjQ-E=",
+   "groupId": -343464,
+   "name": "Through The Fire and Flames",
+   "artist": "DragonForce",
+   "album": "Inhuman Rampage",
+   "genre": "Power Metal",
+   "year": "2005",
+   "charter": "Stargazer",
+   "song_length": 441718,
+   "diff_guitar": 14,
+   "diff_bass": -1,
+   "diff_rhythm": -1,
+   "diff_drums": -1,
+   "diff_drums_real": -1,
+   "diff_keys": -1,
+   "diff_vocals": -1,
+   "diff_guitarghl": -1,
+   "diff_bassghl": -1,
+   "albumArtMd5": "6e59518ecf26657ccf62db50664d8408",
+   "hasVideoBackground": false,
+   "modifiedTime": "2024-01-19T19:16:06.000Z",
+   "icon": "",
+   "packName": null,
+   "pro_drums": false,
+   "five_lane_drums": false,
+   "notesData": {
+    "instruments": [
+     "guitar",
+     "guitarcoop",
+     "bass"
+    ],
+    "drumType": null,
+    "hasVocals": false,
+    "has2xKick": false,
+    "noteCounts": [
+     {
+      "instrument": "guitar",
+      "difficulty": "expert",
+      "count": 3599
+     },
+     {
+      "instrument": "guitar",
+      "difficulty": "hard",
+      "count": 3640
+     },
+     {
+      "instrument": "guitar",
+      "difficulty": "medium",
+      "count": 3640
+     },
+     {
+      "instrument": "guitar",
+      "difficulty": "easy",
+      "count": 3640
+     },
+     {
+      "instrument": "guitarcoop",
+      "difficulty": "expert",
+      "count": 3617
+     },
+     {
+      "instrument": "bass",
+      "difficulty": "expert",
+      "count": 3154
+     }
+    ]
+   }
+  },
+  {
+   "chartId": 370130,
+   "md5": "1fd8005d747002b08633f604d8fc5f68",
+   "chartHash": "iZ6K3lt_gpJmzoww9AZGDPpWreAzrba3_YnoTnAdzzE=",
+   "groupId": -370130,
+   "name": "Through the Fire and Flames",
+   "artist": "Dragonforce",
+   "album": "Inhuman Rampage",
+   "genre": "Power Metal",
+   "year": "2006",
+   "charter": "Harmonix",
+   "song_length": 442999,
+   "diff_guitar": 6,
+   "diff_bass": 5,
+   "diff_rhythm": -1,
+   "diff_drums": 6,
+   "diff_drums_real": 6,
+   "diff_keys": 6,
+   "diff_vocals": 4,
+   "diff_guitarghl": -1,
+   "diff_bassghl": -1,
+   "albumArtMd5": "5901f993b99acc0eac26357828173d6c",
+   "hasVideoBackground": false,
+   "modifiedTime": "2024-01-08T06:47:43.000Z",
+   "icon": "rb3dlc",
+   "packName": "Rock Band 3 DLC",
+   "pro_drums": true,
+   "five_lane_drums": false,
+   "notesData": {
+    "instruments": [
+     "drums",
+     "bass",
+     "guitar",
+     "keys"
+    ],
+    "drumType": 1,
+    "hasVocals": true,
+    "has2xKick": true,
+    "noteCounts": [
+     {
+      "instrument": "drums",
+      "difficulty": "expert",
+      "count": 5467
+     },
+     {
+      "instrument": "drums",
+      "difficulty": "hard",
+      "count": 2975
+     },
+     {
+      "instrument": "drums",
+      "difficulty": "medium",
+      "count": 2268
+     },
+     {
+      "instrument": "drums",
+      "difficulty": "easy",
+      "count": 1810
+     },
+     {
+      "instrument": "bass",
+      "difficulty": "expert",
+      "count": 2571
+     },
+     {
+      "instrument": "bass",
+      "difficulty": "hard",
+      "count": 1897
+     },
+     {
+      "instrument": "bass",
+      "difficulty": "medium",
+      "count": 1146
+     },
+     {
+      "instrument": "bass",
+      "difficulty": "easy",
+      "count": 609
+     },
+     {
+      "instrument": "guitar",
+      "difficulty": "expert",
+      "count": 3593
+     },
+     {
+      "instrument": "guitar",
+      "difficulty": "hard",
+      "count": 1871
+     },
+     {
+      "instrument": "guitar",
+      "difficulty": "medium",
+      "count": 1061
+     },
+     {
+      "instrument": "guitar",
+      "difficulty": "easy",
+      "count": 626
+     },
+     {
+      "instrument": "keys",
+      "difficulty": "expert",
+      "count": 721
+     },
+     {
+      "instrument": "keys",
+      "difficulty": "hard",
+      "count": 473
+     },
+     {
+      "instrument": "keys",
+      "difficulty": "medium",
+      "count": 375
+     },
+     {
+      "instrument": "keys",
+      "difficulty": "easy",
+      "count": 286
+     }
+    ]
+   }
+  },
+  {
+   "chartId": 394254,
+   "md5": "3bb2805d435b40a9ea130857d07a83a9",
+   "chartHash": "u3R3E3p1u3IwMrOp_DDYjkMzd8uJ_ZOb5Ubw0bm7cI8=",
+   "groupId": -394254,
+   "name": "Through the Fire and Flames",
+   "artist": "DragonForce",
+   "album": "Inhuman Rampage",
+   "genre": "Power Metal",
+   "year": "2006",
+   "charter": "Peddy",
+   "song_length": 440702,
+   "diff_guitar": 7,
+   "diff_bass": -1,
+   "diff_rhythm": -1,
+   "diff_drums": -1,
+   "diff_drums_real": -1,
+   "diff_keys": -1,
+   "diff_vocals": -1,
+   "diff_guitarghl": -1,
+   "diff_bassghl": -1,
+   "albumArtMd5": "7ed04f4004a36a8254a3cdf81ddf7a84",
+   "hasVideoBackground": false,
+   "modifiedTime": "2023-09-16T22:26:19.000Z",
+   "icon": "facelift",
+   "packName": "Custom Songs Central",
+   "pro_drums": false,
+   "five_lane_drums": false,
+   "notesData": {
+    "instruments": [
+     "guitar"
+    ],
+    "drumType": null,
+    "hasVocals": false,
+    "has2xKick": false,
+    "noteCounts": [
+     {
+      "instrument": "guitar",
+      "difficulty": "expert",
+      "count": 3985
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,754 @@
+{
+  "$schema": "../../schema/game-career.schema.json",
+  "format": "ycs-game-career",
+  "formatVersion": 1,
+  "kind": "game-recreation",
+  "id": "rock-band-3",
+  "revision": 1,
+  "unofficial": true,
+  "game": {
+    "title": "Rock Band 3",
+    "shortTitle": "RB3",
+    "year": 2010,
+    "developer": "Harmonix",
+    "platforms": [
+      "Xbox 360",
+      "PlayStation 3",
+      "Wii",
+      "Nintendo DS"
+    ],
+    "platformReference": "Setlist de console: as 83 músicas. A versão de Nintendo DS tem só 25, não separadas aqui.",
+    "description": {
+      "pt": "As 83 músicas do Rock Band 3 em 12 tiers cronológicos, com teclado e harmonias vocais.",
+      "en": "The 83 songs of Rock Band 3 in 12 chronological tiers, with keys and vocal harmonies."
+    },
+    "franchise": "rock-band"
+  },
+  "art": {
+    "accent": "#00a650",
+    "coverHint": "Capa do jogo (importe uma imagem sua; o Career Studio não distribui capas)."
+  },
+  "careers": [
+    {
+      "id": "chronological",
+      "label": {
+        "pt": "Carreira (tiers cronológicos)",
+        "en": "Career (chronological tiers)"
+      },
+      "instrument": null,
+      "unlock": "songs",
+      "structure": "adapted",
+      "note": {
+        "pt": "Estrutura criada pelo Career Studio: 12 tiers agrupados pelo ano de lançamento das músicas.",
+        "en": "Structure created by Career Studio: 12 tiers grouped by the songs' release year."
+      },
+      "tiers": [
+        {
+          "id": "t1",
+          "name": "Tier 1: 1967–1971",
+          "venueSize": "Starter",
+          "isBonus": false,
+          "requirement": {
+            "kind": "start"
+          },
+          "songs": [
+            {
+              "id": "break-on-through-to-the-other-side",
+              "title": "Break on Through (To the Other Side)",
+              "artist": "The Doors",
+              "year": 1967
+            },
+            {
+              "id": "i-can-see-for-miles",
+              "title": "I Can See for Miles",
+              "artist": "The Who",
+              "year": 1967
+            },
+            {
+              "id": "crosstown-traffic",
+              "title": "Crosstown Traffic",
+              "artist": "The Jimi Hendrix Experience",
+              "year": 1968
+            },
+            {
+              "id": "good-vibrations-live",
+              "title": "Good Vibrations (Live)",
+              "artist": "The Beach Boys",
+              "year": 1968
+            },
+            {
+              "id": "space-oddity",
+              "title": "Space Oddity",
+              "artist": "David Bowie",
+              "year": 1969
+            },
+            {
+              "id": "25-or-6-to-4",
+              "title": "25 or 6 to 4",
+              "artist": "Chicago",
+              "year": 1970
+            },
+            {
+              "id": "imagine",
+              "title": "Imagine",
+              "artist": "John Lennon",
+              "year": 1971
+            }
+          ]
+        },
+        {
+          "id": "t2",
+          "name": "Tier 2: 1971–1973",
+          "venueSize": "Starter",
+          "isBonus": false,
+          "requirement": {
+            "kind": "previous-tier",
+            "complete": "all"
+          },
+          "songs": [
+            {
+              "id": "roundabout",
+              "title": "Roundabout",
+              "artist": "Yes",
+              "year": 1971
+            },
+            {
+              "id": "smoke-on-the-water",
+              "title": "Smoke on the Water",
+              "artist": "Deep Purple",
+              "year": 1972
+            },
+            {
+              "id": "20th-century-boy",
+              "title": "20th Century Boy",
+              "artist": "T. Rex",
+              "year": 1973
+            },
+            {
+              "id": "china-grove",
+              "title": "China Grove",
+              "artist": "The Doobie Brothers",
+              "year": 1973
+            },
+            {
+              "id": "free-bird",
+              "title": "Free Bird",
+              "artist": "Lynyrd Skynyrd",
+              "year": 1973
+            },
+            {
+              "id": "get-up-stand-up",
+              "title": "Get Up, Stand Up",
+              "artist": "Bob Marley and the Wailers",
+              "year": 1973
+            },
+            {
+              "id": "radar-love",
+              "title": "Radar Love",
+              "artist": "Golden Earring",
+              "year": 1973
+            }
+          ]
+        },
+        {
+          "id": "t3",
+          "name": "Tier 3: 1973–1978",
+          "venueSize": "Starter",
+          "isBonus": false,
+          "requirement": {
+            "kind": "previous-tier",
+            "complete": "all"
+          },
+          "songs": [
+            {
+              "id": "saturday-night-s-alright-for-fighting",
+              "title": "Saturday Night's Alright for Fighting",
+              "artist": "Elton John",
+              "year": 1973
+            },
+            {
+              "id": "i-got-you-i-feel-good",
+              "title": "I Got You (I Feel Good)",
+              "artist": "James Brown",
+              "year": 1974
+            },
+            {
+              "id": "bohemian-rhapsody",
+              "title": "Bohemian Rhapsody",
+              "artist": "Queen",
+              "year": 1975
+            },
+            {
+              "id": "low-rider",
+              "title": "Low Rider",
+              "artist": "WAR",
+              "year": 1975
+            },
+            {
+              "id": "fly-like-an-eagle",
+              "title": "Fly Like an Eagle",
+              "artist": "Steve Miller Band",
+              "year": 1976
+            },
+            {
+              "id": "cold-as-ice",
+              "title": "Cold as Ice",
+              "artist": "Foreigner",
+              "year": 1977
+            },
+            {
+              "id": "heart-of-glass",
+              "title": "Heart of Glass",
+              "artist": "Blondie",
+              "year": 1978
+            }
+          ]
+        },
+        {
+          "id": "t4",
+          "name": "Tier 4: 1978–1980",
+          "venueSize": "Small",
+          "isBonus": false,
+          "requirement": {
+            "kind": "previous-tier",
+            "complete": "all"
+          },
+          "songs": [
+            {
+              "id": "i-need-to-know",
+              "title": "I Need to Know",
+              "artist": "Tom Petty and the Heartbreakers",
+              "year": 1978
+            },
+            {
+              "id": "i-wanna-be-sedated",
+              "title": "I Wanna Be Sedated",
+              "artist": "Ramones",
+              "year": 1978
+            },
+            {
+              "id": "werewolves-of-london",
+              "title": "Werewolves of London",
+              "artist": "Warren Zevon",
+              "year": 1978
+            },
+            {
+              "id": "rock-lobster",
+              "title": "Rock Lobster",
+              "artist": "The B-52's",
+              "year": 1979
+            },
+            {
+              "id": "crazy-train",
+              "title": "Crazy Train",
+              "artist": "Ozzy Osbourne",
+              "year": 1980
+            },
+            {
+              "id": "don-t-stand-so-close-to-me",
+              "title": "Don't Stand So Close to Me",
+              "artist": "The Police",
+              "year": 1980
+            },
+            {
+              "id": "whip-it",
+              "title": "Whip It",
+              "artist": "Devo",
+              "year": 1980
+            }
+          ]
+        },
+        {
+          "id": "t5",
+          "name": "Tier 5: 1981–1984",
+          "venueSize": "Small",
+          "isBonus": false,
+          "requirement": {
+            "kind": "previous-tier",
+            "complete": "all"
+          },
+          "songs": [
+            {
+              "id": "centerfold",
+              "title": "Centerfold",
+              "artist": "The J. Geils Band",
+              "year": 1981
+            },
+            {
+              "id": "i-love-rock-n-roll",
+              "title": "I Love Rock N' Roll",
+              "artist": "Joan Jett & The Blackhearts",
+              "year": 1981
+            },
+            {
+              "id": "foolin",
+              "title": "Foolin'",
+              "artist": "Def Leppard",
+              "year": 1983
+            },
+            {
+              "id": "in-a-big-country",
+              "title": "In a Big Country",
+              "artist": "Big Country",
+              "year": 1983
+            },
+            {
+              "id": "rainbow-in-the-dark",
+              "title": "Rainbow in the Dark",
+              "artist": "Dio",
+              "year": 1983
+            },
+            {
+              "id": "sister-christian",
+              "title": "Sister Christian",
+              "artist": "Night Ranger",
+              "year": 1983
+            },
+            {
+              "id": "the-killing-moon",
+              "title": "The Killing Moon",
+              "artist": "Echo & the Bunnymen",
+              "year": 1984
+            }
+          ]
+        },
+        {
+          "id": "t6",
+          "name": "Tier 6: 1985–1987",
+          "venueSize": "Medium",
+          "isBonus": false,
+          "requirement": {
+            "kind": "previous-tier",
+            "complete": "all"
+          },
+          "songs": [
+            {
+              "id": "everybody-wants-to-rule-the-world",
+              "title": "Everybody Wants to Rule the World",
+              "artist": "Tears for Fears",
+              "year": 1985
+            },
+            {
+              "id": "the-power-of-love",
+              "title": "The Power of Love",
+              "artist": "Huey Lewis and the News",
+              "year": 1985
+            },
+            {
+              "id": "walk-of-life",
+              "title": "Walk of Life",
+              "artist": "Dire Straits",
+              "year": 1985
+            },
+            {
+              "id": "caught-in-a-mosh",
+              "title": "Caught in a Mosh",
+              "artist": "Anthrax",
+              "year": 1987
+            },
+            {
+              "id": "here-i-go-again",
+              "title": "Here I Go Again",
+              "artist": "Whitesnake",
+              "year": 1987
+            },
+            {
+              "id": "just-like-heaven",
+              "title": "Just Like Heaven",
+              "artist": "The Cure",
+              "year": 1987
+            },
+            {
+              "id": "need-you-tonight",
+              "title": "Need You Tonight",
+              "artist": "INXS",
+              "year": 1987
+            }
+          ]
+        },
+        {
+          "id": "t7",
+          "name": "Tier 7: 1987–1992",
+          "venueSize": "Medium",
+          "isBonus": false,
+          "requirement": {
+            "kind": "previous-tier",
+            "complete": "all"
+          },
+          "songs": [
+            {
+              "id": "stop-me-if-you-think-you-ve-heard-this-one-before",
+              "title": "Stop Me If You Think You've Heard This One Before",
+              "artist": "The Smiths",
+              "year": 1987
+            },
+            {
+              "id": "the-look",
+              "title": "The Look",
+              "artist": "Roxette",
+              "year": 1988
+            },
+            {
+              "id": "been-caught-stealing",
+              "title": "Been Caught Stealing",
+              "artist": "Jane's Addiction",
+              "year": 1990
+            },
+            {
+              "id": "jerry-was-a-race-car-driver",
+              "title": "Jerry Was a Race Car Driver",
+              "artist": "Primus",
+              "year": 1991
+            },
+            {
+              "id": "llama",
+              "title": "Llama",
+              "artist": "Phish",
+              "year": 1992
+            },
+            {
+              "id": "midlife-crisis",
+              "title": "MidLife Crisis",
+              "artist": "Faith No More",
+              "year": 1992
+            }
+          ]
+        },
+        {
+          "id": "t8",
+          "name": "Tier 8: 1992–1997",
+          "venueSize": "Medium",
+          "isBonus": false,
+          "requirement": {
+            "kind": "previous-tier",
+            "complete": "all"
+          },
+          "songs": [
+            {
+              "id": "oye-mi-amor",
+              "title": "Oye Mi Amor",
+              "artist": "Maná",
+              "year": 1992
+            },
+            {
+              "id": "plush",
+              "title": "Plush",
+              "artist": "Stone Temple Pilots",
+              "year": 1992
+            },
+            {
+              "id": "hey-man-nice-shot",
+              "title": "Hey Man, Nice Shot",
+              "artist": "Filter",
+              "year": 1995
+            },
+            {
+              "id": "in-the-meantime",
+              "title": "In the Meantime",
+              "artist": "Spacehog",
+              "year": 1995
+            },
+            {
+              "id": "the-beautiful-people",
+              "title": "The Beautiful People",
+              "artist": "Marilyn Manson",
+              "year": 1996
+            },
+            {
+              "id": "du-hast",
+              "title": "Du Hast",
+              "artist": "Rammstein",
+              "year": 1997
+            },
+            {
+              "id": "outer-space",
+              "title": "Outer Space",
+              "artist": "The Muffs",
+              "year": 1997
+            }
+          ]
+        },
+        {
+          "id": "t9",
+          "name": "Tier 9: 1997–2002",
+          "venueSize": "Large",
+          "isBonus": false,
+          "requirement": {
+            "kind": "previous-tier",
+            "complete": "all"
+          },
+          "songs": [
+            {
+              "id": "walkin-on-the-sun",
+              "title": "Walkin' on the Sun",
+              "artist": "Smash Mouth",
+              "year": 1997
+            },
+            {
+              "id": "this-bastard-s-life",
+              "title": "This Bastard's Life",
+              "artist": "Swingin' Utters",
+              "year": 1998
+            },
+            {
+              "id": "one-armed-scissor",
+              "title": "One Armed Scissor",
+              "artist": "At the Drive-In",
+              "year": 2000
+            },
+            {
+              "id": "king-george",
+              "title": "King George",
+              "artist": "Dover",
+              "year": 2001
+            },
+            {
+              "id": "get-free",
+              "title": "Get Free",
+              "artist": "The Vines",
+              "year": 2002
+            },
+            {
+              "id": "living-in-america",
+              "title": "Living in America",
+              "artist": "The Sounds",
+              "year": 2002
+            },
+            {
+              "id": "no-one-knows",
+              "title": "No One Knows",
+              "artist": "Queens of the Stone Age",
+              "year": 2002
+            }
+          ]
+        },
+        {
+          "id": "t10",
+          "name": "Tier 10: 2002–2004",
+          "venueSize": "Large",
+          "isBonus": false,
+          "requirement": {
+            "kind": "previous-tier",
+            "complete": "all"
+          },
+          "songs": [
+            {
+              "id": "yoshimi-battles-the-pink-robots-pt-1",
+              "title": "Yoshimi Battles the Pink Robots Pt. 1",
+              "artist": "The Flaming Lips",
+              "year": 2002
+            },
+            {
+              "id": "combat-baby",
+              "title": "Combat Baby",
+              "artist": "Metric",
+              "year": 2003
+            },
+            {
+              "id": "false-alarm",
+              "title": "False Alarm",
+              "artist": "The Bronx",
+              "year": 2003
+            },
+            {
+              "id": "the-hardest-button-to-button",
+              "title": "The Hardest Button to Button",
+              "artist": "The White Stripes",
+              "year": 2003
+            },
+            {
+              "id": "something-bigger-something-brighter",
+              "title": "Something Bigger, Something Brighter",
+              "artist": "Pretty Girls Make Graves",
+              "year": 2003
+            },
+            {
+              "id": "before-i-forget",
+              "title": "Before I Forget",
+              "artist": "Slipknot",
+              "year": 2004
+            },
+            {
+              "id": "portions-for-foxes",
+              "title": "Portions for Foxes",
+              "artist": "Rilo Kiley",
+              "year": 2004
+            }
+          ]
+        },
+        {
+          "id": "t11",
+          "name": "Tier 11: 2005–2007",
+          "venueSize": "Epic",
+          "isBonus": false,
+          "requirement": {
+            "kind": "previous-tier",
+            "complete": "all"
+          },
+          "songs": [
+            {
+              "id": "beast-and-the-harlot",
+              "title": "Beast and the Harlot",
+              "artist": "Avenged Sevenfold",
+              "year": 2005
+            },
+            {
+              "id": "killing-loneliness",
+              "title": "Killing Loneliness",
+              "artist": "HIM",
+              "year": 2005
+            },
+            {
+              "id": "don-t-bury-me-i-m-still-not-dead",
+              "title": "Don't Bury Me... I'm Still Not Dead",
+              "artist": "Riverboat Gamblers",
+              "year": 2006
+            },
+            {
+              "id": "rehab",
+              "title": "Rehab",
+              "artist": "Amy Winehouse",
+              "year": 2006
+            },
+            {
+              "id": "the-con",
+              "title": "The Con",
+              "artist": "Tegan and Sara",
+              "year": 2007
+            },
+            {
+              "id": "me-enamora",
+              "title": "Me Enamora",
+              "artist": "Juanes",
+              "year": 2007
+            },
+            {
+              "id": "misery-business",
+              "title": "Misery Business",
+              "artist": "Paramore",
+              "year": 2007
+            }
+          ]
+        },
+        {
+          "id": "t12",
+          "name": "Tier 12: 2008–2010",
+          "venueSize": "Epic",
+          "isBonus": false,
+          "requirement": {
+            "kind": "previous-tier",
+            "complete": "all"
+          },
+          "songs": [
+            {
+              "id": "antibodies",
+              "title": "Antibodies",
+              "artist": "Poni Hoax",
+              "year": 2008
+            },
+            {
+              "id": "oh-my-god",
+              "title": "Oh My God",
+              "artist": "Ida Maria",
+              "year": 2008
+            },
+            {
+              "id": "dead-end-friends",
+              "title": "Dead End Friends",
+              "artist": "Them Crooked Vultures",
+              "year": 2009
+            },
+            {
+              "id": "humanoid",
+              "title": "Humanoid",
+              "artist": "Tokio Hotel",
+              "year": 2009
+            },
+            {
+              "id": "lasso",
+              "title": "Lasso",
+              "artist": "Phoenix",
+              "year": 2009
+            },
+            {
+              "id": "last-dance",
+              "title": "Last Dance",
+              "artist": "The Raveonettes",
+              "year": 2009
+            },
+            {
+              "id": "viva-la-resistance",
+              "title": "Viva la Resistance",
+              "artist": "Hypernova",
+              "year": 2010
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "adaptations": [
+    {
+      "id": "tiers",
+      "original": {
+        "pt": "O jogo não organiza o setlist em tiers fixos documentados.",
+        "en": "The game does not organize the setlist in documented fixed tiers."
+      },
+      "adapted": {
+        "pt": "Os tiers seguem a ordem cronológica das músicas.",
+        "en": "The tiers follow the songs' chronological order."
+      }
+    },
+    {
+      "id": "unlock",
+      "original": {
+        "pt": "Progressão por turnês, desafios e metas.",
+        "en": "Progression through tours, challenges and goals."
+      },
+      "adapted": {
+        "pt": "O próximo tier exige concluir todas as músicas do anterior.",
+        "en": "The next tier requires completing every song of the previous one."
+      }
+    },
+    {
+      "id": "rewards",
+      "original": {
+        "pt": "Dinheiro, roupas, personagens e outras recompensas.",
+        "en": "Money, outfits, characters and other rewards."
+      },
+      "adapted": {
+        "pt": "Não reproduzido (o YARG não tem esse tipo de recompensa).",
+        "en": "Not reproduced (YARG has no such rewards)."
+      }
+    },
+    {
+      "id": "venue-size",
+      "original": {
+        "pt": "Cada tier acontece num local.",
+        "en": "Each tier happens at a venue."
+      },
+      "adapted": {
+        "pt": "O tamanho de palco (VenueSize) de cada capítulo foi escolhido pelo Career Studio para acompanhar a progressão.",
+        "en": "Each chapter's venue size (VenueSize) was chosen by Career Studio to follow the progression."
+      }
+    }
+  ],
+  "unverified": [
+    {
+      "pt": "A estrutura de carreira do jogo não foi reproduzida: não há divisão em tiers documentada nas fontes usadas.",
+      "en": "The game's career structure was not reproduced: no tier split is documented in the sources used."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/List_of_songs_in_Rock_Band_3",
+      "title": "List of songs in Rock Band 3 (Wikipedia)",
+      "accessed": "2026-12-12"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Rock_Band_3",
+      "title": "Rock Band 3 (Wikipedia)",
+      "accessed": "2026-12-12"
+    }
+  ]
+}

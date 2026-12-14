@@ -1,0 +1,672 @@
+{
+  "$schema": "../../schema/game-career.schema.json",
+  "format": "ycs-game-career",
+  "formatVersion": 1,
+  "kind": "game-recreation",
+  "id": "band-hero",
+  "revision": 2,
+  "unofficial": true,
+  "game": {
+    "title": "Band Hero",
+    "shortTitle": "Band Hero",
+    "year": 2009,
+    "developer": "Neversoft",
+    "platforms": [
+      "PlayStation 2",
+      "PlayStation 3",
+      "Wii",
+      "Xbox 360"
+    ],
+    "platformReference": "Setlist de console: 65 músicas em 11 locais, na ordem da fonte. A versão de Nintendo DS tem outro setlist, não incluído.",
+    "description": {
+      "pt": "Pop e rock em 11 locais, do Mall of Fame Tour ao Hyperspace, abertos juntando estrelas.",
+      "en": "Pop and rock across 11 venues, from the Mall of Fame Tour to Hyperspace, opened by collecting stars."
+    },
+    "franchise": "guitar-hero"
+  },
+  "art": {
+    "accent": "#ff5fa2",
+    "coverHint": "Capa do jogo (importe uma imagem sua; o Career Studio não distribui capas)."
+  },
+  "careers": [
+    {
+      "id": "career",
+      "label": {
+        "pt": "Carreira",
+        "en": "Career"
+      },
+      "instrument": null,
+      "platforms": [
+        "PlayStation 2",
+        "PlayStation 3",
+        "Wii",
+        "Xbox 360"
+      ],
+      "unlock": "stars",
+      "structure": "original",
+      "tiers": [
+        {
+          "id": "t1",
+          "name": "Mall Of Fame Tour",
+          "venueSize": "Starter",
+          "isBonus": false,
+          "requirement": {
+            "kind": "start"
+          },
+          "songs": [
+            {
+              "id": "hang-me-up-to-dry",
+              "title": "Hang Me Up to Dry",
+              "artist": "Cold War Kids",
+              "year": 2007
+            },
+            {
+              "id": "do-you-really-want-to-hurt-me",
+              "title": "Do You Really Want to Hurt Me",
+              "artist": "Culture Club",
+              "year": 1982
+            },
+            {
+              "id": "happy-together",
+              "title": "Happy Together",
+              "artist": "The Turtles",
+              "year": 1967
+            },
+            {
+              "id": "a-million-ways",
+              "title": "A Million Ways",
+              "artist": "OK Go",
+              "year": 2005
+            },
+            {
+              "id": "bring-me-to-life",
+              "title": "Bring Me to Life",
+              "artist": "Evanescence",
+              "year": 2003
+            },
+            {
+              "id": "let-s-dance",
+              "title": "Let's Dance",
+              "artist": "David Bowie",
+              "year": 1983
+            },
+            {
+              "id": "oh-pretty-woman",
+              "title": "Oh, Pretty Woman",
+              "artist": "Roy Orbison",
+              "year": 1964
+            }
+          ]
+        },
+        {
+          "id": "t2",
+          "name": "Smoke & Water Festival",
+          "venueSize": "Starter",
+          "isBonus": false,
+          "requirement": {
+            "kind": "stars-per-song",
+            "value": 3
+          },
+          "songs": [
+            {
+              "id": "so-yesterday",
+              "title": "So Yesterday",
+              "artist": "Hilary Duff",
+              "year": 2003
+            },
+            {
+              "id": "believe",
+              "title": "Believe",
+              "artist": "The Bravery",
+              "year": 2007
+            },
+            {
+              "id": "lips-of-an-angel",
+              "title": "Lips of an Angel",
+              "artist": "Hinder",
+              "year": 2005
+            },
+            {
+              "id": "rock-star",
+              "title": "Rock Star",
+              "artist": "N.E.R.D.",
+              "year": 2002
+            },
+            {
+              "id": "our-lips-are-sealed",
+              "title": "Our Lips Are Sealed",
+              "artist": "The Go-Go's",
+              "year": 1981
+            },
+            {
+              "id": "i-heard-it-through-the-grapevine",
+              "title": "I Heard It Through the Grapevine",
+              "artist": "Marvin Gaye",
+              "year": 1968
+            },
+            {
+              "id": "abc",
+              "title": "ABC",
+              "artist": "The Jackson 5",
+              "year": 1970
+            }
+          ]
+        },
+        {
+          "id": "t3",
+          "name": "Club La Noza",
+          "venueSize": "Starter",
+          "isBonus": false,
+          "requirement": {
+            "kind": "stars-per-song",
+            "value": 3
+          },
+          "songs": [
+            {
+              "id": "dirty-little-secret",
+              "title": "Dirty Little Secret",
+              "artist": "The All-American Rejects",
+              "year": 2005
+            },
+            {
+              "id": "l-e-s-artistes",
+              "title": "L.E.S. Artistes",
+              "artist": "Santigold",
+              "year": 2008
+            },
+            {
+              "id": "wannabe",
+              "title": "Wannabe",
+              "artist": "Spice Girls",
+              "year": 1996
+            },
+            {
+              "id": "if-you-could-only-see",
+              "title": "If You Could Only See",
+              "artist": "Tonic",
+              "year": 1996
+            },
+            {
+              "id": "santa-monica",
+              "title": "Santa Monica",
+              "artist": "Everclear",
+              "year": 1995
+            },
+            {
+              "id": "take-what-you-take",
+              "title": "Take What You Take",
+              "artist": "Lily Allen",
+              "year": 2006
+            },
+            {
+              "id": "bad-reputation",
+              "title": "Bad Reputation",
+              "artist": "Joan Jett",
+              "year": 1981
+            }
+          ]
+        },
+        {
+          "id": "t4",
+          "name": "Summer Park Festival",
+          "venueSize": "Small",
+          "isBonus": false,
+          "requirement": {
+            "kind": "stars-per-song",
+            "value": 3
+          },
+          "songs": [
+            {
+              "id": "whip-it",
+              "title": "Whip It",
+              "artist": "Devo",
+              "year": 1980
+            },
+            {
+              "id": "pictures-of-you",
+              "title": "Pictures of You",
+              "artist": "The Last Goodnight",
+              "year": 2007
+            },
+            {
+              "id": "take-back-the-city",
+              "title": "Take Back the City",
+              "artist": "Snow Patrol",
+              "year": 2008
+            },
+            {
+              "id": "steal-my-kisses",
+              "title": "Steal My Kisses",
+              "artist": "Ben Harper and the Innocent Criminals",
+              "year": 1999
+            },
+            {
+              "id": "love-story",
+              "title": "Love Story",
+              "artist": "Taylor Swift",
+              "version": "Pop Mix",
+              "year": 2008
+            },
+            {
+              "id": "honky-tonk-women",
+              "title": "Honky Tonk Women",
+              "artist": "The Rolling Stones",
+              "year": 1969
+            },
+            {
+              "id": "mr-roboto",
+              "title": "Mr. Roboto",
+              "artist": "Styx",
+              "year": 1983
+            }
+          ]
+        },
+        {
+          "id": "t5",
+          "name": "Harajuku",
+          "venueSize": "Small",
+          "isBonus": false,
+          "requirement": {
+            "kind": "stars-per-song",
+            "value": 3
+          },
+          "songs": [
+            {
+              "id": "every-rose-has-its-thorn",
+              "title": "Every Rose Has Its Thorn",
+              "artist": "Poison",
+              "year": 1988
+            },
+            {
+              "id": "ocean-avenue",
+              "title": "Ocean Avenue",
+              "artist": "Yellowcard",
+              "year": 2003
+            },
+            {
+              "id": "love-is-a-battlefield",
+              "title": "Love Is a Battlefield",
+              "artist": "Pat Benatar",
+              "year": 1983
+            },
+            {
+              "id": "put-your-records-on",
+              "title": "Put Your Records On",
+              "artist": "Corinne Bailey Rae",
+              "year": 2006
+            },
+            {
+              "id": "she-will-be-loved",
+              "title": "She Will Be Loved",
+              "artist": "Maroon 5",
+              "year": 2004
+            },
+            {
+              "id": "black-cat",
+              "title": "Black Cat",
+              "artist": "Janet Jackson",
+              "year": 1989
+            },
+            {
+              "id": "sugar-we-re-goin-down",
+              "title": "Sugar, We're Goin Down",
+              "artist": "Fall Out Boy",
+              "year": 2005
+            }
+          ]
+        },
+        {
+          "id": "t6",
+          "name": "La Luz De Madrid",
+          "venueSize": "Medium",
+          "isBonus": false,
+          "requirement": {
+            "kind": "stars-per-song",
+            "value": 3
+          },
+          "songs": [
+            {
+              "id": "when-i-m-gone",
+              "title": "When I'm Gone",
+              "artist": "3 Doors Down",
+              "year": 2002
+            },
+            {
+              "id": "warwick-avenue",
+              "title": "Warwick Avenue",
+              "artist": "Duffy",
+              "year": 2008
+            },
+            {
+              "id": "in-a-big-country",
+              "title": "In a Big Country",
+              "artist": "Big Country",
+              "year": 1983
+            },
+            {
+              "id": "paralyzer",
+              "title": "Paralyzer",
+              "artist": "Finger Eleven",
+              "year": 2007
+            },
+            {
+              "id": "i-want-you-to-want-me",
+              "title": "I Want You to Want Me",
+              "artist": "Cheap Trick",
+              "version": "Live",
+              "year": 1979
+            },
+            {
+              "id": "walking-on-sunshine",
+              "title": "Walking on Sunshine",
+              "artist": "Katrina and the Waves",
+              "year": 1985
+            },
+            {
+              "id": "the-adventure",
+              "title": "The Adventure",
+              "artist": "Angels & Airwaves",
+              "year": 2006
+            }
+          ]
+        },
+        {
+          "id": "t7",
+          "name": "Everpop Awards",
+          "venueSize": "Medium",
+          "isBonus": false,
+          "requirement": {
+            "kind": "stars-per-song",
+            "value": 3
+          },
+          "songs": [
+            {
+              "id": "angels-of-the-silences",
+              "title": "Angels of the Silences",
+              "artist": "Counting Crows",
+              "year": 1996
+            },
+            {
+              "id": "beautiful-soul",
+              "title": "Beautiful Soul",
+              "artist": "Jesse McCartney",
+              "year": 2004
+            },
+            {
+              "id": "fascination",
+              "title": "Fascination",
+              "artist": "Alphabeat",
+              "year": 2008
+            },
+            {
+              "id": "take-a-picture",
+              "title": "Take a Picture",
+              "artist": "Filter",
+              "year": 1999
+            },
+            {
+              "id": "don-t-speak",
+              "title": "Don't Speak",
+              "artist": "No Doubt",
+              "year": 1995
+            },
+            {
+              "id": "turn-off-the-light",
+              "title": "Turn Off the Light",
+              "artist": "Nelly Furtado",
+              "year": 2000
+            },
+            {
+              "id": "y-m-c-a",
+              "title": "Y.M.C.A.",
+              "artist": "Village People",
+              "year": 1978
+            }
+          ]
+        },
+        {
+          "id": "t8",
+          "name": "Red River Canyon",
+          "venueSize": "Large",
+          "isBonus": false,
+          "requirement": {
+            "kind": "stars-per-song",
+            "value": 3
+          },
+          "songs": [
+            {
+              "id": "hands-down",
+              "title": "Hands Down",
+              "artist": "Dashboard Confessional",
+              "year": 2003
+            },
+            {
+              "id": "kung-fu-fighting",
+              "title": "Kung Fu Fighting",
+              "artist": "Carl Douglas",
+              "year": 1974
+            },
+            {
+              "id": "like-whoa",
+              "title": "Like Whoa",
+              "artist": "Aly & AJ",
+              "year": 2007
+            },
+            {
+              "id": "picture-to-burn",
+              "title": "Picture to Burn",
+              "artist": "Taylor Swift",
+              "year": 2006
+            },
+            {
+              "id": "you-belong-with-me",
+              "title": "You Belong with Me",
+              "artist": "Taylor Swift",
+              "year": 2008
+            },
+            {
+              "id": "rio",
+              "title": "Rio",
+              "artist": "Duran Duran",
+              "year": 1982
+            }
+          ]
+        },
+        {
+          "id": "t9",
+          "name": "Paris",
+          "venueSize": "Large",
+          "isBonus": false,
+          "requirement": {
+            "kind": "stars-per-song",
+            "value": 3
+          },
+          "songs": [
+            {
+              "id": "black-horse-and-the-cherry-tree",
+              "title": "Black Horse and the Cherry Tree",
+              "artist": "KT Tunstall",
+              "year": 2005
+            },
+            {
+              "id": "kids",
+              "title": "Kids",
+              "artist": "Robbie Williams and Kylie Minogue",
+              "year": 2000
+            },
+            {
+              "id": "back-again",
+              "title": "Back Again",
+              "artist": "Parachute",
+              "year": 2009
+            },
+            {
+              "id": "just-a-girl",
+              "title": "Just a Girl",
+              "artist": "No Doubt",
+              "year": 1995
+            },
+            {
+              "id": "lifeline",
+              "title": "Lifeline",
+              "artist": "Papa Roach",
+              "year": 2009
+            }
+          ]
+        },
+        {
+          "id": "t10",
+          "name": "Amp Orbiter",
+          "venueSize": "Epic",
+          "isBonus": false,
+          "requirement": {
+            "kind": "stars-per-song",
+            "value": 3
+          },
+          "songs": [
+            {
+              "id": "gasoline",
+              "title": "Gasoline",
+              "artist": "The Airborne Toxic Event",
+              "year": 2008
+            },
+            {
+              "id": "naive",
+              "title": "Naïve",
+              "artist": "The Kooks",
+              "year": 2006
+            },
+            {
+              "id": "you-had-me",
+              "title": "You Had Me",
+              "artist": "Joss Stone",
+              "year": 2004
+            },
+            {
+              "id": "the-impression-that-i-get",
+              "title": "The Impression That I Get",
+              "artist": "The Mighty Mighty Bosstones",
+              "year": 1997
+            }
+          ]
+        },
+        {
+          "id": "t11",
+          "name": "Hyperspace",
+          "venueSize": "Epic",
+          "isBonus": false,
+          "requirement": {
+            "kind": "stars-per-song",
+            "value": 3
+          },
+          "songs": [
+            {
+              "id": "american-pie",
+              "title": "American Pie",
+              "artist": "Don McLean",
+              "year": 1971
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dlc": {
+    "platforms": [],
+    "note": {
+      "pt": "O Band Hero usa a mesma biblioteca de DLC do Guitar Hero 5. Aqui estão só as 9 músicas que a fonte lista como voltadas para o Band Hero; as outras estão no Guitar Hero 5.",
+      "en": "Band Hero uses the same DLC library as Guitar Hero 5. Only the 9 songs the source lists as aimed at Band Hero are here; the rest are under Guitar Hero 5."
+    },
+    "packs": [
+      {
+        "id": "celebrity-new-years-rock-track-pack", "name": "Celebrity New Years Rock Track Pack", "released": "2009-12-22",
+        "songs": [
+          { "id": "dlc-our-song", "title": "Our Song", "artist": "Taylor Swift", "year": 2006 },
+          { "id": "dlc-harder-to-breathe", "title": "Harder to Breathe", "artist": "Maroon 5", "year": 2002 },
+          { "id": "dlc-new", "title": "New", "artist": "No Doubt", "year": 2000 }
+        ]
+      },
+      {
+        "id": "band-hero-1-track-pack", "name": "Band Hero 1 Track Pack", "released": "2010-05-18",
+        "songs": [
+          { "id": "dlc-7-things", "title": "7 Things", "artist": "Miley Cyrus", "year": 2008 },
+          { "id": "dlc-here-we-go-again", "title": "Here We Go Again", "artist": "Demi Lovato", "year": 2009 },
+          { "id": "dlc-falling-down", "title": "Falling Down", "artist": "Selena Gomez & the Scene", "year": 2009 }
+        ]
+      },
+      {
+        "id": "pop-1-track-pack", "name": "Pop 1 Track Pack", "released": "2010-06",
+        "songs": [
+          { "id": "dlc-fireflies", "title": "Fireflies", "artist": "Owl City", "year": 2009 },
+          { "id": "dlc-just-dance", "title": "Just Dance", "artist": "Lady Gaga (Feat. Colby O'Donis)", "year": 2008 },
+          { "id": "dlc-this-love", "title": "This Love", "artist": "Maroon 5", "year": 2002 }
+        ]
+      }
+    ]
+  },
+  "adaptations": [
+    {
+      "id": "star-totals",
+      "original": {
+        "pt": "Cada tier exige um total de estrelas obtidas nas músicas anteriores.",
+        "en": "Each tier requires a total of stars earned on earlier songs."
+      },
+      "adapted": {
+        "pt": "Os totais exatos não foram encontrados nas fontes: o Career Studio usa uma média de 3 estrelas por música anterior.",
+        "en": "The exact totals were not found in the sources: Career Studio uses an average of 3 stars per earlier song."
+      }
+    },
+    {
+      "id": "venue-size",
+      "original": {
+        "pt": "Cada tier acontece num local.",
+        "en": "Each tier happens at a venue."
+      },
+      "adapted": {
+        "pt": "O tamanho de palco (VenueSize) de cada capítulo foi escolhido pelo Career Studio para acompanhar a progressão.",
+        "en": "Each chapter's venue size (VenueSize) was chosen by Career Studio to follow the progression."
+      }
+    },
+    {
+      "id": "dlc-chapters",
+      "original": {
+        "pt": "As músicas de DLC não fazem parte dos tiers da carreira do jogo.",
+        "en": "DLC songs are not part of the game's career tiers."
+      },
+      "adapted": {
+        "pt": "Se você escolher, o Career Studio inclui as DLCs que estão na sua biblioteca como capítulos à parte, um por ano de lançamento, liberados desde o início ou depois da carreira.",
+        "en": "If you choose to, Career Studio adds the DLC songs in your library as separate chapters, one per release year, unlocked from the start or after the career."
+      }
+    }
+  ],
+  "unverified": [
+    {
+      "pt": "A ordem segue a coluna \"Order\" da fonte; não foi conferida no jogo.",
+      "en": "The order follows the source's \"Order\" column; it was not checked in the game."
+    },
+    {
+      "pt": "Os totais de estrelas exigidos por tier não foram encontrados.",
+      "en": "The star totals required per tier were not found."
+    },
+    {
+      "pt": "DLC \"Pop 1 Track Pack\": a fonte traz duas datas (2010-06-22 na ordenação e June 29, 2010 no texto); ficou só o mês, junho de 2010.",
+      "en": "DLC \"Pop 1 Track Pack\": the source gives two dates (2010-06-22 in the sort key and June 29, 2010 in the text); only the month was kept, June 2010."
+    },
+    {
+      "pt": "DLC: a ordem dentro de cada ano segue a data de lançamento da fonte. Cada música foi conferida só na tabela da fonte, não no jogo.",
+      "en": "DLC: the order within each year follows the source's release dates. Each song was checked only against the source table, not in the game."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Band_Hero",
+      "title": "Band Hero (Wikipedia)",
+      "accessed": "2026-12-12"
+    },
+    {
+      "url": "https://en.wikipedia.org/w/index.php?title=Band_Hero&oldid=1391079565#Downloadable_content",
+      "title": "Band Hero — Downloadable content (Wikipedia), rev. 1391079565",
+      "accessed": "2026-12-12"
+    }
+  ]
+}

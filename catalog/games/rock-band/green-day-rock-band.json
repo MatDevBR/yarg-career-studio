@@ -1,0 +1,489 @@
+{
+  "$schema": "../../schema/game-career.schema.json",
+  "format": "ycs-game-career",
+  "formatVersion": 1,
+  "kind": "game-recreation",
+  "id": "green-day-rock-band",
+  "revision": 1,
+  "unofficial": true,
+  "game": {
+    "title": "Green Day: Rock Band",
+    "shortTitle": "GD Rock Band",
+    "year": 2010,
+    "developer": "Harmonix",
+    "platforms": [
+      "PlayStation 3",
+      "Wii",
+      "Xbox 360"
+    ],
+    "platformReference": "Setlist do disco: 44 faixas (47 músicas, 3 delas pares em medley) em 10 sets, em três locais.",
+    "description": {
+      "pt": "Dookie e American Idiot inteiros e 12 músicas de 21st Century Breakdown, set por set, em The Warehouse, Milton Keynes e no Fox Theater.",
+      "en": "All of Dookie and American Idiot and 12 songs from 21st Century Breakdown, set by set, at The Warehouse, Milton Keynes and the Fox Theater."
+    },
+    "franchise": "rock-band"
+  },
+  "art": {
+    "accent": "#a50021",
+    "coverHint": "Capa do jogo (importe uma imagem sua; o Career Studio não distribui capas)."
+  },
+  "careers": [
+    {
+      "id": "career",
+      "label": {
+        "pt": "Carreira (sets)",
+        "en": "Career (sets)"
+      },
+      "instrument": null,
+      "unlock": "songs",
+      "structure": "reconstructed",
+      "note": {
+        "pt": "Como no jogo, todos os sets começam liberados. A ordem dos locais foi escolhida pelo Career Studio.",
+        "en": "As in the game, every set starts unlocked. The venue order was chosen by Career Studio."
+      },
+      "tiers": [
+        {
+          "id": "the-warehouse-set-1",
+          "name": "The Warehouse: Set 1",
+          "venue": "The Warehouse",
+          "venueSize": "Small",
+          "isBonus": false,
+          "requirement": {
+            "kind": "start"
+          },
+          "songs": [
+            {
+              "id": "pulling-teeth",
+              "title": "Pulling Teeth",
+              "artist": "Green Day",
+              "year": 1994
+            },
+            {
+              "id": "when-i-come-around",
+              "title": "When I Come Around",
+              "artist": "Green Day",
+              "year": 1994
+            },
+            {
+              "id": "f-o-d",
+              "title": "F.O.D.",
+              "artist": "Green Day",
+              "year": 1994
+            },
+            {
+              "id": "having-a-blast",
+              "title": "Having a Blast",
+              "artist": "Green Day",
+              "year": 1994
+            },
+            {
+              "id": "she",
+              "title": "She",
+              "artist": "Green Day",
+              "year": 1994
+            }
+          ]
+        },
+        {
+          "id": "the-warehouse-set-2",
+          "name": "The Warehouse: Set 2",
+          "venue": "The Warehouse",
+          "venueSize": "Small",
+          "isBonus": false,
+          "requirement": {
+            "kind": "start"
+          },
+          "songs": [
+            {
+              "id": "coming-clean",
+              "title": "Coming Clean",
+              "artist": "Green Day",
+              "year": 1994
+            },
+            {
+              "id": "sassafras-roots",
+              "title": "Sassafras Roots",
+              "artist": "Green Day",
+              "year": 1994
+            },
+            {
+              "id": "basket-case",
+              "title": "Basket Case",
+              "artist": "Green Day",
+              "year": 1994
+            },
+            {
+              "id": "emenius-sleepus",
+              "title": "Emenius Sleepus",
+              "artist": "Green Day",
+              "year": 1994
+            },
+            {
+              "id": "welcome-to-paradise",
+              "title": "Welcome to Paradise",
+              "artist": "Green Day",
+              "year": 1994
+            }
+          ]
+        },
+        {
+          "id": "the-warehouse-set-3",
+          "name": "The Warehouse: Set 3",
+          "venue": "The Warehouse",
+          "venueSize": "Small",
+          "isBonus": false,
+          "requirement": {
+            "kind": "start"
+          },
+          "songs": [
+            {
+              "id": "chump",
+              "title": "Chump",
+              "artist": "Green Day",
+              "year": 1994
+            },
+            {
+              "id": "in-the-end",
+              "title": "In the End",
+              "artist": "Green Day",
+              "year": 1994
+            },
+            {
+              "id": "longview",
+              "title": "Longview",
+              "artist": "Green Day",
+              "year": 1994
+            },
+            {
+              "id": "burnout",
+              "title": "Burnout",
+              "artist": "Green Day",
+              "year": 1994
+            }
+          ]
+        },
+        {
+          "id": "milton-keynes-set-1",
+          "name": "Milton Keynes: Set 1",
+          "venue": "Milton Keynes",
+          "venueSize": "Epic",
+          "isBonus": false,
+          "requirement": {
+            "kind": "start"
+          },
+          "songs": [
+            {
+              "id": "wake-me-up-when-september-ends",
+              "title": "Wake Me Up When September Ends",
+              "artist": "Green Day",
+              "year": 2004
+            },
+            {
+              "id": "warning",
+              "title": "Warning",
+              "artist": "Green Day",
+              "year": 2000
+            },
+            {
+              "id": "boulevard-of-broken-dreams",
+              "title": "Boulevard of Broken Dreams",
+              "artist": "Green Day",
+              "year": 2004
+            },
+            {
+              "id": "extraordinary-girl",
+              "title": "Extraordinary Girl",
+              "artist": "Green Day",
+              "year": 2004
+            },
+            {
+              "id": "geek-stink-breath",
+              "title": "Geek Stink Breath",
+              "artist": "Green Day",
+              "year": 1995
+            }
+          ]
+        },
+        {
+          "id": "milton-keynes-set-2",
+          "name": "Milton Keynes: Set 2",
+          "venue": "Milton Keynes",
+          "venueSize": "Epic",
+          "isBonus": false,
+          "requirement": {
+            "kind": "start"
+          },
+          "songs": [
+            {
+              "id": "whatsername",
+              "title": "Whatsername",
+              "artist": "Green Day",
+              "year": 2004
+            },
+            {
+              "id": "minority",
+              "title": "Minority",
+              "artist": "Green Day",
+              "year": 2000
+            },
+            {
+              "id": "american-idiot",
+              "title": "American Idiot",
+              "artist": "Green Day",
+              "year": 2004
+            },
+            {
+              "id": "nice-guys-finish-last",
+              "title": "Nice Guys Finish Last",
+              "artist": "Green Day",
+              "year": 1997
+            }
+          ]
+        },
+        {
+          "id": "milton-keynes-set-3",
+          "name": "Milton Keynes: Set 3",
+          "venue": "Milton Keynes",
+          "venueSize": "Epic",
+          "isBonus": false,
+          "requirement": {
+            "kind": "start"
+          },
+          "songs": [
+            {
+              "id": "holiday",
+              "title": "Holiday",
+              "artist": "Green Day",
+              "year": 2004
+            },
+            {
+              "id": "give-me-novacaine-she-s-a-rebel",
+              "title": "Give Me Novacaine/She's A Rebel",
+              "artist": "Green Day",
+              "year": 2004
+            },
+            {
+              "id": "hitchin-a-ride",
+              "title": "Hitchin' a Ride",
+              "artist": "Green Day",
+              "year": 1997
+            },
+            {
+              "id": "jesus-of-suburbia",
+              "title": "Jesus of Suburbia",
+              "artist": "Green Day",
+              "year": 2004
+            },
+            {
+              "id": "letterbomb",
+              "title": "Letterbomb",
+              "artist": "Green Day",
+              "year": 2004
+            }
+          ]
+        },
+        {
+          "id": "milton-keynes-set-4",
+          "name": "Milton Keynes: Set 4",
+          "venue": "Milton Keynes",
+          "venueSize": "Epic",
+          "isBonus": false,
+          "requirement": {
+            "kind": "start"
+          },
+          "songs": [
+            {
+              "id": "homecoming",
+              "title": "Homecoming",
+              "artist": "Green Day",
+              "year": 2004
+            },
+            {
+              "id": "are-we-the-waiting-st-jimmy",
+              "title": "Are We the Waiting/St. Jimmy",
+              "artist": "Green Day",
+              "year": 2004
+            },
+            {
+              "id": "brain-stew-jaded",
+              "title": "Brain Stew/Jaded",
+              "artist": "Green Day",
+              "year": 1995
+            },
+            {
+              "id": "good-riddance-time-of-your-life",
+              "title": "Good Riddance (Time of Your Life)",
+              "artist": "Green Day",
+              "year": 1997
+            }
+          ]
+        },
+        {
+          "id": "the-fox-theater-oakland-set-1",
+          "name": "The Fox Theater: Set 1",
+          "venue": "The Fox Theater – Oakland",
+          "venueSize": "Medium",
+          "isBonus": false,
+          "requirement": {
+            "kind": "start"
+          },
+          "songs": [
+            {
+              "id": "song-of-the-century",
+              "title": "Song of the Century",
+              "artist": "Green Day",
+              "year": 2009
+            },
+            {
+              "id": "last-night-on-earth",
+              "title": "Last Night on Earth",
+              "artist": "Green Day",
+              "year": 2009
+            },
+            {
+              "id": "viva-la-gloria-little-girl",
+              "title": "¿Viva La Gloria? (Little Girl)",
+              "artist": "Green Day",
+              "year": 2009
+            },
+            {
+              "id": "restless-heart-syndrome",
+              "title": "Restless Heart Syndrome",
+              "artist": "Green Day",
+              "year": 2009
+            }
+          ]
+        },
+        {
+          "id": "the-fox-theater-oakland-set-2",
+          "name": "The Fox Theater: Set 2",
+          "venue": "The Fox Theater – Oakland",
+          "venueSize": "Medium",
+          "isBonus": false,
+          "requirement": {
+            "kind": "start"
+          },
+          "songs": [
+            {
+              "id": "see-the-light",
+              "title": "See the Light",
+              "artist": "Green Day",
+              "year": 2009
+            },
+            {
+              "id": "american-eulogy",
+              "title": "American Eulogy",
+              "artist": "Green Day",
+              "year": 2009
+            },
+            {
+              "id": "before-the-lobotomy",
+              "title": "Before the Lobotomy",
+              "artist": "Green Day",
+              "year": 2009
+            },
+            {
+              "id": "murder-city",
+              "title": "Murder City",
+              "artist": "Green Day",
+              "year": 2009
+            }
+          ]
+        },
+        {
+          "id": "the-fox-theater-oakland-set-3",
+          "name": "The Fox Theater: Set 3",
+          "venue": "The Fox Theater – Oakland",
+          "venueSize": "Medium",
+          "isBonus": false,
+          "requirement": {
+            "kind": "start"
+          },
+          "songs": [
+            {
+              "id": "horseshoes-and-handgrenades",
+              "title": "Horseshoes and Handgrenades",
+              "artist": "Green Day",
+              "year": 2009
+            },
+            {
+              "id": "the-static-age",
+              "title": "The Static Age",
+              "artist": "Green Day",
+              "year": 2009
+            },
+            {
+              "id": "peacemaker",
+              "title": "Peacemaker",
+              "artist": "Green Day",
+              "year": 2009
+            },
+            {
+              "id": "21st-century-breakdown",
+              "title": "21st Century Breakdown",
+              "artist": "Green Day",
+              "year": 2009
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "adaptations": [
+    {
+      "id": "free-choice",
+      "original": {
+        "pt": "A carreira deixa escolher qualquer música e disco desde o início.",
+        "en": "The career lets you pick any song and album from the start."
+      },
+      "adapted": {
+        "pt": "Mantido: todos os capítulos começam liberados.",
+        "en": "Kept: every chapter starts unlocked."
+      }
+    },
+    {
+      "id": "challenges",
+      "original": {
+        "pt": "Desafios liberam fotos e vídeos.",
+        "en": "Challenges unlock photos and videos."
+      },
+      "adapted": {
+        "pt": "Não reproduzido.",
+        "en": "Not reproduced."
+      }
+    },
+    {
+      "id": "venue-size",
+      "original": {
+        "pt": "Cada tier acontece num local.",
+        "en": "Each tier happens at a venue."
+      },
+      "adapted": {
+        "pt": "O tamanho de palco (VenueSize) de cada local foi escolhido pelo Career Studio.",
+        "en": "Each venue's size (VenueSize) was chosen by Career Studio."
+      }
+    }
+  ],
+  "unverified": [
+    {
+      "pt": "A ordem das músicas segue a chave de ordenação da fonte para cada set; a ordem dos locais não está documentada.",
+      "en": "Song order follows the source sort key for each set; the venue order is not documented."
+    },
+    {
+      "pt": "Os medleys aparecem como uma faixa só, com os dois títulos.",
+      "en": "Medleys appear as a single track, with both titles."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/List_of_songs_in_Green_Day:_Rock_Band",
+      "title": "List of songs in Green Day: Rock Band (Wikipedia)",
+      "accessed": "2026-12-12"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Green_Day:_Rock_Band",
+      "title": "Green Day: Rock Band (Wikipedia)",
+      "accessed": "2026-12-12"
+    }
+  ]
+}

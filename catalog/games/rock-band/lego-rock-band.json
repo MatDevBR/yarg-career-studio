@@ -1,0 +1,471 @@
+{
+  "$schema": "../../schema/game-career.schema.json",
+  "format": "ycs-game-career",
+  "formatVersion": 1,
+  "kind": "game-recreation",
+  "id": "lego-rock-band",
+  "revision": 1,
+  "unofficial": true,
+  "game": {
+    "title": "Lego Rock Band",
+    "shortTitle": "Lego RB",
+    "year": 2009,
+    "developer": "TT Fusion / Harmonix",
+    "platforms": [
+      "PlayStation 3",
+      "Wii",
+      "Xbox 360",
+      "Nintendo DS"
+    ],
+    "platformReference": "Setlist de console: 45 músicas em 7 tiers. A versão de Nintendo DS tem 25, não separadas aqui.",
+    "description": {
+      "pt": "O modo história do Lego Rock Band, de \"First Steps\" a \"Out of This World\".",
+      "en": "Lego Rock Band's story mode, from \"First Steps\" to \"Out of This World\"."
+    },
+    "franchise": "rock-band"
+  },
+  "art": {
+    "accent": "#f2c200",
+    "coverHint": "Capa do jogo (importe uma imagem sua; o Career Studio não distribui capas)."
+  },
+  "careers": [
+    {
+      "id": "story",
+      "label": {
+        "pt": "Modo história",
+        "en": "Story mode"
+      },
+      "instrument": null,
+      "platforms": [
+        "PlayStation 3",
+        "Wii",
+        "Xbox 360"
+      ],
+      "unlock": "stars",
+      "structure": "original",
+      "tiers": [
+        {
+          "id": "t1",
+          "name": "First Steps",
+          "venueSize": "Starter",
+          "isBonus": false,
+          "requirement": {
+            "kind": "start"
+          },
+          "songs": [
+            {
+              "id": "let-s-dance",
+              "title": "Let's Dance",
+              "artist": "David Bowie",
+              "year": 1983
+            },
+            {
+              "id": "ride-a-white-swan",
+              "title": "Ride a White Swan",
+              "artist": "T. Rex",
+              "year": 1972
+            },
+            {
+              "id": "song-2",
+              "title": "Song 2",
+              "artist": "Blur",
+              "year": 1997
+            },
+            {
+              "id": "thunder",
+              "title": "Thunder",
+              "artist": "Boys Like Girls",
+              "year": 2006
+            },
+            {
+              "id": "we-are-the-champions",
+              "title": "We Are the Champions",
+              "artist": "Queen",
+              "year": 1977
+            },
+            {
+              "id": "we-will-rock-you",
+              "title": "We Will Rock You",
+              "artist": "Queen",
+              "year": 1977
+            }
+          ]
+        },
+        {
+          "id": "t2",
+          "name": "Making Headlines",
+          "venueSize": "Starter",
+          "isBonus": false,
+          "requirement": {
+            "kind": "stars-per-song",
+            "value": 3
+          },
+          "songs": [
+            {
+              "id": "crocodile-rock",
+              "title": "Crocodile Rock",
+              "artist": "Elton John",
+              "year": 1973
+            },
+            {
+              "id": "dreaming-of-you",
+              "title": "Dreaming of You",
+              "artist": "The Coral",
+              "year": 2002
+            },
+            {
+              "id": "free-fallin",
+              "title": "Free Fallin'",
+              "artist": "Tom Petty",
+              "year": 1989
+            },
+            {
+              "id": "girls-and-boys",
+              "title": "Girls & Boys",
+              "artist": "Good Charlotte",
+              "year": 2002
+            },
+            {
+              "id": "summer-of-69",
+              "title": "Summer of '69",
+              "artist": "Bryan Adams",
+              "year": 1984
+            },
+            {
+              "id": "swing-swing",
+              "title": "Swing, Swing",
+              "artist": "The All-American Rejects",
+              "year": 2003
+            }
+          ]
+        },
+        {
+          "id": "t3",
+          "name": "Rising Star",
+          "venueSize": "Small",
+          "isBonus": false,
+          "requirement": {
+            "kind": "stars-per-song",
+            "value": 3
+          },
+          "songs": [
+            {
+              "id": "accidentally-in-love",
+              "title": "Accidentally in Love",
+              "artist": "Counting Crows",
+              "year": 2004
+            },
+            {
+              "id": "check-yes-juliet",
+              "title": "Check Yes Juliet",
+              "artist": "We the Kings",
+              "year": 2007
+            },
+            {
+              "id": "crash",
+              "title": "Crash",
+              "artist": "The Primitives",
+              "year": 1988
+            },
+            {
+              "id": "ghostbusters",
+              "title": "Ghostbusters",
+              "artist": "Ray Parker Jr.",
+              "year": 1984
+            },
+            {
+              "id": "make-me-smile-come-up-and-see-me",
+              "title": "Make Me Smile (Come Up and See Me)",
+              "artist": "Steve Harley & Cockney Rebel",
+              "year": 1975
+            },
+            {
+              "id": "rooftops-a-liberation-broadcast",
+              "title": "Rooftops (A Liberation Broadcast)",
+              "artist": "Lostprophets",
+              "year": 2006
+            },
+            {
+              "id": "you-give-love-a-bad-name",
+              "title": "You Give Love a Bad Name",
+              "artist": "Bon Jovi",
+              "year": 1986
+            }
+          ]
+        },
+        {
+          "id": "t4",
+          "name": "Rock Star",
+          "venueSize": "Medium",
+          "isBonus": false,
+          "requirement": {
+            "kind": "stars-per-song",
+            "value": 3
+          },
+          "songs": [
+            {
+              "id": "dig",
+              "title": "Dig",
+              "artist": "Incubus",
+              "year": 2006
+            },
+            {
+              "id": "ruby",
+              "title": "Ruby",
+              "artist": "Kaiser Chiefs",
+              "year": 2007
+            },
+            {
+              "id": "so-what",
+              "title": "So What",
+              "artist": "Pink",
+              "year": 2008
+            },
+            {
+              "id": "the-passenger",
+              "title": "The Passenger",
+              "artist": "Iggy Pop",
+              "year": 1977
+            },
+            {
+              "id": "word-up",
+              "title": "Word Up!",
+              "artist": "Korn",
+              "year": 2004
+            }
+          ]
+        },
+        {
+          "id": "t5",
+          "name": "Super Star",
+          "venueSize": "Medium",
+          "isBonus": false,
+          "requirement": {
+            "kind": "stars-per-song",
+            "value": 3
+          },
+          "songs": [
+            {
+              "id": "grace",
+              "title": "Grace",
+              "artist": "Supergrass",
+              "year": 2002
+            },
+            {
+              "id": "i-want-you-back",
+              "title": "I Want You Back",
+              "artist": "The Jackson 5",
+              "year": 1969
+            },
+            {
+              "id": "kung-fu-fighting",
+              "title": "Kung Fu Fighting",
+              "artist": "Carl Douglas",
+              "year": 1974
+            },
+            {
+              "id": "monster",
+              "title": "Monster",
+              "artist": "The Automatic",
+              "year": 2006
+            },
+            {
+              "id": "tick-tick-boom",
+              "title": "Tick Tick Boom",
+              "artist": "The Hives",
+              "year": 2007
+            },
+            {
+              "id": "valerie",
+              "title": "Valerie",
+              "artist": "The Zutons",
+              "year": 2006
+            },
+            {
+              "id": "walking-on-sunshine",
+              "title": "Walking on Sunshine",
+              "artist": "Katrina & the Waves",
+              "year": 1985
+            }
+          ]
+        },
+        {
+          "id": "t6",
+          "name": "Mega Star",
+          "venueSize": "Large",
+          "isBonus": false,
+          "requirement": {
+            "kind": "stars-per-song",
+            "value": 3
+          },
+          "songs": [
+            {
+              "id": "a-punk",
+              "title": "A-Punk",
+              "artist": "Vampire Weekend",
+              "year": 2008
+            },
+            {
+              "id": "breakout",
+              "title": "Breakout",
+              "artist": "Foo Fighters",
+              "year": 2000
+            },
+            {
+              "id": "every-little-thing-she-does-is-magic",
+              "title": "Every Little Thing She Does Is Magic",
+              "artist": "The Police",
+              "year": 1981
+            },
+            {
+              "id": "life-is-a-highway",
+              "title": "Life Is a Highway",
+              "artist": "Rascal Flatts",
+              "year": 2006
+            },
+            {
+              "id": "naive",
+              "title": "Naïve",
+              "artist": "The Kooks",
+              "year": 2006
+            },
+            {
+              "id": "stumble-and-fall",
+              "title": "Stumble and Fall",
+              "artist": "Razorlight",
+              "year": 2004
+            },
+            {
+              "id": "the-final-countdown",
+              "title": "The Final Countdown",
+              "artist": "Europe",
+              "year": 1986
+            }
+          ]
+        },
+        {
+          "id": "t7",
+          "name": "Out Of This World",
+          "venueSize": "Epic",
+          "isBonus": false,
+          "requirement": {
+            "kind": "stars-per-song",
+            "value": 3
+          },
+          "songs": [
+            {
+              "id": "aliens-exist",
+              "title": "Aliens Exist",
+              "artist": "Blink-182",
+              "year": 1999
+            },
+            {
+              "id": "fire",
+              "title": "Fire",
+              "artist": "The Jimi Hendrix Experience",
+              "year": 1967
+            },
+            {
+              "id": "in-too-deep",
+              "title": "In Too Deep",
+              "artist": "Sum 41",
+              "year": 2001
+            },
+            {
+              "id": "real-wild-child",
+              "title": "Real Wild Child",
+              "artist": "Everlife",
+              "year": 2007
+            },
+            {
+              "id": "short-and-sweet",
+              "title": "Short and Sweet",
+              "artist": "Spinal Tap",
+              "year": 2009
+            },
+            {
+              "id": "suddenly-i-see",
+              "title": "Suddenly I See",
+              "artist": "KT Tunstall",
+              "year": 2004
+            },
+            {
+              "id": "two-princes",
+              "title": "Two Princes",
+              "artist": "Spin Doctors",
+              "year": 1991
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "adaptations": [
+    {
+      "id": "star-fans",
+      "original": {
+        "pt": "Shows, locais e veículos são liberados com estrelas e fãs.",
+        "en": "Gigs, venues and vehicles are unlocked with stars and fans."
+      },
+      "adapted": {
+        "pt": "O próximo tier exige uma média de 3 estrelas por música anterior (o YARG não tem fãs).",
+        "en": "The next tier requires an average of 3 stars per earlier song (YARG has no fans)."
+      }
+    },
+    {
+      "id": "rock-power",
+      "original": {
+        "pt": "Desafios \"Rock Power\" com tarefas como demolir um prédio.",
+        "en": "\"Rock Power\" challenges with tasks like demolishing a building."
+      },
+      "adapted": {
+        "pt": "Não reproduzido.",
+        "en": "Not reproduced."
+      }
+    },
+    {
+      "id": "rewards",
+      "original": {
+        "pt": "Dinheiro, roupas, personagens e outras recompensas.",
+        "en": "Money, outfits, characters and other rewards."
+      },
+      "adapted": {
+        "pt": "Não reproduzido (o YARG não tem esse tipo de recompensa).",
+        "en": "Not reproduced (YARG has no such rewards)."
+      }
+    },
+    {
+      "id": "venue-size",
+      "original": {
+        "pt": "Cada tier acontece num local.",
+        "en": "Each tier happens at a venue."
+      },
+      "adapted": {
+        "pt": "O tamanho de palco (VenueSize) de cada capítulo foi escolhido pelo Career Studio para acompanhar a progressão.",
+        "en": "Each chapter's venue size (VenueSize) was chosen by Career Studio to follow the progression."
+      }
+    }
+  ],
+  "unverified": [
+    {
+      "pt": "A ordem das músicas dentro de cada tier não foi confirmada: a fonte lista em ordem alfabética.",
+      "en": "The order of songs within each tier was not confirmed: the source lists them alphabetically."
+    },
+    {
+      "pt": "Os totais de estrelas e fãs não foram encontrados.",
+      "en": "The star and fan totals were not found."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/List_of_songs_in_Lego_Rock_Band",
+      "title": "List of songs in Lego Rock Band (Wikipedia)",
+      "accessed": "2026-12-12"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Lego_Rock_Band",
+      "title": "Lego Rock Band (Wikipedia)",
+      "accessed": "2026-12-12"
+    }
+  ]
+}

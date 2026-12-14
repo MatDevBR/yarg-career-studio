@@ -1,0 +1,760 @@
+{
+  "$schema": "../../schema/game-career.schema.json",
+  "format": "ycs-game-career",
+  "formatVersion": 1,
+  "kind": "game-recreation",
+  "id": "rock-band-2",
+  "revision": 1,
+  "unofficial": true,
+  "game": {
+    "title": "Rock Band 2",
+    "shortTitle": "RB2",
+    "year": 2008,
+    "developer": "Harmonix",
+    "platforms": [
+      "Xbox 360",
+      "PlayStation 3",
+      "PlayStation 2",
+      "Wii"
+    ],
+    "platformReference": "Setlist do disco: as 84 músicas (as 9 bônus vêm misturadas às outras no jogo, como aqui). As 20 músicas gratuitas por código não estão incluídas.",
+    "description": {
+      "pt": "As 84 músicas do Rock Band 2 em 12 tiers cronológicos, para tocar com a banda toda.",
+      "en": "The 84 songs of Rock Band 2 in 12 chronological tiers, to play with the whole band."
+    },
+    "franchise": "rock-band"
+  },
+  "art": {
+    "accent": "#0057b8",
+    "coverHint": "Capa do jogo (importe uma imagem sua; o Career Studio não distribui capas)."
+  },
+  "careers": [
+    {
+      "id": "chronological",
+      "label": {
+        "pt": "Carreira (tiers cronológicos)",
+        "en": "Career (chronological tiers)"
+      },
+      "instrument": null,
+      "unlock": "songs",
+      "structure": "adapted",
+      "note": {
+        "pt": "Estrutura criada pelo Career Studio: 12 tiers agrupados pelo ano de lançamento das músicas.",
+        "en": "Structure created by Career Studio: 12 tiers grouped by the songs' release year."
+      },
+      "tiers": [
+        {
+          "id": "t1",
+          "name": "Tier 1: 1969–1975",
+          "venueSize": "Starter",
+          "isBonus": false,
+          "requirement": {
+            "kind": "start"
+          },
+          "songs": [
+            {
+              "id": "pinball-wizard",
+              "title": "Pinball Wizard",
+              "artist": "The Who",
+              "year": 1969
+            },
+            {
+              "id": "spirit-in-the-sky",
+              "title": "Spirit in the Sky",
+              "artist": "Norman Greenbaum",
+              "year": 1969
+            },
+            {
+              "id": "american-woman",
+              "title": "American Woman",
+              "artist": "The Guess Who",
+              "year": 1970
+            },
+            {
+              "id": "aqualung",
+              "title": "Aqualung",
+              "artist": "Jethro Tull",
+              "year": 1971
+            },
+            {
+              "id": "bodhisattva",
+              "title": "Bodhisattva",
+              "artist": "Steely Dan",
+              "year": 1973
+            },
+            {
+              "id": "ramblin-man",
+              "title": "Ramblin' Man",
+              "artist": "The Allman Brothers Band",
+              "year": 1973
+            },
+            {
+              "id": "shooting-star",
+              "title": "Shooting Star",
+              "artist": "Bad Company",
+              "year": 1975
+            }
+          ]
+        },
+        {
+          "id": "t2",
+          "name": "Tier 2: 1975–1977",
+          "venueSize": "Starter",
+          "isBonus": false,
+          "requirement": {
+            "kind": "previous-tier",
+            "complete": "all"
+          },
+          "songs": [
+            {
+              "id": "tangled-up-in-blue",
+              "title": "Tangled Up in Blue",
+              "artist": "Bob Dylan",
+              "year": 1975
+            },
+            {
+              "id": "carry-on-wayward-son",
+              "title": "Carry On Wayward Son",
+              "artist": "Kansas",
+              "year": 1976
+            },
+            {
+              "id": "rock-n-me",
+              "title": "Rock'n Me",
+              "artist": "Steve Miller Band",
+              "year": 1976
+            },
+            {
+              "id": "go-your-own-way",
+              "title": "Go Your Own Way",
+              "artist": "Fleetwood Mac",
+              "year": 1977
+            },
+            {
+              "id": "hello-there",
+              "title": "Hello There",
+              "artist": "Cheap Trick",
+              "year": 1977
+            },
+            {
+              "id": "let-there-be-rock",
+              "title": "Let There Be Rock",
+              "artist": "AC/DC",
+              "year": 1977
+            },
+            {
+              "id": "psycho-killer",
+              "title": "Psycho Killer",
+              "artist": "Talking Heads",
+              "year": 1977
+            }
+          ]
+        },
+        {
+          "id": "t3",
+          "name": "Tier 3: 1978–1980",
+          "venueSize": "Starter",
+          "isBonus": false,
+          "requirement": {
+            "kind": "previous-tier",
+            "complete": "all"
+          },
+          "songs": [
+            {
+              "id": "one-way-or-another",
+              "title": "One Way or Another",
+              "artist": "Blondie",
+              "year": 1978
+            },
+            {
+              "id": "pump-it-up",
+              "title": "Pump It Up",
+              "artist": "Elvis Costello",
+              "year": 1978
+            },
+            {
+              "id": "the-trees-vault-edition",
+              "title": "The Trees (Vault Edition)",
+              "artist": "Rush",
+              "year": 1978
+            },
+            {
+              "id": "uncontrollable-urge",
+              "title": "Uncontrollable Urge",
+              "artist": "Devo",
+              "year": 1978
+            },
+            {
+              "id": "cool-for-cats",
+              "title": "Cool for Cats",
+              "artist": "Squeeze",
+              "year": 1979
+            },
+            {
+              "id": "alabama-getaway",
+              "title": "Alabama Getaway",
+              "artist": "The Grateful Dead",
+              "year": 1980
+            },
+            {
+              "id": "any-way-you-want-it",
+              "title": "Any Way You Want It",
+              "artist": "Journey",
+              "year": 1980
+            }
+          ]
+        },
+        {
+          "id": "t4",
+          "name": "Tier 4: 1980–1986",
+          "venueSize": "Small",
+          "isBonus": false,
+          "requirement": {
+            "kind": "previous-tier",
+            "complete": "all"
+          },
+          "songs": [
+            {
+              "id": "bad-reputation",
+              "title": "Bad Reputation",
+              "artist": "Joan Jett",
+              "year": 1980
+            },
+            {
+              "id": "we-got-the-beat",
+              "title": "We Got the Beat",
+              "artist": "The Go-Go's",
+              "year": 1981
+            },
+            {
+              "id": "eye-of-the-tiger",
+              "title": "Eye of the Tiger",
+              "artist": "Survivor",
+              "year": 1982
+            },
+            {
+              "id": "hungry-like-the-wolf",
+              "title": "Hungry Like the Wolf",
+              "artist": "Duran Duran",
+              "year": 1982
+            },
+            {
+              "id": "white-wedding-part-1",
+              "title": "White Wedding (Part 1)",
+              "artist": "Billy Idol",
+              "year": 1982
+            },
+            {
+              "id": "round-and-round",
+              "title": "Round and Round",
+              "artist": "Ratt",
+              "year": 1984
+            },
+            {
+              "id": "battery",
+              "title": "Battery",
+              "artist": "Metallica",
+              "year": 1986
+            }
+          ]
+        },
+        {
+          "id": "t5",
+          "name": "Tier 5: 1986–1990",
+          "venueSize": "Small",
+          "isBonus": false,
+          "requirement": {
+            "kind": "previous-tier",
+            "complete": "all"
+          },
+          "songs": [
+            {
+              "id": "livin-on-a-prayer",
+              "title": "Livin' on a Prayer",
+              "artist": "Bon Jovi",
+              "year": 1986
+            },
+            {
+              "id": "peace-sells",
+              "title": "Peace Sells",
+              "artist": "Megadeth",
+              "year": 1986
+            },
+            {
+              "id": "alex-chilton",
+              "title": "Alex Chilton",
+              "artist": "The Replacements",
+              "year": 1987
+            },
+            {
+              "id": "mountain-song",
+              "title": "Mountain Song",
+              "artist": "Jane's Addiction",
+              "year": 1988
+            },
+            {
+              "id": "teen-age-riot",
+              "title": "Teen Age Riot",
+              "artist": "Sonic Youth",
+              "year": 1988
+            },
+            {
+              "id": "de-luxe",
+              "title": "De-Luxe",
+              "artist": "Lush",
+              "year": 1990
+            },
+            {
+              "id": "man-in-the-box",
+              "title": "Man in the Box",
+              "artist": "Alice in Chains",
+              "year": 1990
+            }
+          ]
+        },
+        {
+          "id": "t6",
+          "name": "Tier 6: 1990–1992",
+          "venueSize": "Medium",
+          "isBonus": false,
+          "requirement": {
+            "kind": "previous-tier",
+            "complete": "all"
+          },
+          "songs": [
+            {
+              "id": "painkiller",
+              "title": "Painkiller",
+              "artist": "Judas Priest",
+              "year": 1990
+            },
+            {
+              "id": "souls-of-black",
+              "title": "Souls of Black",
+              "artist": "Testament",
+              "year": 1990
+            },
+            {
+              "id": "alive",
+              "title": "Alive",
+              "artist": "Pearl Jam",
+              "year": 1991
+            },
+            {
+              "id": "drain-you",
+              "title": "Drain You",
+              "artist": "Nirvana",
+              "year": 1991
+            },
+            {
+              "id": "give-it-away",
+              "title": "Give It Away",
+              "artist": "Red Hot Chili Peppers",
+              "year": 1991
+            },
+            {
+              "id": "where-d-you-go",
+              "title": "Where'd You Go?",
+              "artist": "The Mighty Mighty Bosstones",
+              "year": 1991
+            },
+            {
+              "id": "pretend-we-re-dead",
+              "title": "Pretend We're Dead",
+              "artist": "L7",
+              "year": 1992
+            }
+          ]
+        },
+        {
+          "id": "t7",
+          "name": "Tier 7: 1992–1995",
+          "venueSize": "Medium",
+          "isBonus": false,
+          "requirement": {
+            "kind": "previous-tier",
+            "complete": "all"
+          },
+          "songs": [
+            {
+              "id": "so-what-cha-want",
+              "title": "So What'cha Want",
+              "artist": "Beastie Boys",
+              "year": 1992
+            },
+            {
+              "id": "rebel-girl",
+              "title": "Rebel Girl",
+              "artist": "Bikini Kill",
+              "year": 1993
+            },
+            {
+              "id": "today",
+              "title": "Today",
+              "artist": "The Smashing Pumpkins",
+              "year": 1993
+            },
+            {
+              "id": "come-out-and-play-keep-em-separated",
+              "title": "Come Out and Play (Keep 'Em Separated)",
+              "artist": "The Offspring",
+              "year": 1994
+            },
+            {
+              "id": "feel-the-pain",
+              "title": "Feel the Pain",
+              "artist": "Dinosaur Jr.",
+              "year": 1994
+            },
+            {
+              "id": "spoonman",
+              "title": "Spoonman",
+              "artist": "Soundgarden",
+              "year": 1994
+            },
+            {
+              "id": "kids-in-america",
+              "title": "Kids in America",
+              "artist": "The Muffs",
+              "year": 1995
+            }
+          ]
+        },
+        {
+          "id": "t8",
+          "name": "Tier 8: 1995–2000",
+          "venueSize": "Medium",
+          "isBonus": false,
+          "requirement": {
+            "kind": "previous-tier",
+            "complete": "all"
+          },
+          "songs": [
+            {
+              "id": "lump",
+              "title": "Lump",
+              "artist": "Presidents of the United States of America",
+              "year": 1995
+            },
+            {
+              "id": "you-oughta-know",
+              "title": "You Oughta Know",
+              "artist": "Alanis Morissette",
+              "year": 1995
+            },
+            {
+              "id": "i-was-wrong",
+              "title": "I Was Wrong",
+              "artist": "Social Distortion",
+              "year": 1996
+            },
+            {
+              "id": "everlong",
+              "title": "Everlong",
+              "artist": "Foo Fighters",
+              "year": 1997
+            },
+            {
+              "id": "my-own-worst-enemy",
+              "title": "My Own Worst Enemy",
+              "artist": "Lit",
+              "year": 1999
+            },
+            {
+              "id": "testify",
+              "title": "Testify",
+              "artist": "Rage Against the Machine",
+              "year": 1999
+            },
+            {
+              "id": "down-with-the-sickness",
+              "title": "Down with the Sickness",
+              "artist": "Disturbed",
+              "year": 2000
+            }
+          ]
+        },
+        {
+          "id": "t9",
+          "name": "Tier 9: 2000–2004",
+          "venueSize": "Large",
+          "isBonus": false,
+          "requirement": {
+            "kind": "previous-tier",
+            "complete": "all"
+          },
+          "songs": [
+            {
+              "id": "one-step-closer",
+              "title": "One Step Closer",
+              "artist": "Linkin Park",
+              "year": 2000
+            },
+            {
+              "id": "chop-suey",
+              "title": "Chop Suey",
+              "artist": "System of a Down",
+              "year": 2001
+            },
+            {
+              "id": "the-middle",
+              "title": "The Middle",
+              "artist": "Jimmy Eat World",
+              "year": 2001
+            },
+            {
+              "id": "pda",
+              "title": "PDA",
+              "artist": "Interpol",
+              "year": 2002
+            },
+            {
+              "id": "girl-s-not-grey",
+              "title": "Girl's Not Grey",
+              "artist": "AFI",
+              "year": 2003
+            },
+            {
+              "id": "float-on",
+              "title": "Float On",
+              "artist": "Modest Mouse",
+              "year": 2004
+            },
+            {
+              "id": "give-it-all",
+              "title": "Give It All",
+              "artist": "Rise Against",
+              "year": 2004
+            }
+          ]
+        },
+        {
+          "id": "t10",
+          "name": "Tier 10: 2005–2006",
+          "venueSize": "Large",
+          "isBonus": false,
+          "requirement": {
+            "kind": "previous-tier",
+            "complete": "all"
+          },
+          "songs": [
+            {
+              "id": "e-pro",
+              "title": "E-Pro",
+              "artist": "Beck",
+              "year": 2005
+            },
+            {
+              "id": "panic-attack",
+              "title": "Panic Attack",
+              "artist": "Dream Theater",
+              "year": 2005
+            },
+            {
+              "id": "colony-of-birchmen",
+              "title": "Colony of Birchmen",
+              "artist": "Mastodon",
+              "year": 2006
+            },
+            {
+              "id": "lazy-eye",
+              "title": "Lazy Eye",
+              "artist": "Silversun Pickups",
+              "year": 2006
+            },
+            {
+              "id": "master-exploder",
+              "title": "Master Exploder",
+              "artist": "Tenacious D",
+              "year": 2006
+            },
+            {
+              "id": "our-truth",
+              "title": "Our Truth",
+              "artist": "Lacuna Coil",
+              "year": 2006
+            },
+            {
+              "id": "supreme-girl",
+              "title": "Supreme Girl",
+              "artist": "The Sterns",
+              "year": 2006
+            }
+          ]
+        },
+        {
+          "id": "t11",
+          "name": "Tier 11: 2007–2008",
+          "venueSize": "Epic",
+          "isBonus": false,
+          "requirement": {
+            "kind": "previous-tier",
+            "complete": "all"
+          },
+          "songs": [
+            {
+              "id": "a-jagged-gorgeous-winter",
+              "title": "A Jagged Gorgeous Winter",
+              "artist": "The Main Drag",
+              "year": 2007
+            },
+            {
+              "id": "almost-easy",
+              "title": "Almost Easy",
+              "artist": "Avenged Sevenfold",
+              "year": 2007
+            },
+            {
+              "id": "conventional-lover",
+              "title": "Conventional Lover",
+              "artist": "Speck",
+              "year": 2007
+            },
+            {
+              "id": "new-kid-in-school",
+              "title": "New Kid in School",
+              "artist": "The Donnas",
+              "year": 2007
+            },
+            {
+              "id": "that-s-what-you-get",
+              "title": "That's What You Get",
+              "artist": "Paramore",
+              "year": 2007
+            },
+            {
+              "id": "visions",
+              "title": "Visions",
+              "artist": "Abnormality",
+              "year": 2007
+            },
+            {
+              "id": "ace-of-spades-08",
+              "title": "Ace of Spades '08",
+              "artist": "Motörhead",
+              "year": 2008
+            }
+          ]
+        },
+        {
+          "id": "t12",
+          "name": "Tier 12: 2008",
+          "venueSize": "Epic",
+          "isBonus": false,
+          "requirement": {
+            "kind": "previous-tier",
+            "complete": "all"
+          },
+          "songs": [
+            {
+              "id": "get-clean",
+              "title": "Get Clean",
+              "artist": "Anarchy Club",
+              "year": 2008
+            },
+            {
+              "id": "night-lies",
+              "title": "Night Lies",
+              "artist": "Bang Camaro",
+              "year": 2008
+            },
+            {
+              "id": "nine-in-the-afternoon",
+              "title": "Nine in the Afternoon",
+              "artist": "Panic! at the Disco",
+              "year": 2008
+            },
+            {
+              "id": "rob-the-prez-o-dent",
+              "title": "Rob the Prez-O-Dent",
+              "artist": "That Handsome Devil",
+              "year": 2008
+            },
+            {
+              "id": "shackler-s-revenge",
+              "title": "Shackler's Revenge",
+              "artist": "Guns N' Roses",
+              "year": 2008
+            },
+            {
+              "id": "shoulder-to-the-plow",
+              "title": "Shoulder to the Plow",
+              "artist": "Breaking Wheel",
+              "year": 2008
+            },
+            {
+              "id": "welcome-to-the-neighborhood",
+              "title": "Welcome to the Neighborhood",
+              "artist": "Libyans",
+              "year": 2008
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "adaptations": [
+    {
+      "id": "tiers",
+      "original": {
+        "pt": "O jogo não organiza o setlist em tiers fixos documentados.",
+        "en": "The game does not organize the setlist in documented fixed tiers."
+      },
+      "adapted": {
+        "pt": "Os tiers seguem a ordem cronológica das músicas.",
+        "en": "The tiers follow the songs' chronological order."
+      }
+    },
+    {
+      "id": "unlock",
+      "original": {
+        "pt": "Progressão por turnês, desafios e metas.",
+        "en": "Progression through tours, challenges and goals."
+      },
+      "adapted": {
+        "pt": "O próximo tier exige concluir todas as músicas do anterior.",
+        "en": "The next tier requires completing every song of the previous one."
+      }
+    },
+    {
+      "id": "rewards",
+      "original": {
+        "pt": "Dinheiro, roupas, personagens e outras recompensas.",
+        "en": "Money, outfits, characters and other rewards."
+      },
+      "adapted": {
+        "pt": "Não reproduzido (o YARG não tem esse tipo de recompensa).",
+        "en": "Not reproduced (YARG has no such rewards)."
+      }
+    },
+    {
+      "id": "venue-size",
+      "original": {
+        "pt": "Cada tier acontece num local.",
+        "en": "Each tier happens at a venue."
+      },
+      "adapted": {
+        "pt": "O tamanho de palco (VenueSize) de cada capítulo foi escolhido pelo Career Studio para acompanhar a progressão.",
+        "en": "Each chapter's venue size (VenueSize) was chosen by Career Studio to follow the progression."
+      }
+    }
+  ],
+  "unverified": [
+    {
+      "pt": "A estrutura de carreira do jogo não foi reproduzida: não há divisão em tiers documentada nas fontes usadas.",
+      "en": "The game's career structure was not reproduced: no tier split is documented in the sources used."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/List_of_songs_in_Rock_Band_2",
+      "title": "List of songs in Rock Band 2 (Wikipedia)",
+      "accessed": "2026-12-12"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Rock_Band_2",
+      "title": "Rock Band 2 (Wikipedia)",
+      "accessed": "2026-12-12"
+    }
+  ]
+}

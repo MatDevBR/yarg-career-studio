@@ -1,0 +1,94 @@
+# Publica uma versão: SÓ roda ao enviar uma tag de versão (v0.3.0-alpha.2, v1.0.0...) ou quando
+# disparado à mão (Actions › Release › Run workflow) com uma tag que já existe. Commits comuns
+# nunca publicam nada. Passo a passo em docs/RELEASES.md.
+#
+# Secrets necessários (Settings › Secrets and variables › Actions):
+#   RELEASES_TOKEN          token fine-grained só com "Contents: read and write" no repositório
+#                           público de releases. Fica só aqui, nunca no app.
+#   YCS_UPDATE_SIGNING_KEY  chave privada Ed25519 (npm run release:keygen). Assina o latest.yml.
+name: Release
+
+on:
+  push:
+    tags: ['v*.*.*']
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Tag já existente a publicar (ex. v0.3.0-alpha.2)
+        required: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+env:
+  RELEASES_REPO: MatDevBR/yarg-career-studio-releases
+  TAG: ${{ github.event.inputs.tag || github.ref_name }}
+
+jobs:
+  release:
+    runs-on: windows-latest
+    timeout-minutes: 45
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - name: Conferir secrets
+        env:
+          RELEASES_TOKEN: ${{ secrets.RELEASES_TOKEN }}
+          YCS_UPDATE_SIGNING_KEY: ${{ secrets.YCS_UPDATE_SIGNING_KEY }}
+        run: |
+          [ -n "$RELEASES_TOKEN" ] || { echo "::error::Secret RELEASES_TOKEN ausente (docs/RELEASES.md)."; exit 1; }
+          [ -n "$YCS_UPDATE_SIGNING_KEY" ] || { echo "::error::Secret YCS_UPDATE_SIGNING_KEY ausente (docs/RELEASES.md)."; exit 1; }
+
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ env.TAG }}
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+
+      - run: npm ci
+
+      - name: Conferir versão, tag e CHANGELOG
+        id: meta
+        run: npx tsx scripts/release/check-release.ts "$TAG" "$RUNNER_TEMP/release-notes.md"
+
+      - run: npm test
+      - run: npm run typecheck
+
+      - name: Gerar instalador, portátil e latest.yml
+        env:
+          # Sem certificado Authenticode (ver docs/RELEASES.md › Assinatura de código).
+          CSC_IDENTITY_AUTO_DISCOVERY: 'false'
+        run: npm run app:dist
+
+      - name: Assinar a atualização (Ed25519) e gerar SHA256SUMS
+        env:
+          YCS_UPDATE_SIGNING_KEY: ${{ secrets.YCS_UPDATE_SIGNING_KEY }}
+        run: npx tsx scripts/release/sign.ts
+
+      - name: Publicar no repositório de releases
+        env:
+          GH_TOKEN: ${{ secrets.RELEASES_TOKEN }}
+          VERSION: ${{ steps.meta.outputs.version }}
+          PRERELEASE: ${{ steps.meta.outputs.prerelease }}
+        working-directory: apps/desktop/release
+        run: |
+          flags=()
+          [ "$PRERELEASE" = "true" ] && flags+=(--prerelease)
+          gh release create "v$VERSION" \
+            --repo "$RELEASES_REPO" \
+            --title "YARG Career Studio $VERSION" \
+            --notes-file "$RUNNER_TEMP/release-notes.md" \
+            "${flags[@]}" \
+            "YARG-Career-Studio-Setup-$VERSION.exe" \
+            "YARG-Career-Studio-Setup-$VERSION.exe.blockmap" \
+            "YARG-Career-Studio-$VERSION-portable.exe" \
+            latest.yml \
+            SHA256SUMS.txt

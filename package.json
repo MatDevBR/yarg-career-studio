@@ -1,0 +1,38 @@
+{
+  "name": "yarg-career-studio",
+  "private": true,
+  "version": "0.5.0-alpha.2",
+  "description": "Criador de campanhas, biblioteca e launcher para a instalação existente do YARG.",
+  "license": "MIT",
+  "type": "module",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "engines": {
+    "node": ">=22.2"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc -p tsconfig.json --noEmit && tsc -p apps/desktop/tsconfig.json --noEmit",
+    "ycs": "tsx packages/cli/src/index.ts",
+    "app": "npm run dev -w @ycs/desktop",
+    "app:build": "npm run build -w @ycs/desktop",
+    "app:dist": "npm run dist -w @ycs/desktop",
+    "app:dist:dir": "npm run dist:dir -w @ycs/desktop",
+    "dev:seed": "tsx scripts/dev-seed.ts",
+    "catalog:check": "tsx scripts/catalog-check.ts",
+    "release:version": "tsx scripts/release/set-version.ts",
+    "release:keygen": "tsx scripts/release/keygen.ts",
+    "release:sign": "tsx scripts/release/sign.ts",
+    "release:check": "tsx scripts/release/check-release.ts",
+    "release:local-feed": "tsx scripts/release/local-feed.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3",
+    "vitest": "^3.2.7"
+  }
+}

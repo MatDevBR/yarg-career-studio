@@ -1,0 +1,394 @@
+{
+  "$schema": "../../schema/game-career.schema.json",
+  "format": "ycs-game-career",
+  "formatVersion": 1,
+  "kind": "game-recreation",
+  "id": "gh-encore-rocks-the-80s",
+  "revision": 1,
+  "unofficial": true,
+  "game": {
+    "title": "Guitar Hero Encore: Rocks the 80s",
+    "shortTitle": "GH 80s",
+    "year": 2007,
+    "developer": "Harmonix",
+    "platforms": [
+      "PlayStation 2"
+    ],
+    "platformReference": "Carreira de guitarra do PlayStation 2: 30 músicas em 6 tiers. O jogo não tem músicas bônus.",
+    "description": {
+      "pt": "Só músicas dos anos 80, em 6 tiers com encore, de \"Opening Licks\" a \"Furious Fretwork\".",
+      "en": "Only 80s songs, in 6 tiers with encores, from \"Opening Licks\" to \"Furious Fretwork\"."
+    },
+    "franchise": "guitar-hero"
+  },
+  "art": {
+    "accent": "#d6249f",
+    "coverHint": "Capa do jogo (importe uma imagem sua; o Career Studio não distribui capas)."
+  },
+  "careers": [
+    {
+      "id": "career",
+      "label": {
+        "pt": "Carreira (guitarra)",
+        "en": "Career (guitar)"
+      },
+      "instrument": "guitar",
+      "platforms": [
+        "PlayStation 2"
+      ],
+      "unlock": "songs",
+      "structure": "original",
+      "tiers": [
+        {
+          "id": "t1",
+          "name": "Opening Licks",
+          "venueSize": "Starter",
+          "isBonus": false,
+          "requirement": {
+            "kind": "start"
+          },
+          "songs": [
+            {
+              "id": "bang-your-head-metal-health",
+              "title": "(Bang Your Head) Metal Health",
+              "artist": "Quiet Riot",
+              "version": "cover",
+              "year": 1983
+            },
+            {
+              "id": "we-got-the-beat",
+              "title": "We Got the Beat",
+              "artist": "The Go-Go's",
+              "version": "cover",
+              "year": 1982
+            },
+            {
+              "id": "i-ran-so-far-away",
+              "title": "I Ran (So Far Away)",
+              "artist": "A Flock of Seagulls",
+              "year": 1982
+            },
+            {
+              "id": "balls-to-the-wall",
+              "title": "Balls to the Wall",
+              "artist": "Accept",
+              "version": "cover",
+              "year": 1984
+            },
+            {
+              "id": "18-and-life",
+              "title": "18 and Life",
+              "artist": "Skid Row",
+              "version": "cover",
+              "year": 1989,
+              "role": "encore"
+            }
+          ]
+        },
+        {
+          "id": "t2",
+          "name": "Amp Warmers",
+          "venueSize": "Starter",
+          "isBonus": false,
+          "requirement": {
+            "kind": "previous-tier",
+            "complete": "all"
+          },
+          "songs": [
+            {
+              "id": "no-one-like-you",
+              "title": "No One Like You",
+              "artist": "Scorpions",
+              "version": "cover",
+              "year": 1982
+            },
+            {
+              "id": "shakin",
+              "title": "Shakin'",
+              "artist": "Eddie Money",
+              "version": "cover",
+              "year": 1982
+            },
+            {
+              "id": "heat-of-the-moment",
+              "title": "Heat of the Moment",
+              "artist": "Asia",
+              "version": "cover",
+              "year": 1982
+            },
+            {
+              "id": "radar-love",
+              "title": "Radar Love",
+              "artist": "White Lion",
+              "version": "cover",
+              "year": 1989
+            },
+            {
+              "id": "because-it-s-midnite",
+              "title": "Because, It's Midnite",
+              "artist": "Limozeen",
+              "year": 2003,
+              "role": "encore"
+            }
+          ]
+        },
+        {
+          "id": "t3",
+          "name": "String Snappers",
+          "venueSize": "Small",
+          "isBonus": false,
+          "requirement": {
+            "kind": "previous-tier",
+            "complete": "all"
+          },
+          "songs": [
+            {
+              "id": "holy-diver",
+              "title": "Holy Diver",
+              "artist": "Dio",
+              "version": "cover",
+              "year": 1983
+            },
+            {
+              "id": "turning-japanese",
+              "title": "Turning Japanese",
+              "artist": "The Vapors",
+              "version": "cover",
+              "year": 1980
+            },
+            {
+              "id": "hold-on-loosely",
+              "title": "Hold on Loosely",
+              "artist": ".38 Special",
+              "version": "cover",
+              "year": 1981
+            },
+            {
+              "id": "the-warrior",
+              "title": "The Warrior",
+              "artist": "Scandal",
+              "year": 1984
+            },
+            {
+              "id": "i-wanna-rock",
+              "title": "I Wanna Rock",
+              "artist": "Twisted Sister",
+              "year": 1984,
+              "role": "encore"
+            }
+          ]
+        },
+        {
+          "id": "t4",
+          "name": "Return of the Shred",
+          "venueSize": "Medium",
+          "isBonus": false,
+          "requirement": {
+            "kind": "previous-tier",
+            "complete": "all"
+          },
+          "songs": [
+            {
+              "id": "what-i-like-about-you",
+              "title": "What I Like About You",
+              "artist": "The Romantics",
+              "version": "cover",
+              "year": 1980
+            },
+            {
+              "id": "synchronicity-ii",
+              "title": "Synchronicity II",
+              "artist": "The Police",
+              "version": "cover",
+              "year": 1983
+            },
+            {
+              "id": "ballroom-blitz",
+              "title": "Ballroom Blitz",
+              "artist": "Krokus",
+              "version": "cover",
+              "year": 1984
+            },
+            {
+              "id": "only-a-lad",
+              "title": "Only a Lad",
+              "artist": "Oingo Boingo",
+              "version": "cover",
+              "year": 1981
+            },
+            {
+              "id": "round-and-round",
+              "title": "Round and Round",
+              "artist": "Ratt",
+              "version": "cover",
+              "year": 1984,
+              "role": "encore"
+            }
+          ]
+        },
+        {
+          "id": "t5",
+          "name": "Relentless Riffs",
+          "venueSize": "Large",
+          "isBonus": false,
+          "requirement": {
+            "kind": "previous-tier",
+            "complete": "all"
+          },
+          "songs": [
+            {
+              "id": "ain-t-nothin-but-a-good-time",
+              "title": "Ain't Nothin' But a Good Time",
+              "artist": "Poison",
+              "version": "cover",
+              "year": 1988
+            },
+            {
+              "id": "lonely-is-the-night",
+              "title": "Lonely Is the Night",
+              "artist": "Billy Squier",
+              "version": "cover",
+              "year": 1981
+            },
+            {
+              "id": "bathroom-wall",
+              "title": "Bathroom Wall",
+              "artist": "Faster Pussycat",
+              "version": "cover",
+              "year": 1987
+            },
+            {
+              "id": "los-angeles",
+              "title": "Los Angeles",
+              "artist": "X",
+              "version": "cover",
+              "year": 1980
+            },
+            {
+              "id": "wrathchild",
+              "title": "Wrathchild",
+              "artist": "Iron Maiden",
+              "version": "cover",
+              "year": 1981,
+              "role": "encore"
+            }
+          ]
+        },
+        {
+          "id": "t6",
+          "name": "Furious Fretwork",
+          "venueSize": "Epic",
+          "isBonus": false,
+          "requirement": {
+            "kind": "previous-tier",
+            "complete": "all"
+          },
+          "songs": [
+            {
+              "id": "electric-eye",
+              "title": "Electric Eye",
+              "artist": "Judas Priest",
+              "year": 1982
+            },
+            {
+              "id": "police-truck",
+              "title": "Police Truck",
+              "artist": "Dead Kennedys",
+              "version": "cover",
+              "year": 1980
+            },
+            {
+              "id": "seventeen",
+              "title": "Seventeen",
+              "artist": "Winger",
+              "version": "cover",
+              "year": 1988
+            },
+            {
+              "id": "caught-in-a-mosh",
+              "title": "Caught in a Mosh",
+              "artist": "Anthrax",
+              "version": "cover",
+              "year": 1987
+            },
+            {
+              "id": "play-with-me",
+              "title": "Play with Me",
+              "artist": "Extreme",
+              "version": "cover",
+              "year": 1989,
+              "role": "encore"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "adaptations": [
+    {
+      "id": "encores",
+      "original": {
+        "pt": "O encore só aparece depois de tocar as outras músicas do tier.",
+        "en": "The encore only appears after playing the tier's other songs."
+      },
+      "adapted": {
+        "pt": "O encore é a última música do tier, marcada como \"Encore\". O YARG libera todas as músicas do capítulo juntas.",
+        "en": "The encore is the tier's last song, marked \"Encore\". YARG unlocks all of a chapter's songs together."
+      }
+    },
+    {
+      "id": "unlock-rule",
+      "original": {
+        "pt": "Cada tier exige algumas músicas, conforme a dificuldade, e o encore.",
+        "en": "Each tier requires some songs, depending on difficulty, and the encore."
+      },
+      "adapted": {
+        "pt": "Exige concluir todas as músicas do tier anterior, encore incluído.",
+        "en": "Requires completing every song of the previous tier, encore included."
+      }
+    },
+    {
+      "id": "covers",
+      "original": {
+        "pt": "Parte das músicas são regravações (covers) feitas para o jogo.",
+        "en": "Some songs are re-recordings (covers) made for the game."
+      },
+      "adapted": {
+        "pt": "A versão aparece como informação. Qualquer chart da música serve, inclusive da gravação original.",
+        "en": "The version is shown for information. Any chart of the song works, including the original recording."
+      }
+    },
+    {
+      "id": "venue-size",
+      "original": {
+        "pt": "Cada tier acontece num local.",
+        "en": "Each tier happens at a venue."
+      },
+      "adapted": {
+        "pt": "O tamanho de palco (VenueSize) de cada capítulo foi escolhido pelo Career Studio para acompanhar a progressão.",
+        "en": "Each chapter's venue size (VenueSize) was chosen by Career Studio to follow the progression."
+      }
+    }
+  ],
+  "unverified": [
+    {
+      "pt": "A ordem dentro de cada tier segue a chave de ordenação da tabela da fonte; não foi conferida no jogo.",
+      "en": "The order within each tier follows the sort key of the source table; it was not checked in the game."
+    },
+    {
+      "pt": "Os nomes dos locais (venues) de cada tier não foram confirmados.",
+      "en": "The venue names of each tier were not confirmed."
+    },
+    {
+      "pt": "O número de músicas exigido por tier em cada dificuldade não está na fonte.",
+      "en": "The number of songs required per tier on each difficulty is not in the source."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Guitar_Hero_Encore:_Rocks_the_80s",
+      "title": "Guitar Hero Encore: Rocks the 80s (Wikipedia)",
+      "accessed": "2026-12-12"
+    }
+  ]
+}

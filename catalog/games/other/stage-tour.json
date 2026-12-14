@@ -1,0 +1,599 @@
+{
+  "$schema": "../../schema/game-career.schema.json",
+  "format": "ycs-game-career",
+  "formatVersion": 1,
+  "kind": "game-recreation",
+  "id": "stage-tour",
+  "revision": 1,
+  "unofficial": true,
+  "game": {
+    "title": "Stage Tour",
+    "shortTitle": "Stage Tour",
+    "franchise": "other",
+    "year": 2026,
+    "developer": "RedOctane Games",
+    "platforms": [
+      "PC",
+      "PlayStation 5",
+      "Xbox Series X|S",
+      "Nintendo Switch 2"
+    ],
+    "platformReference": "Setlist confirmado pelo site oficial em 04/11/2026 (69 de mais de 90 músicas anunciadas).",
+    "description": {
+      "pt": "Uma carreira tradicional, do palco pequeno à arena lotada, com as músicas confirmadas do Stage Tour. O Tour Mode do jogo é roguelite e não é reproduzido: esta estrutura é uma adaptação do Career Studio.",
+      "en": "A traditional career, from a small stage to a sold-out arena, with Stage Tour's confirmed songs. The game's Tour Mode is a roguelite and is not reproduced: this structure is a Career Studio adaptation."
+    }
+  },
+  "art": {
+    "accent": "#ff6a00",
+    "coverHint": "Capa do jogo (importe uma imagem sua; o Career Studio não distribui capas)."
+  },
+  "careers": [
+    {
+      "id": "classic-tour",
+      "label": {
+        "pt": "Turnê clássica (adaptada)",
+        "en": "Classic tour (adapted)"
+      },
+      "instrument": null,
+      "platforms": [
+        "PC",
+        "PlayStation 5",
+        "Xbox Series X|S",
+        "Nintendo Switch 2"
+      ],
+      "unlock": "stars",
+      "structure": "adapted",
+      "note": {
+        "pt": "Shows de ~7 músicas na ordem da lista oficial; a faixa-título \"Stage Tour\" fecha a turnê como encore.",
+        "en": "Shows of ~7 songs in the official list order; the title track \"Stage Tour\" closes the tour as the encore."
+      },
+      "tiers": [
+        {
+          "id": "show-1",
+          "name": "Garage",
+          "venueSize": "Starter",
+          "isBonus": false,
+          "requirement": {
+            "kind": "start"
+          },
+          "songs": [
+            {
+              "id": "bite-me-avril-lavigne",
+              "title": "Bite Me",
+              "artist": "Avril Lavigne"
+            },
+            {
+              "id": "ratatata-babymetal-and-electric-callboy",
+              "title": "RATATATA",
+              "artist": "BABYMETAL & Electric Callboy",
+              "aliases": {
+                "artists": [
+                  "BABYMETAL x Electric Callboy",
+                  "Babymetal and Electric Callboy"
+                ]
+              }
+            },
+            {
+              "id": "just-pretend-bad-omens",
+              "title": "Just Pretend",
+              "artist": "Bad Omens"
+            },
+            {
+              "id": "blind-and-frozen-beast-in-black",
+              "title": "Blind and Frozen",
+              "artist": "Beast in Black"
+            },
+            {
+              "id": "red-flag-billy-talent",
+              "title": "Red Flag",
+              "artist": "Billy Talent"
+            },
+            {
+              "id": "pump-it-black-eyed-peas",
+              "title": "Pump It",
+              "artist": "Black Eyed Peas",
+              "aliases": {
+                "artists": [
+                  "The Black Eyed Peas"
+                ]
+              }
+            },
+            {
+              "id": "more-than-you-know-blink-182",
+              "title": "MORE THAN YOU KNOW",
+              "artist": "blink-182"
+            }
+          ]
+        },
+        {
+          "id": "show-2",
+          "name": "Local Bar",
+          "venueSize": "Starter",
+          "isBonus": false,
+          "requirement": {
+            "kind": "stars-per-song",
+            "value": 3
+          },
+          "songs": [
+            {
+              "id": "siren-castle-rat",
+              "title": "Siren",
+              "artist": "Castle Rat"
+            },
+            {
+              "id": "i-fought-the-law-the-clash",
+              "title": "I Fought the Law",
+              "artist": "The Clash"
+            },
+            {
+              "id": "just-like-heaven-the-cure",
+              "title": "Just Like Heaven",
+              "artist": "The Cure"
+            },
+            {
+              "id": "i-believe-in-a-thing-called-love-the-darkness",
+              "title": "I Believe in a Thing Called Love",
+              "artist": "The Darkness"
+            },
+            {
+              "id": "photograph-def-leppard",
+              "title": "Photograph",
+              "artist": "Def Leppard"
+            },
+            {
+              "id": "rio-duran-duran",
+              "title": "Rio",
+              "artist": "Duran Duran"
+            },
+            {
+              "id": "bad-habits-ed-sheeran-feat-bring-me-the-horizon",
+              "title": "Bad Habits",
+              "artist": "Ed Sheeran feat. Bring Me the Horizon",
+              "aliases": {
+                "artists": [
+                  "Ed Sheeran & Bring Me the Horizon",
+                  "Ed Sheeran, Bring Me the Horizon"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "show-3",
+          "name": "Club Night",
+          "venueSize": "Small",
+          "isBonus": false,
+          "requirement": {
+            "kind": "stars-per-song",
+            "value": 3
+          },
+          "songs": [
+            {
+              "id": "get-the-funk-out-extreme",
+              "title": "Get the Funk Out",
+              "artist": "Extreme"
+            },
+            {
+              "id": "heartbreak-feels-so-good-fall-out-boy",
+              "title": "Heartbreak Feels So Good",
+              "artist": "Fall Out Boy"
+            },
+            {
+              "id": "land-of-confusion-genesis",
+              "title": "Land of Confusion",
+              "artist": "Genesis"
+            },
+            {
+              "id": "square-hammer-ghost",
+              "title": "Square Hammer",
+              "artist": "Ghost"
+            },
+            {
+              "id": "mimi-s-delivery-service-good-kid",
+              "title": "Mimi's Delivery Service",
+              "artist": "Good Kid"
+            },
+            {
+              "id": "airhead-honey-revenge",
+              "title": "Airhead",
+              "artist": "Honey Revenge"
+            },
+            {
+              "id": "grace-jeff-buckley",
+              "title": "Grace",
+              "artist": "Jeff Buckley"
+            }
+          ]
+        },
+        {
+          "id": "show-4",
+          "name": "Theater",
+          "venueSize": "Small",
+          "isBonus": false,
+          "requirement": {
+            "kind": "stars-per-song",
+            "value": 3
+          },
+          "songs": [
+            {
+              "id": "the-unknowing-jfarrari",
+              "title": "The Unknowing",
+              "artist": "Jfarrari"
+            },
+            {
+              "id": "jane-the-long-faces",
+              "title": "Jane!",
+              "artist": "The Long Faces"
+            },
+            {
+              "id": "the-end-mammoth",
+              "title": "The End",
+              "artist": "Mammoth"
+            },
+            {
+              "id": "the-motherload-mastodon",
+              "title": "The Motherload",
+              "artist": "Mastodon"
+            },
+            {
+              "id": "tornado-of-souls-megadeth",
+              "title": "Tornado of Souls",
+              "artist": "Megadeth"
+            },
+            {
+              "id": "lux-terna-metallica",
+              "title": "Lux Æterna",
+              "artist": "Metallica"
+            },
+            {
+              "id": "kickstart-my-heart-motley-crue",
+              "title": "Kickstart My Heart",
+              "artist": "Mötley Crüe"
+            }
+          ]
+        },
+        {
+          "id": "show-5",
+          "name": "Festival Side Stage",
+          "venueSize": "Medium",
+          "isBonus": false,
+          "requirement": {
+            "kind": "stars-per-song",
+            "value": 3
+          },
+          "songs": [
+            {
+              "id": "starlight-muse",
+              "title": "Starlight",
+              "artist": "Muse"
+            },
+            {
+              "id": "ballad-of-a-homeschooled-girl-olivia-rodrigo",
+              "title": "ballad of a homeschooled girl",
+              "artist": "Olivia Rodrigo"
+            },
+            {
+              "id": "do-me-like-that-the-paradox",
+              "title": "Do Me Like That",
+              "artist": "The Paradox"
+            },
+            {
+              "id": "for-a-pessimist-i-m-pretty-optimistic-paramore",
+              "title": "For a Pessimist, I'm Pretty Optimistic",
+              "artist": "Paramore"
+            },
+            {
+              "id": "just-radiohead",
+              "title": "Just",
+              "artist": "Radiohead"
+            },
+            {
+              "id": "dani-california-red-hot-chili-peppers",
+              "title": "Dani California",
+              "artist": "Red Hot Chili Peppers"
+            },
+            {
+              "id": "broken-dreams-inc-rise-against",
+              "title": "Broken Dreams, Inc.",
+              "artist": "Rise Against"
+            }
+          ]
+        },
+        {
+          "id": "show-6",
+          "name": "Concert Hall",
+          "venueSize": "Medium",
+          "isBonus": false,
+          "requirement": {
+            "kind": "stars-per-song",
+            "value": 3
+          },
+          "songs": [
+            {
+              "id": "in-the-stars-the-rolling-stones",
+              "title": "In the Stars",
+              "artist": "The Rolling Stones"
+            },
+            {
+              "id": "psychosocial-slipknot",
+              "title": "Psychosocial",
+              "artist": "Slipknot"
+            },
+            {
+              "id": "all-star-smash-mouth",
+              "title": "All Star",
+              "artist": "Smash Mouth"
+            },
+            {
+              "id": "in-the-meantime-spacehog",
+              "title": "In the Meantime",
+              "artist": "Spacehog"
+            },
+            {
+              "id": "terminator-oscillator-static-x",
+              "title": "Terminator Oscillator",
+              "artist": "Static-X"
+            },
+            {
+              "id": "baby-one-more-time-tenacious-d",
+              "title": "…Baby One More Time",
+              "artist": "Tenacious D"
+            },
+            {
+              "id": "shut-up-and-dance-walk-the-moon",
+              "title": "Shut Up and Dance",
+              "artist": "Walk the Moon"
+            }
+          ]
+        },
+        {
+          "id": "show-7",
+          "name": "Festival Main Stage",
+          "venueSize": "Large",
+          "isBonus": false,
+          "requirement": {
+            "kind": "stars-per-song",
+            "value": 3
+          },
+          "songs": [
+            {
+              "id": "island-in-the-sun-weezer",
+              "title": "Island in the Sun",
+              "artist": "Weezer"
+            },
+            {
+              "id": "teenage-dirtbag-wheatus",
+              "title": "Teenage Dirtbag",
+              "artist": "Wheatus"
+            },
+            {
+              "id": "sharp-dressed-man-zz-top",
+              "title": "Sharp Dressed Man",
+              "artist": "ZZ Top"
+            },
+            {
+              "id": "parklife-blur",
+              "title": "Parklife",
+              "artist": "Blur"
+            },
+            {
+              "id": "night-witches-sabaton",
+              "title": "Night Witches",
+              "artist": "Sabaton"
+            },
+            {
+              "id": "when-worlds-collide-powerman-5000",
+              "title": "When Worlds Collide",
+              "artist": "Powerman 5000"
+            },
+            {
+              "id": "do-me-a-favor-the-bites",
+              "title": "Do Me a Favor",
+              "artist": "The Bites"
+            }
+          ]
+        },
+        {
+          "id": "show-8",
+          "name": "Amphitheater",
+          "venueSize": "Large",
+          "isBonus": false,
+          "requirement": {
+            "kind": "stars-per-song",
+            "value": 3
+          },
+          "songs": [
+            {
+              "id": "limbo-man-the-dust-coda",
+              "title": "Limbo Man",
+              "artist": "The Dust Coda"
+            },
+            {
+              "id": "raised-on-rock-n-roll-the-karma-effect",
+              "title": "Raised on Rock N Roll",
+              "artist": "The Karma Effect"
+            },
+            {
+              "id": "metalingus-alter-bridge",
+              "title": "Metalingus",
+              "artist": "Alter Bridge"
+            },
+            {
+              "id": "fire-kasabian",
+              "title": "Fire",
+              "artist": "Kasabian"
+            },
+            {
+              "id": "you-wanted-war-sum-41",
+              "title": "You Wanted War",
+              "artist": "Sum 41"
+            },
+            {
+              "id": "under-a-glass-moon-dream-theater",
+              "title": "Under a Glass Moon",
+              "artist": "Dream Theater"
+            },
+            {
+              "id": "handshake-with-hell-arch-enemy",
+              "title": "Handshake With Hell",
+              "artist": "Arch Enemy"
+            }
+          ]
+        },
+        {
+          "id": "show-9",
+          "name": "Arena",
+          "venueSize": "Large",
+          "isBonus": false,
+          "requirement": {
+            "kind": "stars-per-song",
+            "value": 3
+          },
+          "songs": [
+            {
+              "id": "the-new-flesh-sylosis",
+              "title": "The New Flesh",
+              "artist": "Sylosis"
+            },
+            {
+              "id": "gaslighter-alien-ant-farm",
+              "title": "Gaslighter",
+              "artist": "Alien Ant Farm"
+            },
+            {
+              "id": "golden-child-12-stones",
+              "title": "Golden Child",
+              "artist": "12 Stones"
+            },
+            {
+              "id": "the-urge-judge-and-jury-ft-tyler-connolly-of-theory-of-a-dea",
+              "title": "The Urge",
+              "artist": "Judge and Jury ft. Tyler Connolly of Theory of a Deadman"
+            },
+            {
+              "id": "damage-done-jonathan-young-ft-richaadeb",
+              "title": "Damage Done",
+              "artist": "Jonathan Young ft. RichaadEB"
+            },
+            {
+              "id": "lola-montez-volbeat",
+              "title": "Lola Montez",
+              "artist": "Volbeat"
+            },
+            {
+              "id": "negative-space-silverstein",
+              "title": "Negative Space",
+              "artist": "Silverstein"
+            }
+          ]
+        },
+        {
+          "id": "show-10",
+          "name": "Stadium",
+          "venueSize": "Epic",
+          "isBonus": false,
+          "requirement": {
+            "kind": "stars-per-song",
+            "value": 3
+          },
+          "songs": [
+            {
+              "id": "the-heart-from-your-hate-trivium",
+              "title": "The Heart From Your Hate",
+              "artist": "Trivium"
+            },
+            {
+              "id": "baccarat-leon-thomas",
+              "title": "Baccarat",
+              "artist": "Leon Thomas"
+            },
+            {
+              "id": "sunset-the-midnight",
+              "title": "Sunset",
+              "artist": "The Midnight"
+            },
+            {
+              "id": "overtime-live-band-sesh-knower",
+              "title": "Overtime (Live Band Sesh)",
+              "artist": "KNOWER"
+            },
+            {
+              "id": "identify-ando-san",
+              "title": "Identify",
+              "artist": "Ando San"
+            },
+            {
+              "id": "stage-tour-title-track",
+              "title": "Stage Tour",
+              "artist": "Steve Ouimette & The Stage Crew",
+              "role": "encore"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "adaptations": [
+    {
+      "id": "tour-mode",
+      "original": {
+        "pt": "Tour Mode roguelite: caminhos escolhidos, colegas de banda, pedais de efeito e loja paga com estrelas; cada turnê é diferente.",
+        "en": "Roguelite Tour Mode: chosen paths, bandmates, effect pedals and a store paid with stars; every tour is different."
+      },
+      "adapted": {
+        "pt": "Carreira fixa em shows sucessivos, do palco pequeno à arena, com desbloqueio por estrelas (média de 3 por música anterior).",
+        "en": "A fixed career of successive shows, from a small stage to an arena, unlocked by stars (average of 3 per earlier song)."
+      }
+    },
+    {
+      "id": "grouping",
+      "original": {
+        "pt": "O jogo não tem tiers fixos.",
+        "en": "The game has no fixed tiers."
+      },
+      "adapted": {
+        "pt": "As músicas foram divididas na ordem da lista oficial; os nomes dos shows foram criados pelo Career Studio.",
+        "en": "Songs were split in the official list order; the show names were created by Career Studio."
+      }
+    },
+    {
+      "id": "finale",
+      "original": {
+        "pt": "\"Stage Tour\" é a faixa-título do jogo.",
+        "en": "\"Stage Tour\" is the game's title track."
+      },
+      "adapted": {
+        "pt": "Ela fecha a turnê como encore do último show.",
+        "en": "It closes the tour as the last show's encore."
+      }
+    }
+  ],
+  "unverified": [
+    {
+      "pt": "Setlist parcial: o site oficial confirmou 69 de mais de 90 músicas (04/11/2026). Atualize este template quando o setlist completo for publicado.",
+      "en": "Partial setlist: the official site confirmed 69 of more than 90 songs (2026-11-04). Update this template once the full setlist is published."
+    },
+    {
+      "pt": "Não há tiers nem ordem de progressão documentados: toda a estrutura é adaptação.",
+      "en": "No tiers or progression order are documented: the whole structure is an adaptation."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://stagetour.com/blogs/newsroom/setlist-reveal-15",
+      "title": "Stage Tour Setlist Reveal #15 (official site)",
+      "accessed": "2026-12-12"
+    },
+    {
+      "url": "https://stagetour.com/blogs/newsroom/stage-tour-launch-date-gamescom-2026",
+      "title": "Stage Tour launch date announcement (official site)",
+      "accessed": "2026-12-12"
+    },
+    {
+      "url": "https://stagetour.com/",
+      "title": "Stage Tour official site (FAQ)",
+      "accessed": "2026-12-12"
+    }
+  ]
+}

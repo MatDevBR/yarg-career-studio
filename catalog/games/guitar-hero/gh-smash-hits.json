@@ -1,0 +1,898 @@
+{
+  "$schema": "../../schema/game-career.schema.json",
+  "format": "ycs-game-career",
+  "formatVersion": 1,
+  "kind": "game-recreation",
+  "id": "gh-smash-hits",
+  "revision": 1,
+  "unofficial": true,
+  "game": {
+    "title": "Guitar Hero Smash Hits",
+    "shortTitle": "GH Smash Hits",
+    "year": 2009,
+    "developer": "Beenox",
+    "platforms": [
+      "PlayStation 2",
+      "PlayStation 3",
+      "Wii",
+      "Xbox 360"
+    ],
+    "platformReference": "48 músicas de jogos anteriores, regravadas a partir das gravações originais, em 8 locais. Carreira de guitarra e carreira de banda.",
+    "description": {
+      "pt": "Sucessos de GH1, GH2, Encore, GH3 e Aerosmith tocados nas maravilhas do mundo, da Floresta Amazônica a Atlântida e Quebec.",
+      "en": "Hits from GH1, GH2, Encore, GH3 and Aerosmith played at wonders of the world, from the Amazon Rain Forest to Atlantis and Quebec."
+    },
+    "franchise": "guitar-hero"
+  },
+  "art": {
+    "accent": "#00a3e0",
+    "coverHint": "Capa do jogo (importe uma imagem sua; o Career Studio não distribui capas)."
+  },
+  "careers": [
+    {
+      "id": "guitar",
+      "label": {
+        "pt": "Carreira de guitarra",
+        "en": "Guitar career"
+      },
+      "instrument": "guitar",
+      "unlock": "stars",
+      "structure": "original",
+      "tiers": [
+        {
+          "id": "t1",
+          "name": "Amazon Rain Forest",
+          "venueSize": "Starter",
+          "isBonus": false,
+          "requirement": {
+            "kind": "start"
+          },
+          "songs": [
+            {
+              "id": "i-love-rock-n-roll",
+              "title": "I Love Rock 'n Roll",
+              "artist": "Joan Jett and the Blackhearts",
+              "year": 1982
+            },
+            {
+              "id": "rock-and-roll-all-nite",
+              "title": "Rock and Roll All Nite",
+              "artist": "Kiss",
+              "year": 1975
+            },
+            {
+              "id": "smoke-on-the-water",
+              "title": "Smoke on the Water",
+              "artist": "Deep Purple",
+              "year": 1972
+            },
+            {
+              "id": "shout-at-the-devil",
+              "title": "Shout at the Devil",
+              "artist": "Mötley Crüe",
+              "year": 1983
+            },
+            {
+              "id": "hit-me-with-your-best-shot",
+              "title": "Hit Me with Your Best Shot",
+              "artist": "Pat Benatar",
+              "year": 1980
+            },
+            {
+              "id": "heart-shaped-box",
+              "title": "Heart-Shaped Box",
+              "artist": "Nirvana",
+              "year": 1993
+            },
+            {
+              "id": "killer-queen",
+              "title": "Killer Queen",
+              "artist": "Queen",
+              "year": 1974,
+              "role": "encore"
+            }
+          ]
+        },
+        {
+          "id": "t2",
+          "name": "Grand Canyon",
+          "venueSize": "Starter",
+          "isBonus": false,
+          "requirement": {
+            "kind": "stars-per-song",
+            "value": 3
+          },
+          "songs": [
+            {
+              "id": "take-me-out",
+              "title": "Take Me Out",
+              "artist": "Franz Ferdinand",
+              "year": 2004
+            },
+            {
+              "id": "more-than-a-feeling",
+              "title": "More Than a Feeling",
+              "artist": "Boston",
+              "year": 1976
+            },
+            {
+              "id": "woman",
+              "title": "Woman",
+              "artist": "Wolfmother",
+              "year": 2006
+            },
+            {
+              "id": "cherry-pie",
+              "title": "Cherry Pie",
+              "artist": "Warrant",
+              "year": 1990
+            },
+            {
+              "id": "message-in-a-bottle",
+              "title": "Message in a Bottle",
+              "artist": "The Police",
+              "year": 1979
+            },
+            {
+              "id": "hey-you",
+              "title": "Hey You",
+              "artist": "The Exies",
+              "year": 2004
+            },
+            {
+              "id": "stellar",
+              "title": "Stellar",
+              "artist": "Incubus",
+              "year": 1999,
+              "role": "encore"
+            }
+          ]
+        },
+        {
+          "id": "t3",
+          "name": "Polar Ice Caps",
+          "venueSize": "Small",
+          "isBonus": false,
+          "requirement": {
+            "kind": "stars-per-song",
+            "value": 3
+          },
+          "songs": [
+            {
+              "id": "barracuda",
+              "title": "Barracuda",
+              "artist": "Heart",
+              "year": 1977
+            },
+            {
+              "id": "lay-down",
+              "title": "Lay Down",
+              "artist": "Priestess",
+              "year": 2006
+            },
+            {
+              "id": "killing-in-the-name",
+              "title": "Killing in the Name",
+              "artist": "Rage Against the Machine",
+              "year": 1992
+            },
+            {
+              "id": "unsung-live-in-chicago",
+              "title": "Unsung (Live in Chicago)",
+              "artist": "Helmet",
+              "year": 1992
+            },
+            {
+              "id": "them-bones",
+              "title": "Them Bones",
+              "artist": "Alice in Chains",
+              "year": 1992
+            },
+            {
+              "id": "godzilla",
+              "title": "Godzilla",
+              "artist": "Blue Öyster Cult",
+              "year": 1977
+            },
+            {
+              "id": "i-wanna-rock",
+              "title": "I Wanna Rock",
+              "artist": "Twisted Sister",
+              "year": 1984,
+              "role": "encore"
+            }
+          ]
+        },
+        {
+          "id": "t4",
+          "name": "London Sewerage System",
+          "venueSize": "Small",
+          "isBonus": false,
+          "requirement": {
+            "kind": "stars-per-song",
+            "value": 3
+          },
+          "songs": [
+            {
+              "id": "carry-on-wayward-son",
+              "title": "Carry On Wayward Son",
+              "artist": "Kansas",
+              "year": 1976
+            },
+            {
+              "id": "miss-murder",
+              "title": "Miss Murder",
+              "artist": "AFI",
+              "year": 2006
+            },
+            {
+              "id": "thunder-kiss-65",
+              "title": "Thunder Kiss '65",
+              "artist": "White Zombie",
+              "year": 1992
+            },
+            {
+              "id": "mother",
+              "title": "Mother",
+              "artist": "Danzig",
+              "year": 1988
+            },
+            {
+              "id": "back-in-the-saddle",
+              "title": "Back in the Saddle",
+              "artist": "Aerosmith",
+              "year": 1977
+            },
+            {
+              "id": "no-one-knows",
+              "title": "No One Knows",
+              "artist": "Queens of the Stone Age",
+              "year": 2002
+            },
+            {
+              "id": "round-and-round",
+              "title": "Round and Round",
+              "artist": "Ratt",
+              "year": 1984,
+              "role": "encore"
+            }
+          ]
+        },
+        {
+          "id": "t5",
+          "name": "The Sphinx",
+          "venueSize": "Medium",
+          "isBonus": false,
+          "requirement": {
+            "kind": "stars-per-song",
+            "value": 3
+          },
+          "songs": [
+            {
+              "id": "monkey-wrench",
+              "title": "Monkey Wrench",
+              "artist": "Foo Fighters",
+              "year": 1997
+            },
+            {
+              "id": "trippin-on-a-hole-in-a-paper-heart",
+              "title": "Trippin' on a Hole in a Paper Heart",
+              "artist": "Stone Temple Pilots",
+              "year": 1996
+            },
+            {
+              "id": "freya",
+              "title": "Freya",
+              "artist": "The Sword",
+              "year": 2006
+            },
+            {
+              "id": "nothin-but-a-good-time",
+              "title": "Nothin' but a Good Time",
+              "artist": "Poison",
+              "year": 1988
+            },
+            {
+              "id": "take-it-off",
+              "title": "Take It Off",
+              "artist": "The Donnas",
+              "year": 2002
+            },
+            {
+              "id": "stop",
+              "title": "Stop!",
+              "artist": "Jane's Addiction",
+              "year": 1990
+            },
+            {
+              "id": "yyz",
+              "title": "YYZ",
+              "artist": "Rush",
+              "year": 1981,
+              "role": "encore"
+            }
+          ]
+        },
+        {
+          "id": "t6",
+          "name": "Great Wall of China",
+          "venueSize": "Large",
+          "isBonus": false,
+          "requirement": {
+            "kind": "stars-per-song",
+            "value": 3
+          },
+          "songs": [
+            {
+              "id": "cowboys-from-hell-live",
+              "title": "Cowboys from Hell (Live)",
+              "artist": "Pantera",
+              "year": 1991
+            },
+            {
+              "id": "caught-in-a-mosh",
+              "title": "Caught in a Mosh",
+              "artist": "Anthrax",
+              "year": 1987
+            },
+            {
+              "id": "electric-eye",
+              "title": "Electric Eye",
+              "artist": "Judas Priest",
+              "year": 1982
+            },
+            {
+              "id": "laid-to-rest",
+              "title": "Laid to Rest",
+              "artist": "Lamb of God",
+              "year": 2004
+            },
+            {
+              "id": "cult-of-personality",
+              "title": "Cult of Personality",
+              "artist": "Living Colour",
+              "year": 2007
+            },
+            {
+              "id": "the-trooper",
+              "title": "The Trooper",
+              "artist": "Iron Maiden",
+              "year": 1983
+            },
+            {
+              "id": "beast-and-the-harlot",
+              "title": "Beast and the Harlot",
+              "artist": "Avenged Sevenfold",
+              "year": 2005,
+              "role": "encore"
+            }
+          ]
+        },
+        {
+          "id": "t7",
+          "name": "The Lost City of Atlantis",
+          "venueSize": "Large",
+          "isBonus": false,
+          "requirement": {
+            "kind": "stars-per-song",
+            "value": 3
+          },
+          "songs": [
+            {
+              "id": "bark-at-the-moon",
+              "title": "Bark at the Moon",
+              "artist": "Ozzy Osbourne",
+              "year": 1983
+            },
+            {
+              "id": "psychobilly-freakout",
+              "title": "Psychobilly Freakout",
+              "artist": "The Reverend Horton Heat",
+              "year": 1990
+            },
+            {
+              "id": "free-bird",
+              "title": "Free Bird",
+              "artist": "Lynyrd Skynyrd",
+              "year": 1973
+            },
+            {
+              "id": "raining-blood",
+              "title": "Raining Blood",
+              "artist": "Slayer",
+              "year": 1986
+            },
+            {
+              "id": "play-with-me",
+              "title": "Play with Me",
+              "artist": "Extreme",
+              "year": 1989
+            }
+          ]
+        },
+        {
+          "id": "t8",
+          "name": "Quebec City",
+          "venueSize": "Epic",
+          "isBonus": false,
+          "requirement": {
+            "kind": "stars-per-song",
+            "value": 3
+          },
+          "songs": [
+            {
+              "id": "through-the-fire-and-flames",
+              "title": "Through the Fire and Flames",
+              "artist": "DragonForce",
+              "year": 2006
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "band",
+      "label": {
+        "pt": "Carreira de banda",
+        "en": "Band career"
+      },
+      "instrument": null,
+      "unlock": "stars",
+      "structure": "original",
+      "tiers": [
+        {
+          "id": "t1",
+          "name": "Amazon Rain Forest",
+          "venueSize": "Starter",
+          "isBonus": false,
+          "requirement": {
+            "kind": "start"
+          },
+          "songs": [
+            {
+              "id": "i-love-rock-n-roll",
+              "title": "I Love Rock 'n Roll",
+              "artist": "Joan Jett and the Blackhearts",
+              "year": 1982
+            },
+            {
+              "id": "heart-shaped-box",
+              "title": "Heart-Shaped Box",
+              "artist": "Nirvana",
+              "year": 1993
+            },
+            {
+              "id": "hit-me-with-your-best-shot",
+              "title": "Hit Me with Your Best Shot",
+              "artist": "Pat Benatar",
+              "year": 1980
+            },
+            {
+              "id": "rock-and-roll-all-nite",
+              "title": "Rock and Roll All Nite",
+              "artist": "Kiss",
+              "year": 1975
+            },
+            {
+              "id": "take-me-out",
+              "title": "Take Me Out",
+              "artist": "Franz Ferdinand",
+              "year": 2004
+            },
+            {
+              "id": "more-than-a-feeling",
+              "title": "More Than a Feeling",
+              "artist": "Boston",
+              "year": 1976
+            },
+            {
+              "id": "stellar",
+              "title": "Stellar",
+              "artist": "Incubus",
+              "year": 1999,
+              "role": "encore"
+            }
+          ]
+        },
+        {
+          "id": "t2",
+          "name": "Grand Canyon",
+          "venueSize": "Starter",
+          "isBonus": false,
+          "requirement": {
+            "kind": "stars-per-song",
+            "value": 3
+          },
+          "songs": [
+            {
+              "id": "i-wanna-rock",
+              "title": "I Wanna Rock",
+              "artist": "Twisted Sister",
+              "year": 1984
+            },
+            {
+              "id": "woman",
+              "title": "Woman",
+              "artist": "Wolfmother",
+              "year": 2006
+            },
+            {
+              "id": "them-bones",
+              "title": "Them Bones",
+              "artist": "Alice in Chains",
+              "year": 1992
+            },
+            {
+              "id": "godzilla",
+              "title": "Godzilla",
+              "artist": "Blue Öyster Cult",
+              "year": 1977
+            },
+            {
+              "id": "lay-down",
+              "title": "Lay Down",
+              "artist": "Priestess",
+              "year": 2006
+            },
+            {
+              "id": "take-it-off",
+              "title": "Take It Off",
+              "artist": "The Donnas",
+              "year": 2002
+            },
+            {
+              "id": "killing-in-the-name",
+              "title": "Killing in the Name",
+              "artist": "Rage Against the Machine",
+              "year": 1992,
+              "role": "encore"
+            }
+          ]
+        },
+        {
+          "id": "t3",
+          "name": "Polar Ice Caps",
+          "venueSize": "Small",
+          "isBonus": false,
+          "requirement": {
+            "kind": "stars-per-song",
+            "value": 3
+          },
+          "songs": [
+            {
+              "id": "round-and-round",
+              "title": "Round and Round",
+              "artist": "Ratt",
+              "year": 1984
+            },
+            {
+              "id": "cherry-pie",
+              "title": "Cherry Pie",
+              "artist": "Warrant",
+              "year": 1990
+            },
+            {
+              "id": "shout-at-the-devil",
+              "title": "Shout at the Devil",
+              "artist": "Mötley Crüe",
+              "year": 1983
+            },
+            {
+              "id": "hey-you",
+              "title": "Hey You",
+              "artist": "The Exies",
+              "year": 2004
+            },
+            {
+              "id": "unsung-live-in-chicago",
+              "title": "Unsung (Live in Chicago)",
+              "artist": "Helmet",
+              "year": 1992
+            },
+            {
+              "id": "miss-murder",
+              "title": "Miss Murder",
+              "artist": "AFI",
+              "year": 2006
+            },
+            {
+              "id": "nothin-but-a-good-time",
+              "title": "Nothin' but a Good Time",
+              "artist": "Poison",
+              "year": 1988,
+              "role": "encore"
+            }
+          ]
+        },
+        {
+          "id": "t4",
+          "name": "London Sewerage System",
+          "venueSize": "Small",
+          "isBonus": false,
+          "requirement": {
+            "kind": "stars-per-song",
+            "value": 3
+          },
+          "songs": [
+            {
+              "id": "carry-on-wayward-son",
+              "title": "Carry On Wayward Son",
+              "artist": "Kansas",
+              "year": 1976
+            },
+            {
+              "id": "back-in-the-saddle",
+              "title": "Back in the Saddle",
+              "artist": "Aerosmith",
+              "year": 1977
+            },
+            {
+              "id": "monkey-wrench",
+              "title": "Monkey Wrench",
+              "artist": "Foo Fighters",
+              "year": 1997
+            },
+            {
+              "id": "mother",
+              "title": "Mother",
+              "artist": "Danzig",
+              "year": 1988
+            },
+            {
+              "id": "message-in-a-bottle",
+              "title": "Message in a Bottle",
+              "artist": "The Police",
+              "year": 1979
+            },
+            {
+              "id": "smoke-on-the-water",
+              "title": "Smoke on the Water",
+              "artist": "Deep Purple",
+              "year": 1972
+            },
+            {
+              "id": "killer-queen",
+              "title": "Killer Queen",
+              "artist": "Queen",
+              "year": 1974,
+              "role": "encore"
+            }
+          ]
+        },
+        {
+          "id": "t5",
+          "name": "The Sphinx",
+          "venueSize": "Medium",
+          "isBonus": false,
+          "requirement": {
+            "kind": "stars-per-song",
+            "value": 3
+          },
+          "songs": [
+            {
+              "id": "electric-eye",
+              "title": "Electric Eye",
+              "artist": "Judas Priest",
+              "year": 1982
+            },
+            {
+              "id": "thunder-kiss-65",
+              "title": "Thunder Kiss '65",
+              "artist": "White Zombie",
+              "year": 1992
+            },
+            {
+              "id": "freya",
+              "title": "Freya",
+              "artist": "The Sword",
+              "year": 2006
+            },
+            {
+              "id": "barracuda",
+              "title": "Barracuda",
+              "artist": "Heart",
+              "year": 1977
+            },
+            {
+              "id": "stop",
+              "title": "Stop!",
+              "artist": "Jane's Addiction",
+              "year": 1990
+            },
+            {
+              "id": "no-one-knows",
+              "title": "No One Knows",
+              "artist": "Queens of the Stone Age",
+              "year": 2002
+            },
+            {
+              "id": "trippin-on-a-hole-in-a-paper-heart",
+              "title": "Trippin' on a Hole in a Paper Heart",
+              "artist": "Stone Temple Pilots",
+              "year": 1996,
+              "role": "encore"
+            }
+          ]
+        },
+        {
+          "id": "t6",
+          "name": "Great Wall of China",
+          "venueSize": "Large",
+          "isBonus": false,
+          "requirement": {
+            "kind": "stars-per-song",
+            "value": 3
+          },
+          "songs": [
+            {
+              "id": "psychobilly-freakout",
+              "title": "Psychobilly Freakout",
+              "artist": "The Reverend Horton Heat",
+              "year": 1990
+            },
+            {
+              "id": "cult-of-personality",
+              "title": "Cult of Personality",
+              "artist": "Living Colour",
+              "year": 2007
+            },
+            {
+              "id": "cowboys-from-hell-live",
+              "title": "Cowboys from Hell (Live)",
+              "artist": "Pantera",
+              "year": 1991
+            },
+            {
+              "id": "bark-at-the-moon",
+              "title": "Bark at the Moon",
+              "artist": "Ozzy Osbourne",
+              "year": 1983
+            },
+            {
+              "id": "yyz",
+              "title": "YYZ",
+              "artist": "Rush",
+              "year": 1981
+            },
+            {
+              "id": "laid-to-rest",
+              "title": "Laid to Rest",
+              "artist": "Lamb of God",
+              "year": 2004
+            },
+            {
+              "id": "free-bird",
+              "title": "Free Bird",
+              "artist": "Lynyrd Skynyrd",
+              "year": 1973,
+              "role": "encore"
+            }
+          ]
+        },
+        {
+          "id": "t7",
+          "name": "The Lost City of Atlantis",
+          "venueSize": "Large",
+          "isBonus": false,
+          "requirement": {
+            "kind": "stars-per-song",
+            "value": 3
+          },
+          "songs": [
+            {
+              "id": "the-trooper",
+              "title": "The Trooper",
+              "artist": "Iron Maiden",
+              "year": 1983
+            },
+            {
+              "id": "play-with-me",
+              "title": "Play with Me",
+              "artist": "Extreme",
+              "year": 1989
+            },
+            {
+              "id": "caught-in-a-mosh",
+              "title": "Caught in a Mosh",
+              "artist": "Anthrax",
+              "year": 1987
+            },
+            {
+              "id": "raining-blood",
+              "title": "Raining Blood",
+              "artist": "Slayer",
+              "year": 1986
+            },
+            {
+              "id": "beast-and-the-harlot",
+              "title": "Beast and the Harlot",
+              "artist": "Avenged Sevenfold",
+              "year": 2005
+            }
+          ]
+        },
+        {
+          "id": "t8",
+          "name": "Quebec City",
+          "venueSize": "Epic",
+          "isBonus": false,
+          "requirement": {
+            "kind": "stars-per-song",
+            "value": 3
+          },
+          "songs": [
+            {
+              "id": "through-the-fire-and-flames",
+              "title": "Through the Fire and Flames",
+              "artist": "DragonForce",
+              "year": 2006
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "adaptations": [
+    {
+      "id": "star-totals",
+      "original": {
+        "pt": "Cada tier exige um total de estrelas obtidas nas músicas anteriores.",
+        "en": "Each tier requires a total of stars earned on earlier songs."
+      },
+      "adapted": {
+        "pt": "Os totais exatos não foram encontrados nas fontes: o Career Studio usa uma média de 3 estrelas por música anterior.",
+        "en": "The exact totals were not found in the sources: Career Studio uses an average of 3 stars per earlier song."
+      }
+    },
+    {
+      "id": "encores",
+      "original": {
+        "pt": "O encore só aparece depois de tocar as outras músicas do tier.",
+        "en": "The encore only appears after playing the tier's other songs."
+      },
+      "adapted": {
+        "pt": "O encore é a última música do tier, marcada como \"Encore\". O YARG libera todas as músicas do capítulo juntas.",
+        "en": "The encore is the tier's last song, marked \"Encore\". YARG unlocks all of a chapter's songs together."
+      }
+    },
+    {
+      "id": "instrument-careers",
+      "original": {
+        "pt": "Carreiras separadas por instrumento, cada uma com sua ordem.",
+        "en": "Separate careers per instrument, each with its own order."
+      },
+      "adapted": {
+        "pt": "Só as carreiras documentadas na fonte foram incluídas. Escolha o instrumento no YARG; o Career Studio confere se suas charts o têm.",
+        "en": "Only the careers documented in the source are included. Pick the instrument in YARG; Career Studio checks whether your charts have it."
+      }
+    },
+    {
+      "id": "venue-size",
+      "original": {
+        "pt": "Cada tier acontece num local.",
+        "en": "Each tier happens at a venue."
+      },
+      "adapted": {
+        "pt": "O tamanho de palco (VenueSize) de cada capítulo foi escolhido pelo Career Studio para acompanhar a progressão.",
+        "en": "Each chapter's venue size (VenueSize) was chosen by Career Studio to follow the progression."
+      }
+    }
+  ],
+  "unverified": [
+    {
+      "pt": "A ordem dentro de cada tier segue a chave de ordenação da tabela da fonte; não foi conferida no jogo.",
+      "en": "The order within each tier follows the sort key of the source table; it was not checked in the game."
+    },
+    {
+      "pt": "Os totais de estrelas exigidos por tier não foram encontrados.",
+      "en": "The star totals required per tier were not found."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Guitar_Hero_Smash_Hits",
+      "title": "Guitar Hero Smash Hits (Wikipedia)",
+      "accessed": "2026-12-12"
+    }
+  ]
+}

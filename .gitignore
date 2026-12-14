@@ -1,0 +1,39 @@
+node_modules/
+dist/
+out/
+coverage/
+*.tsbuildinfo
+# Dados privados do handoff (lista de músicas do usuário e arte de fã) — nunca versionar/publicar
+/fixtures/
+assets/
+referencias/
+*.zip
+# Saídas locais de teste/CLI
+tmp/
+
+# Segredos e credenciais — nunca versionar
+.env
+.env.*
+*.pem
+*.key
+secrets*
+!secrets.ts
+!secrets.test.ts
+*.secret
+
+# Dados pessoais do usuário fora de fixtures/
+*.preset
+songs.json
+
+# Logs, editores e sistema
+*.log
+npm-debug.log*
+.vscode/
+.idea/
+.claude/
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Instaladores gerados (electron-builder)
+/apps/desktop/release/
