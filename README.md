@@ -8,7 +8,7 @@ You lay out the campaign: chapters, songs, and how many stars each chapter needs
 
 The app **does not modify YARG** and never touches your YARG profiles, saves or settings. It only **reads** YARG's folders and hands you a file ready to import.
 
-![Campaign shelf](docs/images/estante.png)
+![Campaign shelf](docs/images/en/estante.png)
 
 *Screenshots are from the Portuguese interface; the app is fully available in English.*
 
@@ -27,7 +27,7 @@ Create a campaign from scratch with the songs in your library: a band's story in
 - Pick the background art for the career menu.
 - **Optional:** get help from an AI, including the chatbot you already use (copy and paste, no extra cost).
 
-![Editor: setlist](docs/images/setlist.png)
+![Editor: setlist](docs/images/en/setlist.png)
 
 </td>
 <td width="50%" valign="top">
@@ -41,7 +41,7 @@ Pick one of **21 Guitar Hero and Rock Band games** (plus Stage Tour), and the ap
 - Create the full campaign (Faithful mode) or one with only what you have (Adapted mode).
 - These are fan recreations, with the sources listed for each game.
 
-![Game Careers](docs/images/carreiras.png)
+![Game Careers](docs/images/en/carreiras.png)
 
 </td>
 </tr>
@@ -89,7 +89,7 @@ Recreates the careers of 21 games with the songs you have.
 
 | Game page | Finding a missing chart |
 |---|---|
-| ![Game page](docs/images/carreira-jogo.png) | ![Find chart](docs/images/buscar-chart.png) |
+| ![Game page](docs/images/en/carreira-jogo.png) | ![Find chart](docs/images/en/buscar-chart.png) |
 
 - **Games:** Guitar Hero (GH1 to Warriors of Rock and GH Live), Rock Band (Rock Band to Rock Band 4, Lego, The Beatles and Green Day) and Stage Tour.
 - **Library check:** the percentage found, each song's status, and whether the chart has the instrument you want to play. Doubtful matches (live, remaster, cover…) are **never** picked automatically.
@@ -102,7 +102,7 @@ Recreates the careers of 21 games with the songs you have.
 ### Finding missing charts
 When a song is missing, the app can search [Chorus Encore](https://www.enchor.us), as an optional client of its public API for community charts, and installs the chart you pick.
 
-![Complete campaign](docs/images/completar-campanha.png)
+![Complete campaign](docs/images/en/completar-campanha.png)
 
 - **Find:** searches for one song. Results show the confidence, instruments, charter and origin.
 - **Complete campaign:** searches for every missing song at once. Only high-confidence suggestions are pre-selected, and nothing is downloaded until you click **Install**.
