@@ -8,6 +8,7 @@ import { analyzeProgression, suggestUnlockCriteria } from './progression.ts';
 import { editorSongIdForTuple } from '../preset/ids.ts';
 import {
   addSong,
+  addSongs,
   addTier,
   duplicateAsNewCampaign,
   moveSong,
@@ -107,6 +108,28 @@ describe('cópia com IDs novos (intencional)', () => {
     expect(strip(copy.raw)).toEqual(strip(doc0.raw));
     const report = validatePreset({ ...readPresetJson(fixture('TOP-final.json')), doc: copy });
     expect(report.issues.filter((i) => i.severity !== 'info' && i.code !== 'media.external')).toEqual([]);
+  });
+});
+
+describe('addSongs (várias músicas numa edição só)', () => {
+  it('dá o mesmo resultado que addSong em laço, inclusive Id novo para música repetida', () => {
+    const base = addTier(newCampaign({ name: 'X', description: '' }), { Name: 'T', VenueSize: 'Small' });
+    const a = { Artist: 'A', Title: 'Um', Source: 's', Charter: 'c' };
+    const items = [
+      { identity: { Identifier: 'SongTuple' as const, SongTuple: a } },
+      { identity: { Identifier: 'ShortName' as const, ShortName: '1020145' }, description: 'Stressed Out' },
+      { identity: { Identifier: 'SongTuple' as const, SongTuple: a } },
+    ];
+    let loop = base.doc;
+    for (const it of items) loop = addSong(loop, base.tierId, it.identity, { description: it.description }).doc;
+    const batch = addSongs(base.doc, base.tierId, items);
+    const songs = (d: typeof loop) => allSongs(d.raw).map((l) => ({ ...l.song }));
+    const [l, b] = [songs(loop), songs(batch)];
+    // A repetida ganha GUID aleatório nas duas formas: compara o resto e confere que o Id não colide.
+    expect(b.map((x, i) => (i === 2 ? { ...x, Id: '' } : x))).toEqual(l.map((x, i) => (i === 2 ? { ...x, Id: '' } : x)));
+    expect(new Set(b.map((x) => x['Id'])).size).toBe(3);
+    expect(base.doc.raw).not.toBe(batch.raw);
+    expect(allSongs(base.doc.raw)).toHaveLength(0);
   });
 });
 

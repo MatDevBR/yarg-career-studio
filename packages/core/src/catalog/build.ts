@@ -8,7 +8,7 @@
  * impossível de concluir.
  */
 import { NOMINAL_STARS_PER_SONG } from '../compat/builds.ts';
-import { addSong, addTier, newCampaign, type SongIdentity } from '../career/ops.ts';
+import { addSongs, addTier, newCampaign, type SongIdentity } from '../career/ops.ts';
 import { analyzeProgression } from '../career/progression.ts';
 import type { CareerPresetDoc } from '../preset/doc.ts';
 import { getLocale, tx } from '../i18n.ts';
@@ -414,14 +414,13 @@ export function buildCampaignFromGameCareer(plan: GameCareerPlan, options: { pre
       UnlockType: t.unlockType,
       UnlockCriteria: t.criteria,
     });
-    doc = added.doc;
-    for (const s of t.songs) {
+    doc = addSongs(added.doc, added.tierId, t.songs.map((s) => {
       const parts = [s.choice.title];
       const suffix = s.dlcPack !== undefined ? (s.dlcPack ? `DLC: ${s.dlcPack}` : 'DLC') : roleSuffix(s.song);
       if (suffix) parts.push(suffix);
       if (s.choice.kind === 'substitute') parts.push(tx(`no lugar de "${s.song.title}"`, `instead of "${s.song.title}"`));
-      doc = addSong(doc, added.tierId, s.choice.identity, { description: parts.join(' · ') }).doc;
-    }
+      return { identity: s.choice.identity, description: parts.join(' · ') };
+    }));
   }
   // Garantia final: todo capítulo precisa ser alcançável.
   const report = analyzeProgression(doc.raw);

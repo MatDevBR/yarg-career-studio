@@ -4,7 +4,7 @@
   "formatVersion": 1,
   "kind": "game-recreation",
   "id": "rock-band-4",
-  "revision": 1,
+  "revision": 2,
   "unofficial": true,
   "game": {
     "title": "Rock Band 4",
@@ -541,6 +541,3279 @@
       ]
     }
   ],
+  "dlc": {
+    "platforms": ["PlayStation 4", "Xbox One"],
+    "note": {
+      "pt": "Cada Rock Band lista a DLC lançada enquanto era o jogo mais recente da série (pela data de lançamento norte-americano de cada jogo). Aqui: de 06/10/2015 até a última DLC (25/01/2024); segundo a fonte, tudo o que saiu a partir de 06/10/2015 é exclusivo do Rock Band 4. A DLC dos jogos anteriores (exceto The Beatles: Rock Band) também toca no Rock Band 4, na mesma família de console; ela fica listada no Rock Band, no Rock Band 2 e no Rock Band 3.",
+      "en": "Each Rock Band game lists the DLC released while it was the latest game in the series (by each game's North American release date). Here: from October 6, 2015 to the last DLC (January 25, 2024); according to the source, everything released from October 6, 2015 on is exclusive to Rock Band 4. DLC from the earlier games (except The Beatles: Rock Band) also plays in Rock Band 4, within the same console family; it is listed under Rock Band, Rock Band 2 and Rock Band 3."
+    },
+    "packs": [
+      {
+        "id": "single-20151006", "name": "Single", "released": "2015-10-06",
+        "songs": [
+          { "id": "dlc-my-own-eyes", "title": "My Own Eyes", "artist": "\"Weird Al\" Yankovic", "year":2014 },
+          { "id": "dlc-divide", "title": "Divide", "artist": "All That Remains", "year":2014 },
+          { "id": "dlc-what-if-i-was-nothing", "title": "What If I Was Nothing", "artist": "All That Remains", "year":2012 },
+          { "id": "dlc-gimme-chocolate", "title": "Gimme Chocolate!!", "artist": "Babymetal", "year":2014 },
+          { "id": "dlc-run-for-cover", "title": "Run for Cover", "artist": "Blitz Kids", "year":2014 },
+          { "id": "dlc-throne", "title": "Throne", "artist": "Bring Me the Horizon", "year":2015 },
+          { "id": "dlc-mona-lisa", "title": "Mona Lisa", "artist": "Dead Sara", "year":2015 },
+          { "id": "dlc-the-reflex", "title": "The Reflex", "artist": "Duran Duran", "year":1983 },
+          { "id": "dlc-september", "title": "September", "artist": "Earth, Wind & Fire", "year":1978 },
+          { "id": "dlc-all-the-rage-back-home", "title": "All the Rage Back Home", "artist": "Interpol", "year":2014 },
+          { "id": "dlc-move-over", "title": "Move Over", "artist": "Janis Joplin", "year":1971 },
+          { "id": "dlc-jane", "title": "Jane", "artist": "Jefferson Starship", "year":1979 },
+          { "id": "dlc-rebellion-ft-daron-malakian", "title": "Rebellion (ft. Daron Malakian)", "artist": "Linkin Park", "year":2014 },
+          { "id": "dlc-the-mephistopheles-of-los-angeles", "title": "The Mephistopheles of Los Angeles", "artist": "Marilyn Manson", "year":2015 },
+          { "id": "dlc-high-road", "title": "High Road", "artist": "Mastodon", "year":2014 },
+          { "id": "dlc-one-big-holiday", "title": "One Big Holiday", "artist": "My Morning Jacket", "year":2003 },
+          { "id": "dlc-would-you-still-be-there", "title": "Would You Still Be There", "artist": "Of Mice & Men", "year":2014 },
+          { "id": "dlc-sugar-you", "title": "Sugar, You", "artist": "Oh Honey", "year":2015 },
+          { "id": "dlc-cowboys-from-hell", "title": "Cowboys from Hell", "artist": "Pantera", "version": "Live from Monsters in Moscow Festival", "year":1991 },
+          { "id": "dlc-king-for-a-day-ft-kellin-quinn", "title": "King for a Day (ft. Kellin Quinn)", "artist": "Pierce the Veil", "year":2012 },
+          { "id": "dlc-summertime-boy", "title": "Summertime Boy", "artist": "Seasick Steve", "year":2015 },
+          { "id": "dlc-backwoods-company", "title": "Backwoods Company", "artist": "The Wild Feathers", "year":2013 }
+        ]
+      },
+      {
+        "id": "single-20151013", "name": "Single", "released": "2015-10-13",
+        "songs": [
+          { "id": "dlc-dont-wanna-fight", "title": "Don't Wanna Fight", "artist": "Alabama Shakes", "year":2015 },
+          { "id": "dlc-failure", "title": "Failure", "artist": "Breaking Benjamin", "year":2015 },
+          { "id": "dlc-trainwreck-1979", "title": "Trainwreck 1979", "artist": "Death from Above 1979", "year":2014 },
+          { "id": "dlc-follow-me-down", "title": "Follow Me Down", "artist": "The Pretty Reckless", "year":2014 }
+        ]
+      },
+      {
+        "id": "aerosmith-hits-02", "name": "Aerosmith Hits 02", "released": "2015-10-19",
+        "songs": [
+          { "id": "dlc-cryin", "title": "Cryin'", "artist": "Aerosmith", "year":1993 },
+          { "id": "dlc-dude-looks-like-a-lady", "title": "Dude (Looks Like a Lady)", "artist": "Aerosmith", "year":1987 },
+          { "id": "dlc-eat-the-rich", "title": "Eat the Rich", "artist": "Aerosmith", "year":1993 },
+          { "id": "dlc-love-in-an-elevator", "title": "Love in an Elevator", "artist": "Aerosmith", "year":1989 },
+          { "id": "dlc-rats-in-the-cellar", "title": "Rats in the Cellar", "artist": "Aerosmith", "year":1976 },
+          { "id": "dlc-seasons-of-wither", "title": "Seasons of Wither", "artist": "Aerosmith", "year":1974 }
+        ]
+      },
+      {
+        "id": "single-20151027", "name": "Single", "released": "2015-10-27",
+        "songs": [
+          { "id": "dlc-always-something-there-to-remind-me", "title": "Always Something There to Remind Me", "artist": "Naked Eyes", "year":1983 },
+          { "id": "dlc-people-are-people", "title": "People Are People", "artist": "Depeche Mode", "year":1984 },
+          { "id": "dlc-what-you-need", "title": "What You Need", "artist": "INXS", "year":1985 }
+        ]
+      },
+      {
+        "id": "single-20151104", "name": "Single", "released": "2015-11-04",
+        "songs": [
+          { "id": "dlc-bad-case-of-loving-you-doctor-doctor", "title": "Bad Case of Loving You (Doctor, Doctor)", "artist": "Robert Palmer", "year":1979 },
+          { "id": "dlc-long-cool-woman-in-a-black-dress", "title": "Long Cool Woman in a Black Dress", "artist": "The Hollies", "year":1971 },
+          { "id": "dlc-lust-for-life", "title": "Lust for Life", "artist": "Iggy Pop", "year":1977 }
+        ]
+      },
+      {
+        "id": "single-20151109", "name": "Single", "released": "2015-11-09",
+        "songs": [
+          { "id": "dlc-like-a-stone", "title": "Like a Stone", "artist": "Audioslave", "year":2002 },
+          { "id": "dlc-awake", "title": "Awake", "artist": "Godsmack", "year":2000 },
+          { "id": "dlc-lying-from-you", "title": "Lying from You", "artist": "Linkin Park", "year":2003 }
+        ]
+      },
+      {
+        "id": "single-20151111", "name": "Single", "released": "2015-11-11",
+        "songs": [
+          { "id": "dlc-bad-catholics", "title": "Bad Catholics", "artist": "The Barbazons", "year":2015 }
+        ]
+      },
+      {
+        "id": "single-20151117", "name": "Single", "released": "2015-11-17",
+        "songs": [
+          { "id": "dlc-sing-2", "title": "Sing", "artist": "Ed Sheeran", "year":2014 },
+          { "id": "dlc-young-blood", "title": "Young Blood", "artist": "Saint Raymond", "year":2015 },
+          { "id": "dlc-riptide", "title": "Riptide", "artist": "Vance Joy", "year":2013 },
+          { "id": "dlc-shut-up-and-dance", "title": "Shut Up and Dance", "artist": "Walk the Moon", "year":2014 }
+        ]
+      },
+      {
+        "id": "van-halen-hits-01", "name": "Van Halen Hits 01", "released": "2015-11-24",
+        "songs": [
+          { "id": "dlc-and-the-cradle-will-rock", "title": "And The Cradle Will Rock...", "artist": "Van Halen", "year":1980 },
+          { "id": "dlc-aint-talkin-bout-love", "title": "Ain't Talkin' 'bout Love", "artist": "Van Halen", "year":1978 },
+          { "id": "dlc-dance-the-night-away", "title": "Dance the Night Away", "artist": "Van Halen", "year":1979 },
+          { "id": "dlc-hot-for-teacher", "title": "Hot for Teacher", "artist": "Van Halen", "year":1984 },
+          { "id": "dlc-runnin-with-the-devil", "title": "Runnin' with the Devil", "artist": "Van Halen", "year":1979 },
+          { "id": "dlc-unchained", "title": "Unchained", "artist": "Van Halen", "year":1981 }
+        ]
+      },
+      {
+        "id": "off-the-charts-01", "name": "Off the Charts 01", "released": "2015-12-01",
+        "songs": [
+          { "id": "dlc-dreams-2", "title": "Dreams", "artist": "Beck", "year":2015 },
+          { "id": "dlc-electric-love", "title": "Electric Love", "artist": "BØRNS", "year":2015 },
+          { "id": "dlc-cocoon", "title": "Cocoon", "artist": "Catfish and the Bottlemen", "year":2015 },
+          { "id": "dlc-first", "title": "First", "artist": "Cold War Kids", "year":2015 },
+          { "id": "dlc-renegades", "title": "Renegades", "artist": "X Ambassadors", "year":2015 }
+        ]
+      },
+      {
+        "id": "single-20151208", "name": "Single", "released": "2015-12-08",
+        "songs": [
+          { "id": "dlc-the-coma-machine", "title": "The Coma Machine", "artist": "Between the Buried and Me", "year":2015 },
+          { "id": "dlc-heir-apparent", "title": "Heir Apparent", "artist": "Opeth", "year":2008 },
+          { "id": "dlc-nevermore", "title": "Nevermore", "artist": "Symphony X", "year":2015 }
+        ]
+      },
+      {
+        "id": "off-the-charts-02", "name": "Off the Charts 02", "released": "2015-12-15",
+        "songs": [
+          { "id": "dlc-exs-and-ohs", "title": "Ex's and Oh's", "artist": "Elle King", "year":2015 },
+          { "id": "dlc-cant-feel-my-face", "title": "Can't Feel My Face", "artist": "The Weeknd", "year":2015 },
+          { "id": "dlc-irresistible", "title": "Irresistible", "artist": "Fall Out Boy", "year":2015 },
+          { "id": "dlc-different-colors", "title": "Different Colors", "artist": "Walk the Moon", "year":2015 },
+          { "id": "dlc-stitches", "title": "Stitches", "artist": "Shawn Mendes", "year":2015 }
+        ]
+      },
+      {
+        "id": "u2-essentials-01", "name": "U2 Essentials 01", "released": "2015-12-22",
+        "songs": [
+          { "id": "dlc-sunday-bloody-sunday", "title": "Sunday Bloody Sunday", "artist": "U2", "year":1983 },
+          { "id": "dlc-pride-in-the-name-of-love", "title": "Pride (In the Name of Love)", "artist": "U2", "year":1984 },
+          { "id": "dlc-where-the-streets-have-no-name", "title": "Where the Streets Have No Name", "artist": "U2", "year":1987 },
+          { "id": "dlc-desire", "title": "Desire", "artist": "U2", "year":1988 },
+          { "id": "dlc-one", "title": "One", "artist": "U2", "year":1991 },
+          { "id": "dlc-vertigo", "title": "Vertigo", "artist": "U2", "year":2004 },
+          { "id": "dlc-california-there-is-no-end-to-love", "title": "California (There Is No End to Love)", "artist": "U2", "year":2014 },
+          { "id": "dlc-the-miracle-of-joey-ramone", "title": "The Miracle (Of Joey Ramone)", "artist": "U2", "year":2014 }
+        ]
+      },
+      {
+        "id": "single-20151229", "name": "Single", "released": "2015-12-29",
+        "songs": [
+          { "id": "dlc-adventure-of-a-lifetime", "title": "Adventure of a Lifetime", "artist": "Coldplay", "year":2015 },
+          { "id": "dlc-drag-me-down", "title": "Drag Me Down", "artist": "One Direction", "year":2015 },
+          { "id": "dlc-thank-god-for-girls", "title": "Thank God for Girls", "artist": "Weezer", "year":2015 },
+          { "id": "dlc-what-do-you-mean", "title": "What Do You Mean?", "artist": "Justin Bieber", "year":2015 },
+          { "id": "dlc-on-my-mind", "title": "On My Mind", "artist": "Ellie Goulding", "year":2015 },
+          { "id": "dlc-leave-the-night-on", "title": "Leave the Night On", "artist": "Sam Hunt", "year":2014 }
+        ]
+      },
+      {
+        "id": "disturbed-04", "name": "Disturbed 04", "released": "2016-01-12",
+        "songs": [
+          { "id": "dlc-immortalized", "title": "Immortalized", "artist": "Disturbed", "year":2015 },
+          { "id": "dlc-the-vengeful-one", "title": "The Vengeful One", "artist": "Disturbed", "year":2015 },
+          { "id": "dlc-warrior", "title": "Warrior", "artist": "Disturbed", "year":2010 }
+        ]
+      },
+      {
+        "id": "single-20160119", "name": "Single", "released": "2016-01-19",
+        "songs": [
+          { "id": "dlc-my-wave", "title": "My Wave", "artist": "Soundgarden", "year":1994 },
+          { "id": "dlc-wicked-garden", "title": "Wicked Garden", "artist": "Stone Temple Pilots", "year":1992 },
+          { "id": "dlc-hunger-strike", "title": "Hunger Strike", "artist": "Temple of the Dog", "year":1991 }
+        ]
+      },
+      {
+        "id": "single-20160202", "name": "Single", "released": "2016-02-02",
+        "songs": [
+          { "id": "dlc-get-lucky", "title": "Get Lucky", "artist": "Daft Punk ft. Pharrell Williams", "year":2013 },
+          { "id": "dlc-heartbeat-song", "title": "Heartbeat Song", "artist": "Kelly Clarkson", "year":2015 },
+          { "id": "dlc-hey-ya", "title": "Hey Ya!", "artist": "Outkast", "year":2003 }
+        ]
+      },
+      {
+        "id": "single-20160209", "name": "Single", "released": "2016-02-09",
+        "songs": [
+          { "id": "dlc-locked-out-of-heaven", "title": "Locked Out of Heaven", "artist": "Bruno Mars", "year":2012 },
+          { "id": "dlc-treasure", "title": "Treasure", "artist": "Bruno Mars", "year":2012 },
+          { "id": "dlc-dancing-with-myself", "title": "Dancing with Myself", "artist": "Generation X", "year":1981 },
+          { "id": "dlc-love-stinks", "title": "Love Stinks", "artist": "The J. Geils Band", "year":1980 },
+          { "id": "dlc-i-hate-myself-for-loving-you", "title": "I Hate Myself for Loving You", "artist": "Joan Jett & the Blackhearts", "year":1988 },
+          { "id": "dlc-speed-fighter", "title": "Speed Fighter", "artist": "Masaya Matsuura", "year":2014 },
+          { "id": "dlc-still-the-one", "title": "Still the One", "artist": "Orleans", "year":1976 }
+        ]
+      },
+      {
+        "id": "single-20160216", "name": "Single", "released": "2016-02-16",
+        "songs": [
+          { "id": "dlc-got-your-six", "title": "Got Your Six", "artist": "Five Finger Death Punch", "year":2015 },
+          { "id": "dlc-thunder-and-lightning", "title": "Thunder & Lightning", "artist": "Motörhead", "year":2015 },
+          { "id": "dlc-figure-it-out", "title": "Figure It Out", "artist": "Royal Blood", "year":2014 }
+        ]
+      },
+      {
+        "id": "zac-brown-band-01", "name": "Zac Brown Band 01", "released": "2016-02-23",
+        "songs": [
+          { "id": "dlc-chicken-fried", "title": "Chicken Fried", "artist": "Zac Brown Band", "year":2008 },
+          { "id": "dlc-homegrown", "title": "Homegrown", "artist": "Zac Brown Band", "year":2015 },
+          { "id": "dlc-the-wind", "title": "The Wind", "artist": "Zac Brown Band", "year":2012 }
+        ]
+      },
+      {
+        "id": "one-direction-01", "name": "One Direction 01", "released": "2016-03-08",
+        "songs": [
+          { "id": "dlc-best-song-ever", "title": "Best Song Ever", "artist": "One Direction", "year":2013 },
+          { "id": "dlc-never-enough", "title": "Never Enough", "artist": "One Direction", "year":2015 },
+          { "id": "dlc-story-of-my-life-2", "title": "Story of My Life", "artist": "One Direction", "year":2013 },
+          { "id": "dlc-what-makes-you-beautiful", "title": "What Makes You Beautiful", "artist": "One Direction", "year":2011 }
+        ]
+      },
+      {
+        "id": "the-cranberries-01", "name": "The Cranberries 01", "released": "2016-03-15",
+        "songs": [
+          { "id": "dlc-zombie", "title": "Zombie", "artist": "The Cranberries", "year":1994 },
+          { "id": "dlc-ode-to-my-family", "title": "Ode to My Family", "artist": "The Cranberries", "year":1994 },
+          { "id": "dlc-dreams-3", "title": "Dreams", "artist": "The Cranberries", "year":1993 }
+        ]
+      },
+      {
+        "id": "off-the-charts-03", "name": "Off the Charts 03", "released": "2016-03-22",
+        "songs": [
+          { "id": "dlc-she-looks-so-perfect", "title": "She Looks So Perfect", "artist": "5 Seconds of Summer", "year":2014 },
+          { "id": "dlc-my-songs-know-what-you-did-in-the-dark-light-em-up", "title": "My Songs Know What You Did in the Dark (Light Em Up)", "artist": "Fall Out Boy", "year":2013 },
+          { "id": "dlc-everybody-talks", "title": "Everybody Talks", "artist": "Neon Trees", "year":2012 }
+        ]
+      },
+      {
+        "id": "going-country-09", "name": "Going Country 09", "released": "2016-03-29",
+        "songs": [
+          { "id": "dlc-thats-my-kind-of-night", "title": "That's My Kind of Night", "artist": "Luke Bryan", "year":2013 },
+          { "id": "dlc-house-party", "title": "House Party", "artist": "Sam Hunt", "year":2014 },
+          { "id": "dlc-blown-away", "title": "Blown Away", "artist": "Carrie Underwood", "year":2012 }
+        ]
+      },
+      {
+        "id": "rock-band-4-30-song-mega-pack", "name": "Rock Band 4 30-Song Mega Pack", "released": "2016-04-05",
+        "songs": [
+          { "id": "dlc-day-late-dollar-short", "title": "Day Late, Dollar Short", "artist": "The Acro-Brats", "year":2006 },
+          { "id": "dlc-blood-doll", "title": "Blood Doll", "artist": "Anarchy Club", "year":2007 },
+          { "id": "dlc-get-clean-2", "title": "Get Clean", "artist": "Anarchy Club", "year":2009 },
+          { "id": "dlc-night-lies-2", "title": "Night Lies", "artist": "Bang Camaro", "year":2008 },
+          { "id": "dlc-pleasure-pleasure", "title": "Pleasure (Pleasure)", "artist": "Bang Camaro", "year":2007 },
+          { "id": "dlc-push-push-lady-lightning", "title": "Push Push, Lady Lightning", "artist": "Bang Camaro", "year":2007 },
+          { "id": "dlc-lodger", "title": "Lodger", "artist": "Blanks.", "year":2009 },
+          { "id": "dlc-shoulder-to-the-plow-2", "title": "Shoulder to the Plow", "artist": "Breaking Wheel", "year":2008 },
+          { "id": "dlc-shake-2", "title": "Shake", "artist": "Count Zero", "year":2008 },
+          { "id": "dlc-cant-let-go-2", "title": "Can't Let Go", "artist": "Death of the Cool", "year":2007 },
+          { "id": "dlc-the-heist", "title": "The Heist", "artist": "DnA's Evolution", "year":2009 },
+          { "id": "dlc-blink", "title": "Blink", "artist": "Father Octopus", "year":2010 },
+          { "id": "dlc-brainpower", "title": "Brainpower", "artist": "Freezepop", "year":2007 },
+          { "id": "dlc-get-ready-2-rokk-2", "title": "Get Ready 2 Rokk", "artist": "Freezepop", "year":2000 },
+          { "id": "dlc-less-talk-more-rokk-2", "title": "Less Talk More Rokk", "artist": "Freezepop", "year":2007 },
+          { "id": "dlc-sprode-2", "title": "Sprode", "artist": "Freezepop", "year":2003 },
+          { "id": "dlc-signs", "title": "Signs", "artist": "Giant Target", "year":2009 },
+          { "id": "dlc-entangled-2", "title": "Entangled", "artist": "Honest Bob and the Factory-to-Dealer Incentives", "year":2008 },
+          { "id": "dlc-i-get-by", "title": "I Get By", "artist": "Honest Bob and the Factory-to-Dealer Incentives", "year":2007 },
+          { "id": "dlc-a-jagged-gorgeous-winter-2", "title": "A Jagged Gorgeous Winter", "artist": "The Main Drag", "year":2008 },
+          { "id": "dlc-dont-let-me-down-slowly", "title": "Don't Let Me Down (Slowly)", "artist": "The Main Drag", "year":2009 },
+          { "id": "dlc-whats-your-favorite-dinosaur", "title": "What's Your Favorite Dinosaur?", "artist": "The Main Drag", "year":2008 },
+          { "id": "dlc-megasus-2", "title": "Megasus", "artist": "Megasus", "year":2008 },
+          { "id": "dlc-conventional-lover-2", "title": "Conventional Lover", "artist": "Speck", "year":2007 },
+          { "id": "dlc-synthesized", "title": "Synthesized", "artist": "Symbion Project", "year":2003 },
+          { "id": "dlc-rob-the-prez-o-dent-2", "title": "Rob the Prez-O-Dent", "artist": "That Handsome Devil", "year":2008 },
+          { "id": "dlc-no-mercy", "title": "No Mercy", "artist": "Tijuana Sweetheart", "year":2009 },
+          { "id": "dlc-seven", "title": "Seven", "artist": "Tijuana Sweetheart", "year":2007 },
+          { "id": "dlc-trash-candy", "title": "Trash Candy", "artist": "Tijuana Sweetheart", "year":2009 },
+          { "id": "dlc-outside", "title": "Outside", "artist": "Tribe", "year":1989 }
+        ]
+      },
+      {
+        "id": "off-the-charts-04", "name": "Off the Charts 04", "released": "2016-04-11",
+        "songs": [
+          { "id": "dlc-cake-by-the-ocean", "title": "Cake by the Ocean", "artist": "DNCE", "year":2015 },
+          { "id": "dlc-stressed-out", "title": "Stressed Out", "artist": "Twenty One Pilots", "year":2015 },
+          { "id": "dlc-the-hills", "title": "The Hills", "artist": "The Weeknd", "year":2015 }
+        ]
+      },
+      {
+        "id": "justin-bieber-01", "name": "Justin Bieber 01", "released": "2016-04-19",
+        "songs": [
+          { "id": "dlc-sorry-2", "title": "Sorry", "artist": "Justin Bieber", "year":2015 },
+          { "id": "dlc-boyfriend", "title": "Boyfriend", "artist": "Justin Bieber", "year":2012 },
+          { "id": "dlc-love-yourself", "title": "Love Yourself", "artist": "Justin Bieber", "year":2015 }
+        ]
+      },
+      {
+        "id": "single-20160426", "name": "Single", "released": "2016-04-26",
+        "songs": [
+          { "id": "dlc-redneck", "title": "Redneck", "artist": "Lamb of God", "year":2006 },
+          { "id": "dlc-what-i-like-about-you", "title": "What I Like About You", "artist": "The Romantics", "year":1980 },
+          { "id": "dlc-dope-nose", "title": "Dope Nose", "artist": "Weezer", "year":2002 }
+        ]
+      },
+      {
+        "id": "single-20160510", "name": "Single", "released": "2016-05-10",
+        "songs": [
+          { "id": "dlc-dont-do-me-like-that", "title": "Don't Do Me Like That", "artist": "Tom Petty and the Heartbreakers", "year":1979 },
+          { "id": "dlc-learning-to-fly", "title": "Learning to Fly", "artist": "Tom Petty and the Heartbreakers", "year":1991 }
+        ]
+      },
+      {
+        "id": "single-20160517", "name": "Single", "released": "2016-05-17",
+        "songs": [
+          { "id": "dlc-breakfast-at-tiffanys", "title": "Breakfast at Tiffany's", "artist": "Deep Blue Something", "year":1995 },
+          { "id": "dlc-take-me-to-church", "title": "Take Me to Church", "artist": "Hozier", "year":2014 }
+        ]
+      },
+      {
+        "id": "single-20160524", "name": "Single", "released": "2016-05-24",
+        "songs": [
+          { "id": "dlc-hey-jealousy", "title": "Hey Jealousy", "artist": "Gin Blossoms", "year":1993 },
+          { "id": "dlc-found-out-about-you", "title": "Found Out About You", "artist": "Gin Blossoms", "year":1993 }
+        ]
+      },
+      {
+        "id": "single-20160531", "name": "Single", "released": "2016-05-31",
+        "songs": [
+          { "id": "dlc-were-not-gonna-take-it", "title": "We're Not Gonna Take It", "artist": "Twisted Sister", "year":1984 },
+          { "id": "dlc-cherry-pie", "title": "Cherry Pie", "artist": "Warrant", "year":1990 }
+        ]
+      },
+      {
+        "id": "single-20160607", "name": "Single", "released": "2016-06-07",
+        "songs": [
+          { "id": "dlc-hook", "title": "Hook", "artist": "Blues Traveler", "year":1994 },
+          { "id": "dlc-famous-last-words", "title": "Famous Last Words", "artist": "My Chemical Romance", "year":2006 }
+        ]
+      },
+      {
+        "id": "single-20160614", "name": "Single", "released": "2016-06-14",
+        "songs": [
+          { "id": "dlc-rude", "title": "Rude", "artist": "Magic!", "year":2014 },
+          { "id": "dlc-iris", "title": "Iris", "artist": "Goo Goo Dolls", "year":1998 }
+        ]
+      },
+      {
+        "id": "single-20160621", "name": "Single", "released": "2016-06-21",
+        "songs": [
+          { "id": "dlc-radioactive", "title": "Radioactive", "artist": "Imagine Dragons", "year":2012 },
+          { "id": "dlc-never-too-late", "title": "Never Too Late", "artist": "Three Days Grace", "year":2006 }
+        ]
+      },
+      {
+        "id": "single-20160628", "name": "Single", "released": "2016-06-28",
+        "songs": [
+          { "id": "dlc-africa", "title": "Africa", "artist": "Toto", "year":1982 },
+          { "id": "dlc-all-these-things-that-ive-done", "title": "All These Things That I've Done", "artist": "The Killers", "year":2004 }
+        ]
+      },
+      {
+        "id": "single-20160705", "name": "Single", "released": "2016-07-05",
+        "songs": [
+          { "id": "dlc-lips-of-an-angel", "title": "Lips of an Angel", "artist": "Hinder", "year":2005 },
+          { "id": "dlc-where-is-my-mind", "title": "Where Is My Mind?", "artist": "Pixies", "year":1988 }
+        ]
+      },
+      {
+        "id": "single-20160712", "name": "Single", "released": "2016-07-12",
+        "songs": [
+          { "id": "dlc-rock-this-town", "title": "Rock This Town", "artist": "Brian Setzer", "year":2007 },
+          { "id": "dlc-jumper", "title": "Jumper", "artist": "Third Eye Blind", "year":1997 }
+        ]
+      },
+      {
+        "id": "single-20160719", "name": "Single", "released": "2016-07-19",
+        "songs": [
+          { "id": "dlc-uptown-girl", "title": "Uptown Girl", "artist": "Billy Joel", "year":1983 },
+          { "id": "dlc-hemorrhage-in-my-hands", "title": "Hemorrhage (In My Hands)", "artist": "Fuel", "year":2000 }
+        ]
+      },
+      {
+        "id": "single-20160726", "name": "Single", "released": "2016-07-26",
+        "songs": [
+          { "id": "dlc-pompeii", "title": "Pompeii", "artist": "Bastille", "year":2013 },
+          { "id": "dlc-i-gotta-feeling", "title": "I Gotta Feeling", "artist": "The Black Eyed Peas", "year":2009 }
+        ]
+      },
+      {
+        "id": "single-20160802", "name": "Single", "released": "2016-08-02",
+        "songs": [
+          { "id": "dlc-blurred-lines", "title": "Blurred Lines", "artist": "Robin Thicke ft. Pharrell", "year":2013 },
+          { "id": "dlc-mr-jones", "title": "Mr. Jones", "artist": "Counting Crows", "year":1993 }
+        ]
+      },
+      {
+        "id": "single-20160809", "name": "Single", "released": "2016-08-09",
+        "songs": [
+          { "id": "dlc-heaven-is-a-place-on-earth", "title": "Heaven Is a Place on Earth", "artist": "Belinda Carlisle", "year":1987 }
+        ]
+      },
+      {
+        "id": "single-20160816", "name": "Single", "released": "2016-08-16",
+        "songs": [
+          { "id": "dlc-if-you-could-only-see", "title": "If You Could Only See", "artist": "Tonic", "year":1996 },
+          { "id": "dlc-everything-you-want", "title": "Everything You Want", "artist": "Vertical Horizon", "year":1999 }
+        ]
+      },
+      {
+        "id": "single-20160823", "name": "Single", "released": "2016-08-23",
+        "songs": [
+          { "id": "dlc-im-yours", "title": "I'm Yours", "artist": "Jason Mraz", "year":2008 },
+          { "id": "dlc-starships", "title": "Starships", "artist": "Nicki Minaj", "year":2012 }
+        ]
+      },
+      {
+        "id": "single-20160830", "name": "Single", "released": "2016-08-30",
+        "songs": [
+          { "id": "dlc-what-about-love", "title": "What About Love", "artist": "Heart", "year":1985 },
+          { "id": "dlc-seventeen", "title": "Seventeen", "artist": "Winger", "year":1988 }
+        ]
+      },
+      {
+        "id": "single-20160906", "name": "Single", "released": "2016-09-06",
+        "songs": [
+          { "id": "dlc-wrong-side-of-heaven", "title": "Wrong Side of Heaven", "artist": "Five Finger Death Punch", "year":2013 },
+          { "id": "dlc-lifestyles-of-the-rich-and-famous", "title": "Lifestyles of the Rich and Famous", "artist": "Good Charlotte", "year":2002 }
+        ]
+      },
+      {
+        "id": "single-20160913", "name": "Single", "released": "2016-09-13",
+        "songs": [
+          { "id": "dlc-dirt-road-anthem", "title": "Dirt Road Anthem", "artist": "Jason Aldean", "year":2010 },
+          { "id": "dlc-all-for-you", "title": "All for You", "artist": "Sister Hazel", "year":1997 }
+        ]
+      },
+      {
+        "id": "ozzfest-meets-knotfest-2016", "name": "Ozzfest meets Knotfest 2016", "released": "2016-09-20",
+        "songs": [
+          { "id": "dlc-dystopia", "title": "Dystopia", "artist": "Megadeth", "year":2016 },
+          { "id": "dlc-road-to-nowhere", "title": "Road to Nowhere", "artist": "Ozzy Osbourne", "year":1991 },
+          { "id": "dlc-the-devil-in-i", "title": "The Devil in I", "artist": "Slipknot", "year":2014 }
+        ]
+      },
+      {
+        "id": "single-20160927", "name": "Single", "released": "2016-09-27",
+        "songs": [
+          { "id": "dlc-handclap", "title": "HandClap", "artist": "Fitz and the Tantrums", "year":2016 },
+          { "id": "dlc-the-sound-of-silence", "title": "The Sound of Silence", "artist": "Disturbed", "year":2015 }
+        ]
+      },
+      {
+        "id": "single-20161004", "name": "Single", "released": "2016-10-04",
+        "songs": [
+          { "id": "dlc-flagpole-sitta", "title": "Flagpole Sitta", "artist": "Harvey Danger", "year":1997 },
+          { "id": "dlc-stop-2", "title": "Stop", "artist": "Jane's Addiction", "year":1990 }
+        ]
+      },
+      {
+        "id": "single-20161011", "name": "Single", "released": "2016-10-11",
+        "songs": [
+          { "id": "dlc-honey-im-good", "title": "Honey, I'm Good.", "artist": "Andy Grammer", "year":2014 },
+          { "id": "dlc-treat-you-better", "title": "Treat You Better", "artist": "Shawn Mendes", "year":2016 }
+        ]
+      },
+      {
+        "id": "rock-band-rivals-launch-pack", "name": "Rock Band Rivals Launch Pack", "released": "2016-10-18",
+        "songs": [
+          { "id": "dlc-happy-song", "title": "Happy Song", "artist": "Bring Me the Horizon", "year":2015 },
+          { "id": "dlc-safe-and-sound", "title": "Safe and Sound", "artist": "Capital Cities", "year":2013 },
+          { "id": "dlc-save-tonight", "title": "Save Tonight", "artist": "Eagle-Eye Cherry", "year":1997 },
+          { "id": "dlc-happy-2", "title": "Happy", "artist": "Pharrell Williams", "year":2014 },
+          { "id": "dlc-sweater-weather", "title": "Sweater Weather", "artist": "The Neighbourhood", "year":2013 },
+          { "id": "dlc-little-talks", "title": "Little Talks", "artist": "Of Monsters and Men", "year":2011 },
+          { "id": "dlc-closing-time", "title": "Closing Time", "artist": "Semisonic", "year":1998 },
+          { "id": "dlc-chandelier", "title": "Chandelier", "artist": "Sia", "year":2014 },
+          { "id": "dlc-feel-invincible", "title": "Feel Invincible", "artist": "Skillet", "year":2016 },
+          { "id": "dlc-king-of-the-world", "title": "King of the World", "artist": "Weezer", "year":2016 }
+        ]
+      },
+      {
+        "id": "single-20161025", "name": "Single", "released": "2016-10-25",
+        "songs": [
+          { "id": "dlc-one-more-night", "title": "One More Night", "artist": "Maroon 5", "year":2012 },
+          { "id": "dlc-3am", "title": "3AM", "artist": "Matchbox Twenty", "year":1996 }
+        ]
+      },
+      {
+        "id": "single-20161027", "name": "Single", "released": "2016-10-27",
+        "songs": [
+          { "id": "dlc-closer-3", "title": "Closer", "artist": "The Chainsmokers ft. Halsey", "year":2016 },
+          { "id": "dlc-cheap-thrills", "title": "Cheap Thrills", "artist": "Sia ft. Sean Paul", "year":2016 }
+        ]
+      },
+      {
+        "id": "hootie-and-the-blowfish-01", "name": "Hootie & the Blowfish 01", "released": "2016-11-01",
+        "songs": [
+          { "id": "dlc-hold-my-hand", "title": "Hold My Hand", "artist": "Hootie & the Blowfish", "year":1994 },
+          { "id": "dlc-only-wanna-be-with-you", "title": "Only Wanna Be with You", "artist": "Hootie & the Blowfish", "year":1994 },
+          { "id": "dlc-let-her-cry", "title": "Let Her Cry", "artist": "Hootie & the Blowfish", "year":1994 }
+        ]
+      },
+      {
+        "id": "single-20161103", "name": "Single", "released": "2016-11-03",
+        "songs": [
+          { "id": "dlc-born-again-tomorrow", "title": "Born Again Tomorrow", "artist": "Bon Jovi", "year":2016 }
+        ]
+      },
+      {
+        "id": "single-20161110", "name": "Single", "released": "2016-11-10",
+        "songs": [
+          { "id": "dlc-lovesong", "title": "Lovesong", "artist": "The Cure", "year":1989 },
+          { "id": "dlc-time-after-time", "title": "Time After Time", "artist": "Cyndi Lauper", "year":1983 },
+          { "id": "dlc-she-drives-me-crazy", "title": "She Drives Me Crazy", "artist": "Fine Young Cannibals", "year":1989 }
+        ]
+      },
+      {
+        "id": "avril-lavigne-01", "name": "Avril Lavigne 01", "released": "2016-11-17",
+        "songs": [
+          { "id": "dlc-complicated", "title": "Complicated", "artist": "Avril Lavigne", "year":2002 },
+          { "id": "dlc-my-happy-ending", "title": "My Happy Ending", "artist": "Avril Lavigne", "year":2004 },
+          { "id": "dlc-what-the-hell", "title": "What the Hell", "artist": "Avril Lavigne", "year":2011 }
+        ]
+      },
+      {
+        "id": "single-20161122", "name": "Single", "released": "2016-11-22",
+        "songs": [
+          { "id": "dlc-24k-magic", "title": "24K Magic", "artist": "Bruno Mars", "year":2016 },
+          { "id": "dlc-hymn-for-the-weekend", "title": "Hymn for the Weekend", "artist": "Coldplay", "year":2016 },
+          { "id": "dlc-still-breathing", "title": "Still Breathing", "artist": "Green Day", "year":2016 }
+        ]
+      },
+      {
+        "id": "single-20161201", "name": "Single", "released": "2016-12-01",
+        "songs": [
+          { "id": "dlc-starboy", "title": "Starboy", "artist": "The Weeknd ft. Daft Punk", "year":2016 },
+          { "id": "dlc-waste-a-moment", "title": "Waste a Moment", "artist": "Kings of Leon", "year":2016 },
+          { "id": "dlc-chop-suey", "title": "Chop Suey!", "artist": "System of a Down", "year":2001 }
+        ]
+      },
+      {
+        "id": "twenty-one-pilots-01", "name": "Twenty One Pilots 01", "released": "2016-12-08",
+        "songs": [
+          { "id": "dlc-heathens", "title": "Heathens", "artist": "Twenty One Pilots", "year":2016 },
+          { "id": "dlc-ride-3", "title": "Ride", "artist": "Twenty One Pilots", "year":2015 }
+        ]
+      },
+      {
+        "id": "single-20161214", "name": "Single", "released": "2016-12-14",
+        "songs": [
+          { "id": "dlc-shadow", "title": "Shadow", "artist": "Bearstronaut", "year":2016 },
+          { "id": "dlc-bethany", "title": "Bethany", "artist": "Goddamn Draculas", "year":2015 },
+          { "id": "dlc-black-streak", "title": "Black Streak", "artist": "Nemes", "year":2014 },
+          { "id": "dlc-i-recognize", "title": "I Recognize", "artist": "Newfane", "year":2016 },
+          { "id": "dlc-never-let-em-hold-ya-back", "title": "Never Let 'Em Hold Ya Back!", "artist": "Parlour Bells", "year":2016 },
+          { "id": "dlc-true-confessional", "title": "True Confessional", "artist": "Party Bois", "year":2016 },
+          { "id": "dlc-mean-girls", "title": "Mean Girls", "artist": "Petty Morals", "year":2016 },
+          { "id": "dlc-hour-of-rats", "title": "Hour of Rats", "artist": "The Red Chord", "year":2009 },
+          { "id": "dlc-pain-killer", "title": "Pain Killer", "artist": "Ruby Rose Fox", "year":2016 },
+          { "id": "dlc-closer-closer", "title": "Closer, Closer", "artist": "The Warning Shots", "year":2016 },
+          { "id": "dlc-constant-disaster", "title": "Constant Disaster", "artist": "When Particles Collide", "year":2014 },
+          { "id": "dlc-black-corridor", "title": "Black Corridor", "artist": "Worshipper", "year":2016 }
+        ]
+      },
+      {
+        "id": "off-the-charts-05", "name": "Off the Charts 05", "released": "2016-12-15",
+        "songs": [
+          { "id": "dlc-royals", "title": "Royals", "artist": "Lorde", "year":2013 },
+          { "id": "dlc-all-about-that-bass", "title": "All About That Bass", "artist": "Meghan Trainor", "year":2014 },
+          { "id": "dlc-the-greatest", "title": "The Greatest", "artist": "Sia ft. Kendrick Lamar", "year":2016 }
+        ]
+      },
+      {
+        "id": "aerosmith-hits-03", "name": "Aerosmith Hits 03", "released": "2016-12-22",
+        "songs": [
+          { "id": "dlc-angel-2", "title": "Angel", "artist": "Aerosmith", "year":1987 },
+          { "id": "dlc-crazy", "title": "Crazy", "artist": "Aerosmith", "year":1993 },
+          { "id": "dlc-i-dont-want-to-miss-a-thing", "title": "I Don't Want to Miss a Thing", "artist": "Aerosmith", "year":1998 },
+          { "id": "dlc-janies-got-a-gun", "title": "Janie's Got a Gun", "artist": "Aerosmith", "year":1989 },
+          { "id": "dlc-livin-on-the-edge", "title": "Livin' on the Edge", "artist": "Aerosmith", "year":1993 },
+          { "id": "dlc-rag-doll", "title": "Rag Doll", "artist": "Aerosmith", "year":1987 }
+        ]
+      },
+      {
+        "id": "new-years-eve-2016", "name": "New Year's Eve 2016", "released": "2016-12-29",
+        "songs": [
+          { "id": "dlc-wake-me-up", "title": "Wake Me Up", "artist": "Avicii", "year":2013 },
+          { "id": "dlc-celebration", "title": "Celebration", "artist": "Kool & the Gang", "year":1980 },
+          { "id": "dlc-party-rock-anthem", "title": "Party Rock Anthem", "artist": "LMFAO ft. Lauren Bennett & GoonRock", "year":2011 }
+        ]
+      },
+      {
+        "id": "more-metal-01", "name": "More Metal 01", "released": "2017-01-05",
+        "songs": [
+          { "id": "dlc-the-stage", "title": "The Stage", "artist": "Avenged Sevenfold", "year":2016 },
+          { "id": "dlc-trust", "title": "Trust", "artist": "Megadeth", "year":1997 },
+          { "id": "dlc-dead-memories", "title": "Dead Memories", "artist": "Slipknot", "year":2008 }
+        ]
+      },
+      {
+        "id": "single-20170112", "name": "Single", "released": "2017-01-12",
+        "songs": [
+          { "id": "dlc-swing-swing", "title": "Swing, Swing", "artist": "The All-American Rejects", "year":2003 },
+          { "id": "dlc-some-nights", "title": "Some Nights", "artist": "fun.", "year":2012 },
+          { "id": "dlc-cheerleader", "title": "Cheerleader", "artist": "OMI", "version": "Felix Jaehn Remix", "year":2015 }
+        ]
+      },
+      {
+        "id": "solid-70s-01", "name": "Solid '70s 01", "released": "2017-01-19",
+        "songs": [
+          { "id": "dlc-hold-the-line", "title": "Hold the Line", "artist": "Toto", "year":1978 },
+          { "id": "dlc-carry-on-wayward-son", "title": "Carry On Wayward Son", "artist": "Kansas", "year":1976 },
+          { "id": "dlc-dont-fear-the-reaper", "title": "(Don't Fear) The Reaper", "artist": "Blue Öyster Cult", "year":1976 }
+        ]
+      },
+      {
+        "id": "single-20170125", "name": "Single", "released": "2017-01-25",
+        "songs": [
+          { "id": "dlc-s-o-m-p", "title": "S.O.M.P.", "artist": "Skratch'N Snyf", "year":1990 }
+        ]
+      },
+      {
+        "id": "lady-gaga-03", "name": "Lady Gaga 03", "released": "2017-01-26",
+        "songs": [
+          { "id": "dlc-applause", "title": "Applause", "artist": "Lady Gaga", "year":2013 },
+          { "id": "dlc-a-yo", "title": "A-YO", "artist": "Lady Gaga", "year":2016 },
+          { "id": "dlc-the-edge-of-glory", "title": "The Edge of Glory", "artist": "Lady Gaga", "year":2011 }
+        ]
+      },
+      {
+        "id": "single-20170202", "name": "Single", "released": "2017-02-02",
+        "songs": [
+          { "id": "dlc-i-wanna-rock", "title": "I Wanna Rock", "artist": "Twisted Sister", "year":1984 },
+          { "id": "dlc-round-and-round", "title": "Round and Round", "artist": "Ratt", "year":1984 }
+        ]
+      },
+      {
+        "id": "pack-a-trois", "name": "Pack à Trois", "released": "2017-02-09",
+        "songs": [
+          { "id": "dlc-i-will-survive", "title": "I Will Survive", "artist": "Cake", "year":1996 },
+          { "id": "dlc-want-to-want-me", "title": "Want to Want Me", "artist": "Jason Derulo", "year":2015 },
+          { "id": "dlc-dont-you-forget-about-me", "title": "Don't You (Forget About Me)", "artist": "Simple Minds", "year":1985 }
+        ]
+      },
+      {
+        "id": "single-20170216", "name": "Single", "released": "2017-02-16",
+        "songs": [
+          { "id": "dlc-nine-in-the-afternoon", "title": "Nine in the Afternoon", "artist": "Panic! at the Disco", "year":2008 },
+          { "id": "dlc-in-too-deep", "title": "In Too Deep", "artist": "Sum 41", "year":2001 }
+        ]
+      },
+      {
+        "id": "single-20170223", "name": "Single", "released": "2017-02-23",
+        "songs": [
+          { "id": "dlc-ace-of-spades-08", "title": "Ace of Spades '08", "artist": "Motörhead", "year":1980 },
+          { "id": "dlc-black-betty", "title": "Black Betty", "artist": "Ram Jam", "year":1977 }
+        ]
+      },
+      {
+        "id": "single-20170302", "name": "Single", "released": "2017-03-02",
+        "songs": [
+          { "id": "dlc-my-own-worst-enemy", "title": "My Own Worst Enemy", "artist": "Lit", "year":1999 },
+          { "id": "dlc-outside-2", "title": "Outside", "artist": "Staind", "year":2001 }
+        ]
+      },
+      {
+        "id": "single-20170309", "name": "Single", "released": "2017-03-09",
+        "songs": [
+          { "id": "dlc-thats-what-you-get", "title": "That's What You Get", "artist": "Paramore", "year":2007 },
+          { "id": "dlc-cant-hold-us", "title": "Can't Hold Us", "artist": "Macklemore & Ryan Lewis ft. Ray Dalton", "year":2012 }
+        ]
+      },
+      {
+        "id": "single-20170316", "name": "Single", "released": "2017-03-16",
+        "songs": [
+          { "id": "dlc-danger-zone", "title": "Danger Zone", "artist": "Kenny Loggins", "year":1986 },
+          { "id": "dlc-sink", "title": "Sink", "artist": "Animal Flag", "year":2016 },
+          { "id": "dlc-these-hands", "title": "These Hands", "artist": "Bent Knee", "year":2016 },
+          { "id": "dlc-no-place-for-me", "title": "No Place for Me", "artist": "Black Beach", "year":2016 },
+          { "id": "dlc-history-repeats", "title": "History Repeats", "artist": "Creaturos", "year":2016 },
+          { "id": "dlc-rudeboys", "title": "RudeBoys", "artist": "Dutch ReBelle", "year":2016 },
+          { "id": "dlc-hurry-up-and-wait-for-you", "title": "Hurry Up (& Wait for You)", "artist": "Julie Rhodes", "year":2016 },
+          { "id": "dlc-casablanca", "title": "Casablanca", "artist": "Littlefoot", "year":2016 },
+          { "id": "dlc-cross-that-line", "title": "Cross That Line", "artist": "Michael Christmas", "year":2016 },
+          { "id": "dlc-skydiver", "title": "Skydiver", "artist": "Ruby Rose Fox", "year":2016 },
+          { "id": "dlc-good", "title": "Good", "artist": "STL GLD", "year":2016 },
+          { "id": "dlc-alone-time", "title": "Alone Time", "artist": "Tigerman WOAH", "year":2016 }
+        ]
+      },
+      {
+        "id": "single-20170323", "name": "Single", "released": "2017-03-23",
+        "songs": [
+          { "id": "dlc-use-somebody", "title": "Use Somebody", "artist": "Kings of Leon", "year":2008 },
+          { "id": "dlc-i-will-wait", "title": "I Will Wait", "artist": "Mumford & Sons", "year":2012 },
+          { "id": "dlc-counting-stars", "title": "Counting Stars", "artist": "OneRepublic", "year":2013 }
+        ]
+      },
+      {
+        "id": "single-20170330", "name": "Single", "released": "2017-03-30",
+        "songs": [
+          { "id": "dlc-promise-everything", "title": "Promise Everything", "artist": "Basement", "year":2016 },
+          { "id": "dlc-shape-of-you", "title": "Shape of You", "artist": "Ed Sheeran", "year":2017 }
+        ]
+      },
+      {
+        "id": "single-20170406", "name": "Single", "released": "2017-04-06",
+        "songs": [
+          { "id": "dlc-one-way-or-another", "title": "One Way or Another", "artist": "Blondie", "year":1978 },
+          { "id": "dlc-you-make-my-dreams", "title": "You Make My Dreams", "artist": "Hall & Oates", "year":1980 }
+        ]
+      },
+      {
+        "id": "single-20170413", "name": "Single", "released": "2017-04-13",
+        "songs": [
+          { "id": "dlc-glass-house", "title": "Glass House", "artist": "Kaleo", "year":2016 },
+          { "id": "dlc-bizarre-love-triangle", "title": "Bizarre Love Triangle", "artist": "New Order", "year":1986 }
+        ]
+      },
+      {
+        "id": "single-20170420", "name": "Single", "released": "2017-04-20",
+        "songs": [
+          { "id": "dlc-free-bird", "title": "Free Bird", "artist": "Lynyrd Skynyrd", "year":1973 },
+          { "id": "dlc-champagne-supernova", "title": "Champagne Supernova", "artist": "Oasis", "year":1995 }
+        ]
+      },
+      {
+        "id": "single-20170427", "name": "Single", "released": "2017-04-27",
+        "songs": [
+          { "id": "dlc-beast-and-the-harlot", "title": "Beast and the Harlot", "artist": "Avenged Sevenfold", "year":2005 },
+          { "id": "dlc-heaven-knows", "title": "Heaven Knows", "artist": "The Pretty Reckless", "year":2014 }
+        ]
+      },
+      {
+        "id": "single-20170504", "name": "Single", "released": "2017-05-04",
+        "songs": [
+          { "id": "dlc-this-is-how-we-do-it", "title": "This Is How We Do It", "artist": "Montell Jordan", "year":1995 }
+        ]
+      },
+      {
+        "id": "single-20170511", "name": "Single", "released": "2017-05-11",
+        "songs": [
+          { "id": "dlc-kids", "title": "Kids", "artist": "MGMT", "year":2007 },
+          { "id": "dlc-mother-mother", "title": "Mother Mother", "artist": "Tracy Bonham", "year":1996 }
+        ]
+      },
+      {
+        "id": "single-20170518", "name": "Single", "released": "2017-05-18",
+        "songs": [
+          { "id": "dlc-shout-2", "title": "Shout", "artist": "The Isley Brothers", "year":1959 }
+        ]
+      },
+      {
+        "id": "single-20170525", "name": "Single", "released": "2017-05-25",
+        "songs": [
+          { "id": "dlc-bored-to-death", "title": "Bored to Death", "artist": "Blink-182", "year":2016 },
+          { "id": "dlc-you-and-me", "title": "You & Me", "artist": "The Hunna", "year":2016 }
+        ]
+      },
+      {
+        "id": "single-20170608", "name": "Single", "released": "2017-06-08",
+        "songs": [
+          { "id": "dlc-pull-me-under", "title": "Pull Me Under", "artist": "Dream Theater", "year":1992 },
+          { "id": "dlc-circles", "title": "Circles", "artist": "Pierce the Veil", "year":2016 }
+        ]
+      },
+      {
+        "id": "single-20170615", "name": "Single", "released": "2017-06-15",
+        "songs": [
+          { "id": "dlc-killing-is-just-a-means", "title": "Killing Is Just a Means", "artist": "Permaband", "year":2014 },
+          { "id": "dlc-wrecking-machine", "title": "Wrecking Machine", "artist": "Permaband", "year":2016 }
+        ]
+      },
+      {
+        "id": "single-20170622", "name": "Single", "released": "2017-06-22",
+        "songs": [
+          { "id": "dlc-girls-just-want-to-have-fun", "title": "Girls Just Want to Have Fun", "artist": "Cyndi Lauper", "year":1983 },
+          { "id": "dlc-aint-it-fun", "title": "Ain't It Fun", "artist": "Paramore", "year":2013 }
+        ]
+      },
+      {
+        "id": "single-20170629", "name": "Single", "released": "2017-06-29",
+        "songs": [
+          { "id": "dlc-go-your-own-way", "title": "Go Your Own Way", "artist": "Fleetwood Mac", "year":1977 },
+          { "id": "dlc-freewill", "title": "Freewill", "artist": "Rush", "version": "Vault Edition", "year":1980 }
+        ]
+      },
+      {
+        "id": "single-20170706", "name": "Single", "released": "2017-07-06",
+        "songs": [
+          { "id": "dlc-down-with-the-sickness", "title": "Down with the Sickness", "artist": "Disturbed", "year":2000 },
+          { "id": "dlc-cirice", "title": "Cirice", "artist": "Ghost", "year":2015 }
+        ]
+      },
+      {
+        "id": "single-20170713", "name": "Single", "released": "2017-07-13",
+        "songs": [
+          { "id": "dlc-in-a-gadda-da-vida", "title": "In-A-Gadda-Da-Vida", "artist": "Iron Butterfly", "year":1968 }
+        ]
+      },
+      {
+        "id": "single-20170718", "name": "Single", "released": "2017-07-18",
+        "songs": [
+          { "id": "dlc-she-2", "title": "She", "artist": "Legitimate Front", "year":2012 }
+        ]
+      },
+      {
+        "id": "single-20170720", "name": "Single", "released": "2017-07-20",
+        "songs": [
+          { "id": "dlc-gold-on-the-ceiling", "title": "Gold on the Ceiling", "artist": "The Black Keys", "year":2011 },
+          { "id": "dlc-hold-on", "title": "Hold On", "artist": "Wilson Phillips", "year":1990 }
+        ]
+      },
+      {
+        "id": "single-20170727", "name": "Single", "released": "2017-07-27",
+        "songs": [
+          { "id": "dlc-alive-3", "title": "Alive", "artist": "The Temper Trap", "year":2016 },
+          { "id": "dlc-testify-2", "title": "Testify", "artist": "Rage Against the Machine", "year":1999 }
+        ]
+      },
+      {
+        "id": "single-20170803", "name": "Single", "released": "2017-08-03",
+        "songs": [
+          { "id": "dlc-true-confessions", "title": "True Confessions", "artist": "Blondfire", "year":2016 },
+          { "id": "dlc-rebel-heart", "title": "Rebel Heart", "artist": "The Shelters", "year":2016 }
+        ]
+      },
+      {
+        "id": "single-20170810", "name": "Single", "released": "2017-08-10",
+        "songs": [
+          { "id": "dlc-sweater-weather-2", "title": "Sweater Weather", "artist": "Parks", "year":2012 },
+          { "id": "dlc-to-my-romeo", "title": "To My Romeo", "artist": "Spirit Kid", "year":2016 }
+        ]
+      },
+      {
+        "id": "single-20170817", "name": "Single", "released": "2017-08-17",
+        "songs": [
+          { "id": "dlc-black-seas", "title": "Black Seas", "artist": "Arctic Horror", "year":2016 },
+          { "id": "dlc-youre-breakin-up", "title": "(You're) Breakin' Up", "artist": "The Black Cheers", "year":2015 }
+        ]
+      },
+      {
+        "id": "single-20170824", "name": "Single", "released": "2017-08-24",
+        "songs": [
+          { "id": "dlc-stupid-girl", "title": "Stupid Girl", "artist": "Garbage", "year":1995 },
+          { "id": "dlc-every-morning", "title": "Every Morning", "artist": "Sugar Ray", "year":1999 }
+        ]
+      },
+      {
+        "id": "single-20170831", "name": "Single", "released": "2017-08-31",
+        "songs": [
+          { "id": "dlc-postpone", "title": "Postpone", "artist": "Catfish and the Bottlemen", "year":2016 },
+          { "id": "dlc-stranglehold", "title": "Stranglehold", "artist": "Ted Nugent", "year":1975 }
+        ]
+      },
+      {
+        "id": "single-20170907", "name": "Single", "released": "2017-09-07",
+        "songs": [
+          { "id": "dlc-ice-ice-baby", "title": "Ice Ice Baby", "artist": "Vanilla Ice", "year":1990 },
+          { "id": "dlc-i-wanna-dance-with-somebody-who-loves-me", "title": "I Wanna Dance with Somebody (Who Loves Me)", "artist": "Whitney Houston", "year":1987 }
+        ]
+      },
+      {
+        "id": "single-20170914", "name": "Single", "released": "2017-09-14",
+        "songs": [
+          { "id": "dlc-wont-get-fooled-again", "title": "Won't Get Fooled Again", "artist": "The Who", "year":1971 },
+          { "id": "dlc-god-damn", "title": "God Damn", "artist": "Avenged Sevenfold", "year":2016 }
+        ]
+      },
+      {
+        "id": "single-20170921", "name": "Single", "released": "2017-09-21",
+        "songs": [
+          { "id": "dlc-super-freak", "title": "Super Freak", "artist": "Rick James", "year":1981 },
+          { "id": "dlc-float", "title": "Float", "artist": "Switchfoot", "year":2016 }
+        ]
+      },
+      {
+        "id": "single-20170928", "name": "Single", "released": "2017-09-28",
+        "songs": [
+          { "id": "dlc-burnin-for-you", "title": "Burnin' for You", "artist": "Blue Öyster Cult", "year":1981 },
+          { "id": "dlc-theres-nothing-holdin-me-back", "title": "There's Nothing Holdin' Me Back", "artist": "Shawn Mendes", "year":2016 }
+        ]
+      },
+      {
+        "id": "single-20171005", "name": "Single", "released": "2017-10-05",
+        "songs": [
+          { "id": "dlc-heat-of-the-moment", "title": "Heat of the Moment", "artist": "Asia", "year":1982 },
+          { "id": "dlc-eye-of-the-tiger", "title": "Eye of the Tiger", "artist": "Survivor", "year":1982 }
+        ]
+      },
+      {
+        "id": "alice-in-chains-03", "name": "Alice in Chains 03", "released": "2017-10-12",
+        "songs": [
+          { "id": "dlc-down-in-a-hole", "title": "Down in a Hole", "artist": "Alice in Chains", "year":1992 },
+          { "id": "dlc-man-in-the-box", "title": "Man in the Box", "artist": "Alice in Chains", "year":1990 },
+          { "id": "dlc-them-bones", "title": "Them Bones", "artist": "Alice in Chains", "year":1992 }
+        ]
+      },
+      {
+        "id": "single-20171026", "name": "Single", "released": "2017-10-26",
+        "songs": [
+          { "id": "dlc-johnny-b-goode", "title": "Johnny B. Goode", "artist": "Chuck Berry", "year":1959 },
+          { "id": "dlc-i-want-you-back", "title": "I Want You Back", "artist": "The Jackson 5", "year":1969 }
+        ]
+      },
+      {
+        "id": "solid-70s-02", "name": "Solid '70s 02", "released": "2017-11-02",
+        "songs": [
+          { "id": "dlc-slow-ride", "title": "Slow Ride", "artist": "Foghat", "year":1975 },
+          { "id": "dlc-i-wanna-be-sedated", "title": "I Wanna Be Sedated", "artist": "Ramones", "year":1978 },
+          { "id": "dlc-play-that-funky-music", "title": "Play That Funky Music", "artist": "Wild Cherry", "year":1976 }
+        ]
+      },
+      {
+        "id": "single-20171107", "name": "Single", "released": "2017-11-07",
+        "songs": [
+          { "id": "dlc-super-beat-sports-big-baos-battle", "title": "Super Beat Sports Big Baos Battle", "artist": "Steve Pardo", "year":2017 }
+        ]
+      },
+      {
+        "id": "single-20171109", "name": "Single", "released": "2017-11-09",
+        "songs": [
+          { "id": "dlc-bad-reputation", "title": "Bad Reputation", "artist": "Joan Jett", "year":1980 },
+          { "id": "dlc-blister-in-the-sun", "title": "Blister in the Sun", "artist": "Violent Femmes", "year":1983 }
+        ]
+      },
+      {
+        "id": "back-to-the-90s-01", "name": "Back to the '90s 01", "released": "2017-11-16",
+        "songs": [
+          { "id": "dlc-the-sign", "title": "The Sign", "artist": "Ace of Base", "year":1993 },
+          { "id": "dlc-karma-police", "title": "Karma Police", "artist": "Radiohead", "year":1997 },
+          { "id": "dlc-say-it-aint-so", "title": "Say It Ain't So", "artist": "Weezer", "year":1994 }
+        ]
+      },
+      {
+        "id": "rock-band-10th-anniversary-pack", "name": "Rock Band 10th Anniversary Pack", "released": "2017-11-20",
+        "songs": [
+          { "id": "dlc-hair-trigger", "title": "Hair Trigger", "artist": "The Acro-Brats", "year":2010 },
+          { "id": "dlc-collide", "title": "Collide", "artist": "Anarchy Club", "year":2007 },
+          { "id": "dlc-blood-red-rock", "title": "Blood Red Rock", "artist": "Bang Camaro", "year":2008 },
+          { "id": "dlc-shadowbang-head", "title": "Shadowbang (Head)", "artist": "Bang on a Can All-Stars", "year":2003 },
+          { "id": "dlc-thug-love", "title": "Thug Love", "artist": "Dance for the Dying", "year":2011 },
+          { "id": "dlc-doppelganger", "title": "Doppelgänger", "artist": "Freezepop", "year":2010 },
+          { "id": "dlc-cheat-on-the-church", "title": "Cheat on the Church", "artist": "Graveyard BBQ", "year":2005 },
+          { "id": "dlc-soy-bomb", "title": "Soy Bomb", "artist": "Honest Bob and the Factory-to-Dealer Incentives", "year":2008 },
+          { "id": "dlc-how-wed-look-on-paper", "title": "How We'd Look On Paper", "artist": "The Main Drag", "year":2007 },
+          { "id": "dlc-exploited-and-exposed", "title": "Exploited & Exposed", "artist": "Symbion Project", "year":2010 }
+        ]
+      },
+      {
+        "id": "single-20171121", "name": "Single", "released": "2017-11-21",
+        "songs": [
+          { "id": "dlc-save-a-horse-ride-a-cowboy", "title": "Save a Horse (Ride a Cowboy)", "artist": "Big & Rich", "year":2004 },
+          { "id": "dlc-the-middle", "title": "The Middle", "artist": "Jimmy Eat World", "year":2001 }
+        ]
+      },
+      {
+        "id": "single-20171130", "name": "Single", "released": "2017-11-30",
+        "songs": [
+          { "id": "dlc-twilight-of-the-thunder-god", "title": "Twilight of the Thunder God", "artist": "Amon Amarth", "year":2008 },
+          { "id": "dlc-when-you-were-young", "title": "When You Were Young", "artist": "The Killers", "year":2006 }
+        ]
+      },
+      {
+        "id": "rock-the-charts-01", "name": "Rock the Charts 01", "released": "2017-12-07",
+        "songs": [
+          { "id": "dlc-run", "title": "Run", "artist": "Foo Fighters", "year":2017 },
+          { "id": "dlc-song-3", "title": "Song #3", "artist": "Stone Sour", "year":2017 },
+          { "id": "dlc-the-way-you-used-to-do", "title": "The Way You Used to Do", "artist": "Queens of the Stone Age", "year":2017 }
+        ]
+      },
+      {
+        "id": "off-the-charts-06", "name": "Off the Charts 06", "released": "2017-12-14",
+        "songs": [
+          { "id": "dlc-attention", "title": "Attention", "artist": "Charlie Puth", "year":2017 },
+          { "id": "dlc-sorry-not-sorry", "title": "Sorry Not Sorry", "artist": "Demi Lovato", "year":2017 },
+          { "id": "dlc-thunder", "title": "Thunder", "artist": "Imagine Dragons", "year":2017 },
+          { "id": "dlc-feel-it-still", "title": "Feel It Still", "artist": "Portugal. The Man", "year":2017 }
+        ]
+      },
+      {
+        "id": "single-20171221", "name": "Single", "released": "2017-12-21",
+        "songs": [
+          { "id": "dlc-suffragette-city", "title": "Suffragette City", "artist": "David Bowie", "year":1972 },
+          { "id": "dlc-everlong", "title": "Everlong", "artist": "Foo Fighters", "year":1997 },
+          { "id": "dlc-18-and-life", "title": "18 and Life", "artist": "Skid Row", "year":1989 },
+          { "id": "dlc-plush", "title": "Plush", "artist": "Stone Temple Pilots", "year":1992 }
+        ]
+      },
+      {
+        "id": "new-years-eve-2017", "name": "New Year's Eve 2017", "released": "2017-12-28",
+        "songs": [
+          { "id": "dlc-come-on-eileen-2", "title": "Come On Eileen", "artist": "Dexys Midnight Runners", "year":1982 },
+          { "id": "dlc-hooked-on-a-feeling", "title": "Hooked on a Feeling", "artist": "Blue Swede", "year":1974 },
+          { "id": "dlc-the-final-countdown", "title": "The Final Countdown", "artist": "Europe", "year":1986 }
+        ]
+      },
+      {
+        "id": "single-20180104", "name": "Single", "released": "2018-01-04",
+        "songs": [
+          { "id": "dlc-enjoy-the-silence", "title": "Enjoy the Silence", "artist": "Depeche Mode", "year":1990 },
+          { "id": "dlc-we-got-the-beat", "title": "We Got the Beat", "artist": "The Go-Go's", "year":1981 },
+          { "id": "dlc-torn", "title": "Torn", "artist": "Natalie Imbruglia", "year":1997 }
+        ]
+      },
+      {
+        "id": "discover-la-kroq-locals-only", "name": "Discover LA: KROQ Locals Only", "released": "2018-01-09",
+        "songs": [
+          { "id": "dlc-open-water", "title": "Open Water", "artist": "Assuming We Survive", "year":2016 },
+          { "id": "dlc-shy", "title": "Shy", "artist": "HUNNY", "year":2017 },
+          { "id": "dlc-bloodhands-oh-my-fever", "title": "Bloodhands (Oh My Fever)", "artist": "In the Valley Below", "year":2017 },
+          { "id": "dlc-whos-your-lover", "title": "Who's Your Lover", "artist": "Nightmare Air", "year":2017 },
+          { "id": "dlc-radio", "title": "Radio", "artist": "No Small Children", "year":2017 }
+        ]
+      },
+      {
+        "id": "single-20180111", "name": "Single", "released": "2018-01-11",
+        "songs": [
+          { "id": "dlc-i-remember-you", "title": "I Remember You", "artist": "Skid Row", "year":1989 },
+          { "id": "dlc-here-i-go-again", "title": "Here I Go Again", "artist": "Whitesnake", "year":1987 }
+        ]
+      },
+      {
+        "id": "going-country-10", "name": "Going Country 10", "released": "2018-01-18",
+        "songs": [
+          { "id": "dlc-burnin-it-down", "title": "Burnin' It Down", "artist": "Jason Aldean", "year":2014 },
+          { "id": "dlc-body-like-a-back-road", "title": "Body Like a Back Road", "artist": "Sam Hunt", "year":2017 },
+          { "id": "dlc-that-dont-impress-me-much", "title": "That Don't Impress Me Much", "artist": "Shania Twain", "year":1997 }
+        ]
+      },
+      {
+        "id": "single-20180125", "name": "Single", "released": "2018-01-25",
+        "songs": [
+          { "id": "dlc-lonely-is-the-night", "title": "Lonely Is the Night", "artist": "Billy Squier", "year":1981 },
+          { "id": "dlc-takin-care-of-business", "title": "Takin' Care of Business", "artist": "Bachman–Turner Overdrive", "year":1974 }
+        ]
+      },
+      {
+        "id": "single-20180201", "name": "Single", "released": "2018-02-01",
+        "songs": [
+          { "id": "dlc-a-sky-full-of-stars", "title": "A Sky Full of Stars", "artist": "Coldplay", "year":2014 },
+          { "id": "dlc-live-in-the-moment", "title": "Live in the Moment", "artist": "Portugal. The Man", "year":2017 }
+        ]
+      },
+      {
+        "id": "single-20180208", "name": "Single", "released": "2018-02-08",
+        "songs": [
+          { "id": "dlc-absolutely-story-of-a-girl", "title": "Absolutely (Story of a Girl)", "artist": "Nine Days", "year":2000 },
+          { "id": "dlc-brick-house", "title": "Brick House", "artist": "Commodores", "year":1977 }
+        ]
+      },
+      {
+        "id": "single-20180215", "name": "Single", "released": "2018-02-15",
+        "songs": [
+          { "id": "dlc-slide", "title": "Slide", "artist": "Goo Goo Dolls", "year":1998 },
+          { "id": "dlc-unwell", "title": "Unwell", "artist": "Matchbox Twenty", "year":2002 }
+        ]
+      },
+      {
+        "id": "single-20180222", "name": "Single", "released": "2018-02-22",
+        "songs": [
+          { "id": "dlc-i-dont-want-to-be", "title": "I Don't Want to Be", "artist": "Gavin DeGraw", "year":2003 },
+          { "id": "dlc-broken", "title": "Broken", "artist": "Seether ft. Amy Lee", "year":2004 }
+        ]
+      },
+      {
+        "id": "single-20180301", "name": "Single", "released": "2018-03-01",
+        "songs": [
+          { "id": "dlc-believer", "title": "Believer", "artist": "Imagine Dragons", "year":2017 },
+          { "id": "dlc-two-princes", "title": "Two Princes", "artist": "Spin Doctors", "year":1993 }
+        ]
+      },
+      {
+        "id": "single-20180308", "name": "Single", "released": "2018-03-08",
+        "songs": [
+          { "id": "dlc-all-you-wanted", "title": "All You Wanted", "artist": "Michelle Branch", "year":2001 },
+          { "id": "dlc-unwritten", "title": "Unwritten", "artist": "Natasha Bedingfield", "year":2004 }
+        ]
+      },
+      {
+        "id": "single-20180315", "name": "Single", "released": "2018-03-15",
+        "songs": [
+          { "id": "dlc-bad-company", "title": "Bad Company", "artist": "Bad Company", "year":1974 },
+          { "id": "dlc-roll-to-me", "title": "Roll to Me", "artist": "Del Amitri", "year":1995 }
+        ]
+      },
+      {
+        "id": "single-20180322", "name": "Single", "released": "2018-03-22",
+        "songs": [
+          { "id": "dlc-is-she-really-going-out-with-him", "title": "Is She Really Going Out with Him?", "artist": "Joe Jackson", "year":1978 },
+          { "id": "dlc-cumbersome", "title": "Cumbersome", "artist": "Seven Mary Three", "year":1995 }
+        ]
+      },
+      {
+        "id": "single-20180329", "name": "Single", "released": "2018-03-29",
+        "songs": [
+          { "id": "dlc-stolen-dance", "title": "Stolen Dance", "artist": "Milky Chance", "year":2013 },
+          { "id": "dlc-i-want-you", "title": "I Want You", "artist": "Savage Garden", "year":1997 }
+        ]
+      },
+      {
+        "id": "single-20180405", "name": "Single", "released": "2018-04-05",
+        "songs": [
+          { "id": "dlc-run-around", "title": "Run-Around", "artist": "Blues Traveler", "year":1994 },
+          { "id": "dlc-steal-my-sunshine", "title": "Steal My Sunshine", "artist": "Len", "year":1999 }
+        ]
+      },
+      {
+        "id": "single-20180412", "name": "Single", "released": "2018-04-12",
+        "songs": [
+          { "id": "dlc-torn-in-two", "title": "Torn in Two", "artist": "Breaking Benjamin", "year":2018 },
+          { "id": "dlc-the-heart-from-your-hate", "title": "The Heart from Your Hate", "artist": "Trivium", "year":2017 }
+        ]
+      },
+      {
+        "id": "single-20180419", "name": "Single", "released": "2018-04-19",
+        "songs": [
+          { "id": "dlc-karma-chameleon", "title": "Karma Chameleon", "artist": "Culture Club", "year":1983 },
+          { "id": "dlc-pictures-of-matchstick-men", "title": "Pictures of Matchstick Men", "artist": "Status Quo", "year":1968 }
+        ]
+      },
+      {
+        "id": "single-20180426", "name": "Single", "released": "2018-04-26",
+        "songs": [
+          { "id": "dlc-we-are-family", "title": "We Are Family", "artist": "Sister Sledge", "year":1979 },
+          { "id": "dlc-right-here-right-now", "title": "Right Here, Right Now", "artist": "Jesus Jones", "year":1991 }
+        ]
+      },
+      {
+        "id": "discover-reverbnation-and-firefly-music-festival", "name": "Discover: ReverbNation and Firefly Music Festival", "released": "2018-05-03",
+        "songs": [
+          { "id": "dlc-forget-about-tomorrow", "title": "Forget About Tomorrow", "artist": "The Bergamot", "year":2016 },
+          { "id": "dlc-i-hear-the-dead", "title": "I Hear the Dead", "artist": "Dolly Spartans", "year":2017 },
+          { "id": "dlc-body-like-that", "title": "Body Like That", "artist": "The Eiffels", "year":2018 },
+          { "id": "dlc-vinyl", "title": "Vinyl", "artist": "Fly By Midnight", "year":2018 },
+          { "id": "dlc-shame", "title": "Shame", "artist": "Jocelyn & Chris Arndt", "year":2016 }
+        ]
+      },
+      {
+        "id": "single-20180510", "name": "Single", "released": "2018-05-10",
+        "songs": [
+          { "id": "dlc-hungry-like-the-wolf", "title": "Hungry Like the Wolf", "artist": "Duran Duran", "year":1982 },
+          { "id": "dlc-creep-2", "title": "Creep", "artist": "Radiohead", "year":1993 }
+        ]
+      },
+      {
+        "id": "single-20180517", "name": "Single", "released": "2018-05-17",
+        "songs": [
+          { "id": "dlc-reptilia", "title": "Reptilia", "artist": "The Strokes", "year":2003 },
+          { "id": "dlc-survive", "title": "Survive", "artist": "The Warning", "year":2017 }
+        ]
+      },
+      {
+        "id": "single-20180524", "name": "Single", "released": "2018-05-24",
+        "songs": [
+          { "id": "dlc-bodies", "title": "Bodies", "artist": "Drowning Pool", "year":2001 },
+          { "id": "dlc-higher", "title": "Higher", "artist": "Creed", "year":1999 }
+        ]
+      },
+      {
+        "id": "single-20180531", "name": "Single", "released": "2018-05-31",
+        "songs": [
+          { "id": "dlc-going-under", "title": "Going Under", "artist": "Evanescence", "year":2003 },
+          { "id": "dlc-if-it-means-a-lot-to-you", "title": "If It Means a Lot to You", "artist": "A Day to Remember", "year":2009 }
+        ]
+      },
+      {
+        "id": "single-20180607", "name": "Single", "released": "2018-06-07",
+        "songs": [
+          { "id": "dlc-a-prophecy", "title": "A Prophecy", "artist": "Asking Alexandria", "year":2009 },
+          { "id": "dlc-country-song", "title": "Country Song", "artist": "Seether", "year":2011 }
+        ]
+      },
+      {
+        "id": "single-20180614", "name": "Single", "released": "2018-06-14",
+        "songs": [
+          { "id": "dlc-airbrushed", "title": "Airbrushed", "artist": "Anamanaguchi", "year":2010 },
+          { "id": "dlc-code-monkey", "title": "Code Monkey", "artist": "Jonathan Coulton", "year":2006 }
+        ]
+      },
+      {
+        "id": "single-20180621", "name": "Single", "released": "2018-06-21",
+        "songs": [
+          { "id": "dlc-hey-baby-heres-that-song-you-wanted", "title": "Hey Baby, Here's That Song You Wanted", "artist": "Blessthefall", "year":2009 },
+          { "id": "dlc-relentless-chaos", "title": "Relentless Chaos", "artist": "Miss May I", "year":2010 }
+        ]
+      },
+      {
+        "id": "single-20180628", "name": "Single", "released": "2018-06-28",
+        "songs": [
+          { "id": "dlc-drunken-lullabies", "title": "Drunken Lullabies", "artist": "Flogging Molly", "version": "Live", "year":2010 },
+          { "id": "dlc-bullet-with-a-name", "title": "Bullet with a Name", "artist": "Nonpoint", "year":2005 }
+        ]
+      },
+      {
+        "id": "yacht-rock-01", "name": "Yacht Rock 01", "released": "2018-07-03",
+        "songs": [
+          { "id": "dlc-reminiscing", "title": "Reminiscing", "artist": "Little River Band", "year":1978 },
+          { "id": "dlc-brandy-youre-a-fine-girl", "title": "Brandy (You're a Fine Girl)", "artist": "Looking Glass", "year":1972 },
+          { "id": "dlc-baby-come-back", "title": "Baby Come Back", "artist": "Player", "year":1977 }
+        ]
+      },
+      {
+        "id": "single-20180712", "name": "Single", "released": "2018-07-12",
+        "songs": [
+          { "id": "dlc-burn-it-down-2", "title": "Burn It Down", "artist": "Five Finger Death Punch", "year":2009 },
+          { "id": "dlc-hard-to-see", "title": "Hard to See", "artist": "Five Finger Death Punch", "year":2009 }
+        ]
+      },
+      {
+        "id": "single-20180719", "name": "Single", "released": "2018-07-19",
+        "songs": [
+          { "id": "dlc-all-i-want-2", "title": "All I Want", "artist": "A Day to Remember", "year":2010 },
+          { "id": "dlc-im-made-of-wax-larry-what-are-you-made-of", "title": "I'm Made of Wax, Larry, What Are You Made Of?", "artist": "A Day to Remember", "year":2009 },
+          { "id": "dlc-fake-it", "title": "Fake It", "artist": "Seether", "year":2007 },
+          { "id": "dlc-rise-above-this", "title": "Rise Above This", "artist": "Seether", "year":2007 }
+        ]
+      },
+      {
+        "id": "single-20180726", "name": "Single", "released": "2018-07-26",
+        "songs": [
+          { "id": "dlc-rescue-me-2", "title": "Rescue Me", "artist": "30 Seconds to Mars", "year":2018 },
+          { "id": "dlc-kamikaze", "title": "Kamikaze", "artist": "Walk the Moon", "year":2017 }
+        ]
+      },
+      {
+        "id": "single-20180802", "name": "Single", "released": "2018-08-02",
+        "songs": [
+          { "id": "dlc-give-yourself-a-try", "title": "Give Yourself a Try", "artist": "The 1975", "year":2018 },
+          { "id": "dlc-youngblood", "title": "Youngblood", "artist": "5 Seconds of Summer", "year":2018 }
+        ]
+      },
+      {
+        "id": "single-20180809", "name": "Single", "released": "2018-08-09",
+        "songs": [
+          { "id": "dlc-this-will-be-the-day", "title": "This Will Be the Day", "artist": "Jeff Williams ft. Casey Lee Williams", "year":2013 },
+          { "id": "dlc-the-touch", "title": "The Touch", "artist": "Stan Bush", "year":2007 }
+        ]
+      },
+      {
+        "id": "single-20180816", "name": "Single", "released": "2018-08-16",
+        "songs": [
+          { "id": "dlc-pac-man-fever", "title": "Pac-Man Fever", "artist": "Buckner & Garcia", "year":1999 },
+          { "id": "dlc-tastes-like-kevin-bacon", "title": "Tastes Like Kevin Bacon", "artist": "iwrestledabearonce", "year":2009 },
+          { "id": "dlc-beer", "title": "BEER!!", "artist": "Psychostick", "year":2003 }
+        ]
+      },
+      {
+        "id": "single-20180823", "name": "Single", "released": "2018-08-23",
+        "songs": [
+          { "id": "dlc-broken-2", "title": "Broken", "artist": "lovelytheband", "year":2017 },
+          { "id": "dlc-sober-up", "title": "Sober Up", "artist": "AJR ft. Rivers Cuomo", "year":2017 }
+        ]
+      },
+      {
+        "id": "single-20180830", "name": "Single", "released": "2018-08-30",
+        "songs": [
+          { "id": "dlc-river-of-tuoni", "title": "River of Tuoni", "artist": "Amberian Dawn", "year":2006 },
+          { "id": "dlc-knifeman", "title": "Knifeman", "artist": "The Bronx", "year":2008 },
+          { "id": "dlc-american-dream", "title": "American Dream", "artist": "Silverstein", "year":2009 }
+        ]
+      },
+      {
+        "id": "single-20180906", "name": "Single", "released": "2018-09-06",
+        "songs": [
+          { "id": "dlc-escape-the-pina-colada-song", "title": "Escape (The Piña Colada Song)", "artist": "Rupert Holmes", "year":1979 },
+          { "id": "dlc-red-red-wine", "title": "Red Red Wine", "artist": "UB40", "year":1983 }
+        ]
+      },
+      {
+        "id": "single-20180913", "name": "Single", "released": "2018-09-13",
+        "songs": [
+          { "id": "dlc-pictures-of-girls", "title": "Pictures of Girls", "artist": "Wallows", "year":2018 },
+          { "id": "dlc-simplify", "title": "Simplify", "artist": "Young the Giant", "year":2018 }
+        ]
+      },
+      {
+        "id": "single-20180920", "name": "Single", "released": "2018-09-20",
+        "songs": [
+          { "id": "dlc-dogs-can-grow-beards-all-over", "title": "Dogs Can Grow Beards All Over", "artist": "The Devil Wears Prada", "year":2006 },
+          { "id": "dlc-html-rulez-d00d", "title": "HTML Rulez D00d", "artist": "The Devil Wears Prada", "year":2007 },
+          { "id": "dlc-jamie-all-over", "title": "Jamie All Over", "artist": "Mayday Parade", "year":2009 },
+          { "id": "dlc-when-i-get-home-youre-so-dead", "title": "When I Get Home You're So Dead", "artist": "Mayday Parade", "year":2009 }
+        ]
+      },
+      {
+        "id": "single-20180927", "name": "Single", "released": "2018-09-27",
+        "songs": [
+          { "id": "dlc-unheavenly-creatures", "title": "Unheavenly Creatures", "artist": "Coheed and Cambria", "year":2018 },
+          { "id": "dlc-when-the-curtain-falls", "title": "When the Curtain Falls", "artist": "Greta Van Fleet", "year":2018 }
+        ]
+      },
+      {
+        "id": "single-20181004", "name": "Single", "released": "2018-10-04",
+        "songs": [
+          { "id": "dlc-business-time", "title": "Business Time", "artist": "Flight of the Conchords", "year":2008 },
+          { "id": "dlc-the-most-beautiful-girl-in-the-room", "title": "The Most Beautiful Girl (In the Room)", "artist": "Flight of the Conchords", "year":2008 }
+        ]
+      },
+      {
+        "id": "single-20181011", "name": "Single", "released": "2018-10-11",
+        "songs": [
+          { "id": "dlc-graffiti", "title": "Graffiti", "artist": "Chvrches", "year":2018 },
+          { "id": "dlc-uncomfortable", "title": "Uncomfortable", "artist": "Halestorm", "year":2018 }
+        ]
+      },
+      {
+        "id": "of-mice-and-men-01", "name": "Of Mice & Men 01", "released": "2018-10-18",
+        "songs": [
+          { "id": "dlc-back-to-me", "title": "Back to Me", "artist": "Of Mice & Men", "year":2018 },
+          { "id": "dlc-second-and-sebring", "title": "Second & Sebring", "artist": "Of Mice & Men", "year":2010 },
+          { "id": "dlc-those-in-glass-houses", "title": "Those in Glass Houses", "artist": "Of Mice & Men", "year":2010 }
+        ]
+      },
+      {
+        "id": "single-20181025", "name": "Single", "released": "2018-10-25",
+        "songs": [
+          { "id": "dlc-three-lives", "title": "Three Lives", "artist": "Octavision", "year":2016 },
+          { "id": "dlc-my-demons", "title": "My Demons", "artist": "Starset", "year":2014 }
+        ]
+      },
+      {
+        "id": "single-20181101", "name": "Single", "released": "2018-11-01",
+        "songs": [
+          { "id": "dlc-paralyzer", "title": "Paralyzer", "artist": "Finger Eleven", "year":2007 },
+          { "id": "dlc-australia", "title": "Australia", "artist": "The Shins", "year":2007 },
+          { "id": "dlc-little-black-backpack-09", "title": "Little Black Backpack '09", "artist": "Stroke 9", "year":2010 },
+          { "id": "dlc-time-to-say-goodbye", "title": "Time to Say Goodbye", "artist": "Jeff Williams ft. Casey Lee Williams", "year":2014 }
+        ]
+      },
+      {
+        "id": "discover-reverbnation-01", "name": "Discover: ReverbNation 01", "released": "2018-11-08",
+        "songs": [
+          { "id": "dlc-thinking-emoji", "title": "Thinking Emoji", "artist": "Barely March", "year":2018 },
+          { "id": "dlc-love-that-hurts", "title": "Love That Hurts", "artist": "PREACHERVAN", "year":2018 },
+          { "id": "dlc-lets-just-dance", "title": "Let's Just Dance", "artist": "Ships Have Sailed", "year":2018 },
+          { "id": "dlc-save-yourself", "title": "Save Yourself", "artist": "tiLLie", "year":2017 }
+        ]
+      },
+      {
+        "id": "band-of-horses-01", "name": "Band of Horses 01", "released": "2018-11-15",
+        "songs": [
+          { "id": "dlc-is-there-a-ghost", "title": "Is There a Ghost", "artist": "Band of Horses", "year":2007 },
+          { "id": "dlc-no-ones-gonna-love-you", "title": "No One's Gonna Love You", "artist": "Band of Horses", "year":2007 },
+          { "id": "dlc-the-funeral", "title": "The Funeral", "artist": "Band of Horses", "year":2006 }
+        ]
+      },
+      {
+        "id": "single-20181120", "name": "Single", "released": "2018-11-20",
+        "songs": [
+          { "id": "dlc-one-step-closer", "title": "One Step Closer", "artist": "Linkin Park", "year":2000 },
+          { "id": "dlc-come-out-and-play-keep-em-separated", "title": "Come Out and Play (Keep 'Em Separated)", "artist": "The Offspring", "year":1994 }
+        ]
+      },
+      {
+        "id": "single-20181129", "name": "Single", "released": "2018-11-29",
+        "songs": [
+          { "id": "dlc-natural", "title": "Natural", "artist": "Imagine Dragons", "year":2018 },
+          { "id": "dlc-girls-like-you", "title": "Girls Like You", "artist": "Maroon 5", "year":2017 }
+        ]
+      },
+      {
+        "id": "single-20181206", "name": "Single", "released": "2018-12-06",
+        "songs": [
+          { "id": "dlc-crazy-on-you", "title": "Crazy on You", "artist": "Heart", "year":1976 },
+          { "id": "dlc-magic-man", "title": "Magic Man", "artist": "Heart", "year":1976 }
+        ]
+      },
+      {
+        "id": "single-20181213", "name": "Single", "released": "2018-12-13",
+        "songs": [
+          { "id": "dlc-lose-it", "title": "Lose It", "artist": "Kane Brown", "year":2018 },
+          { "id": "dlc-hotel-key", "title": "Hotel Key", "artist": "Old Dominion", "year":2017 }
+        ]
+      },
+      {
+        "id": "single-20181220", "name": "Single", "released": "2018-12-20",
+        "songs": [
+          { "id": "dlc-never-let-you-go-09", "title": "Never Let You Go '09", "artist": "Third Eye Blind", "year":2009 },
+          { "id": "dlc-semi-charmed-life-09", "title": "Semi Charmed Life '09", "artist": "Third Eye Blind", "year":2009 },
+          { "id": "dlc-99", "title": "99", "artist": "Barns Courtney", "year":2018 },
+          { "id": "dlc-music-is-worth-living-for", "title": "Music Is Worth Living For", "artist": "Andrew W.K.", "year":2018 }
+        ]
+      },
+      {
+        "id": "single-20190103", "name": "Single", "released": "2019-01-03",
+        "songs": [
+          { "id": "dlc-peace-sells", "title": "Peace Sells", "artist": "Megadeth", "year":1986 },
+          { "id": "dlc-angel-of-death", "title": "Angel of Death", "artist": "Slayer", "year":1986 }
+        ]
+      },
+      {
+        "id": "single-20190110", "name": "Single", "released": "2019-01-10",
+        "songs": [
+          { "id": "dlc-starlight", "title": "Starlight", "artist": "BABYMETAL", "year":2018 },
+          { "id": "dlc-when-legends-rise", "title": "When Legends Rise", "artist": "Godsmack", "year":2018 }
+        ]
+      },
+      {
+        "id": "single-20190117", "name": "Single", "released": "2019-01-17",
+        "songs": [
+          { "id": "dlc-forever-in-your-hands", "title": "Forever in Your Hands", "artist": "All That Remains", "year":2008 },
+          { "id": "dlc-hey-there-mr-brooks", "title": "Hey There Mr. Brooks", "artist": "Asking Alexandria", "year":2009 },
+          { "id": "dlc-remedy-2", "title": "Remedy", "artist": "Seether", "year":2005 }
+        ]
+      },
+      {
+        "id": "single-20190124", "name": "Single", "released": "2019-01-24",
+        "songs": [
+          { "id": "dlc-learn-to-fly", "title": "Learn to Fly", "artist": "Foo Fighters", "year":1999 },
+          { "id": "dlc-the-hand-that-feeds", "title": "The Hand That Feeds", "artist": "Nine Inch Nails", "year":2005 }
+        ]
+      },
+      {
+        "id": "single-20190131", "name": "Single", "released": "2019-01-31",
+        "songs": [
+          { "id": "dlc-shame-2", "title": "Shame", "artist": "Elle King", "year":2018 },
+          { "id": "dlc-body-talks", "title": "Body Talks", "artist": "The Struts", "year":2018 }
+        ]
+      },
+      {
+        "id": "single-20190207", "name": "Single", "released": "2019-02-07",
+        "songs": [
+          { "id": "dlc-gasoline-2", "title": "Gasoline", "artist": "The Bouncing Souls", "year":2010 },
+          { "id": "dlc-the-triumph", "title": "The Triumph", "artist": "Jeff Williams ft. Casey Lee Williams", "year":2018 },
+          { "id": "dlc-lady-in-a-blue-dress", "title": "Lady in a Blue Dress", "artist": "Senses Fail", "year":2004 }
+        ]
+      },
+      {
+        "id": "single-20190214", "name": "Single", "released": "2019-02-14",
+        "songs": [
+          { "id": "dlc-push", "title": "Push", "artist": "Matchbox Twenty", "year":1996 },
+          { "id": "dlc-the-reason", "title": "The Reason", "artist": "Hoobastank", "year":2004 }
+        ]
+      },
+      {
+        "id": "single-20190221", "name": "Single", "released": "2019-02-21",
+        "songs": [
+          { "id": "dlc-wagon-wheel", "title": "Wagon Wheel", "artist": "Darius Rucker", "year":2013 },
+          { "id": "dlc-bitch", "title": "Bitch", "artist": "Meredith Brooks", "year":1997 }
+        ]
+      },
+      {
+        "id": "single-20190228", "name": "Single", "released": "2019-02-28",
+        "songs": [
+          { "id": "dlc-farewell-mona-lisa", "title": "Farewell, Mona Lisa", "artist": "The Dillinger Escape Plan", "year":2010 },
+          { "id": "dlc-bleed", "title": "Bleed", "artist": "Meshuggah", "year":2008 },
+          { "id": "dlc-and-delinquents", "title": "[&] Delinquents", "artist": "Woe, Is Me", "year":2010 }
+        ]
+      },
+      {
+        "id": "bring-me-the-horizon-01", "name": "Bring Me the Horizon 01", "released": "2019-03-07",
+        "songs": [
+          { "id": "dlc-drown", "title": "Drown", "artist": "Bring Me the Horizon", "year":2015 },
+          { "id": "dlc-mantra", "title": "MANTRA", "artist": "Bring Me the Horizon", "year":2019 },
+          { "id": "dlc-pray-for-plagues", "title": "Pray for Plagues", "artist": "Bring Me the Horizon", "year":2006 }
+        ]
+      },
+      {
+        "id": "single-20190314", "name": "Single", "released": "2019-03-14",
+        "songs": [
+          { "id": "dlc-paradise", "title": "Paradise", "artist": "Coldplay", "year":2011 },
+          { "id": "dlc-uma-thurman", "title": "Uma Thurman", "artist": "Fall Out Boy", "year":2014 }
+        ]
+      },
+      {
+        "id": "single-20190321", "name": "Single", "released": "2019-03-21",
+        "songs": [
+          { "id": "dlc-superposition", "title": "Superposition", "artist": "Young the Giant", "year":2018 },
+          { "id": "dlc-when-the-seasons-change", "title": "When the Seasons Change", "artist": "Five Finger Death Punch", "year":2018 }
+        ]
+      },
+      {
+        "id": "single-20190328", "name": "Single", "released": "2019-03-28",
+        "songs": [
+          { "id": "dlc-lemon-meringue-tie", "title": "Lemon Meringue Tie", "artist": "Dance Gavin Dance", "year":2007 },
+          { "id": "dlc-caraphernelia", "title": "Caraphernelia", "artist": "Pierce the Veil", "year":2010 },
+          { "id": "dlc-battle-royale", "title": "Battle Royale", "artist": "The Word Alive", "year":2009 }
+        ]
+      },
+      {
+        "id": "single-20190404", "name": "Single", "released": "2019-04-04",
+        "songs": [
+          { "id": "dlc-s-o-s", "title": "S.O.S.", "artist": "The Glorious Sons", "year":2017 },
+          { "id": "dlc-do-your-worst", "title": "Do Your Worst", "artist": "Rival Sons", "year":2019 }
+        ]
+      },
+      {
+        "id": "single-20190411", "name": "Single", "released": "2019-04-11",
+        "songs": [
+          { "id": "dlc-if-you-cant-hang", "title": "If You Can't Hang", "artist": "Sleeping With Sirens", "year":2011 },
+          { "id": "dlc-the-attitude-song", "title": "The Attitude Song", "artist": "Steve Vai", "year":1984 },
+          { "id": "dlc-seven-2", "title": "Seven", "artist": "Sunny Day Real Estate", "year":1994 }
+        ]
+      },
+      {
+        "id": "single-20190418", "name": "Single", "released": "2019-04-18",
+        "songs": [
+          { "id": "dlc-im-gonna-be-500-miles", "title": "I'm Gonna Be (500 Miles)", "artist": "The Proclaimers", "year":1988 },
+          { "id": "dlc-la-bamba", "title": "La Bamba", "artist": "Los Lobos", "year":1987 }
+        ]
+      },
+      {
+        "id": "single-20190425", "name": "Single", "released": "2019-04-25",
+        "songs": [
+          { "id": "dlc-do-not-disturb", "title": "Do Not Disturb", "artist": "Halestorm", "year":2018 },
+          { "id": "dlc-flag-in-the-ground", "title": "Flag in the Ground", "artist": "Sonata Arctica", "year":2009 },
+          { "id": "dlc-disengage", "title": "Disengage", "artist": "Suicide Silence", "year":2009 }
+        ]
+      },
+      {
+        "id": "single-20190502", "name": "Single", "released": "2019-05-02",
+        "songs": [
+          { "id": "dlc-hold-on-2", "title": "Hold On", "artist": "All That Remains", "year":2010 },
+          { "id": "dlc-the-gun-show", "title": "The Gun Show", "artist": "In This Moment", "year":2010 },
+          { "id": "dlc-harmony-hall", "title": "Harmony Hall", "artist": "Vampire Weekend", "year":2019 }
+        ]
+      },
+      {
+        "id": "single-20190509", "name": "Single", "released": "2019-05-09",
+        "songs": [
+          { "id": "dlc-its-complicated", "title": "It's Complicated", "artist": "A Day to Remember", "year":2010 },
+          { "id": "dlc-longshot", "title": "Longshot", "artist": "Catfish and the Bottlemen", "year":2019 }
+        ]
+      },
+      {
+        "id": "single-20190516", "name": "Single", "released": "2019-05-16",
+        "songs": [
+          { "id": "dlc-nemesis", "title": "Nemesis", "artist": "Arch Enemy", "year":2005 },
+          { "id": "dlc-over-my-head", "title": "Over My Head", "artist": "Judah & the Lion", "year":2019 },
+          { "id": "dlc-night-on-bald-mountain-mussorgsky", "title": "Night on Bald Mountain (Mussorgsky)", "artist": "Paul Henry Smith & The Fauxharmonic Orchestra", "year":2010 }
+        ]
+      },
+      {
+        "id": "single-20190523", "name": "Single", "released": "2019-05-23",
+        "songs": [
+          { "id": "dlc-the-serpentine-offering", "title": "The Serpentine Offering", "artist": "Dimmu Borgir", "year":2007 },
+          { "id": "dlc-salvation", "title": "Salvation", "artist": "The Strumbellas", "year":2019 }
+        ]
+      },
+      {
+        "id": "single-20190530", "name": "Single", "released": "2019-05-30",
+        "songs": [
+          { "id": "dlc-you-only-live-once", "title": "You Only Live Once", "artist": "Suicide Silence", "year":2011 },
+          { "id": "dlc-tourniquet", "title": "Tourniquet", "artist": "Breaking Benjamin", "year":2018 }
+        ]
+      },
+      {
+        "id": "single-20190606", "name": "Single", "released": "2019-06-06",
+        "songs": [
+          { "id": "dlc-the-waiting-one", "title": "The Waiting One", "artist": "All That Remains", "year":2010 },
+          { "id": "dlc-when-am-i-gonna-lose-you", "title": "When Am I Gonna Lose You", "artist": "Local Natives", "year":2019 },
+          { "id": "dlc-wake-up", "title": "Wake Up", "artist": "Suicide Silence", "year":2009 }
+        ]
+      },
+      {
+        "id": "single-20190613", "name": "Single", "released": "2019-06-13",
+        "songs": [
+          { "id": "dlc-the-difference-between-medicine-and-poison-is-in-t", "title": "The Difference Between Medicine and Poison is in the Dose", "artist": "Circa Survive", "year":2007 },
+          { "id": "dlc-if-im-james-dean-youre-audrey-hepburn", "title": "If I'm James Dean, You're Audrey Hepburn", "artist": "Sleeping With Sirens", "year":2010 }
+        ]
+      },
+      {
+        "id": "single-20190620", "name": "Single", "released": "2019-06-20",
+        "songs": [
+          { "id": "dlc-berzerker", "title": "Berzerker", "artist": "After the Burial", "year":2009 },
+          { "id": "dlc-we-are-not-anonymous", "title": "We Are Not Anonymous", "artist": "Unearth", "year":2008 }
+        ]
+      },
+      {
+        "id": "single-20190627", "name": "Single", "released": "2019-06-27",
+        "songs": [
+          { "id": "dlc-shallow-waters", "title": "Shallow Waters", "artist": "Amberian Dawn", "year":2009 },
+          { "id": "dlc-lexington-joey-pea-pot-with-a-monkey-face", "title": "Lexington (Joey Pea-Pot With a Monkey Face)", "artist": "Chiodos", "year":2007 }
+        ]
+      },
+      {
+        "id": "single-20190702", "name": "Single", "released": "2019-07-02",
+        "songs": [
+          { "id": "dlc-sucker", "title": "Sucker", "artist": "Jonas Brothers", "year":2019 },
+          { "id": "dlc-high-hopes", "title": "High Hopes", "artist": "Panic! at the Disco", "year":2018 }
+        ]
+      },
+      {
+        "id": "single-20190711", "name": "Single", "released": "2019-07-11",
+        "songs": [
+          { "id": "dlc-days-without", "title": "Days Without", "artist": "All That Remains", "year":2008 },
+          { "id": "dlc-change", "title": "Change", "artist": "The Revivalists", "year":2018 },
+          { "id": "dlc-kick-some-ass-09", "title": "Kick Some Ass '09", "artist": "Stroke 9", "year":2010 }
+        ]
+      },
+      {
+        "id": "single-20190718", "name": "Single", "released": "2019-07-18",
+        "songs": [
+          { "id": "dlc-100-bad-days", "title": "100 Bad Days", "artist": "AJR", "year":2019 },
+          { "id": "dlc-caves", "title": "Caves", "artist": "Chiodos", "year":2010 },
+          { "id": "dlc-requiem-for-a-dying-song", "title": "Requiem for a Dying Song", "artist": "Flogging Molly", "year":2008 }
+        ]
+      },
+      {
+        "id": "single-20190725", "name": "Single", "released": "2019-07-25",
+        "songs": [
+          { "id": "dlc-for-we-are-many", "title": "For We Are Many", "artist": "All That Remains", "year":2010 },
+          { "id": "dlc-obfuscation", "title": "Obfuscation", "artist": "Between the Buried and Me", "year":2009 },
+          { "id": "dlc-alligator", "title": "Alligator", "artist": "Of Monsters and Men", "year":2019 }
+        ]
+      },
+      {
+        "id": "single-20190801", "name": "Single", "released": "2019-08-01",
+        "songs": [
+          { "id": "dlc-the-plot-to-bomb-the-panhandle", "title": "The Plot to Bomb the Panhandle", "artist": "A Day to Remember", "year":2007 },
+          { "id": "dlc-the-final-episode-lets-change-the-channel", "title": "The Final Episode (Let's Change the Channel)", "artist": "Asking Alexandria", "year":2009 },
+          { "id": "dlc-blame-it-on-my-youth", "title": "Blame It on My Youth", "artist": "Blink-182", "year":2019 }
+        ]
+      },
+      {
+        "id": "single-20190808", "name": "Single", "released": "2019-08-08",
+        "songs": [
+          { "id": "dlc-undone", "title": "Undone", "artist": "All That Remains", "year":2008 },
+          { "id": "dlc-very-busy-people", "title": "Very Busy People", "artist": "The Limousines", "year":2010 },
+          { "id": "dlc-gloria", "title": "Gloria", "artist": "The Lumineers", "year":2019 }
+        ]
+      },
+      {
+        "id": "single-20190815", "name": "Single", "released": "2019-08-15",
+        "songs": [
+          { "id": "dlc-have-faith-in-me", "title": "Have Faith in Me", "artist": "A Day to Remember", "year":2009 },
+          { "id": "dlc-hurt", "title": "Hurt", "artist": "Oliver Tree", "year":2019 },
+          { "id": "dlc-jumpers", "title": "Jumpers", "artist": "Sleater-Kinney", "year":2005 }
+        ]
+      },
+      {
+        "id": "single-20190822", "name": "Single", "released": "2019-08-22",
+        "songs": [
+          { "id": "dlc-battles-and-brotherhood", "title": "Battles and Brotherhood", "artist": "3 Inches of Blood", "year":2009 },
+          { "id": "dlc-missed-connection", "title": "Missed Connection", "artist": "The Head and the Heart", "year":2019 },
+          { "id": "dlc-the-hounds-of-anubis", "title": "The Hounds of Anubis", "artist": "The Word Alive", "year":2010 }
+        ]
+      },
+      {
+        "id": "single-20190829", "name": "Single", "released": "2019-08-29",
+        "songs": [
+          { "id": "dlc-robots-may-break-your-heart", "title": "Robots May Break Your Heart", "artist": "Riverboat Gamblers", "year":2008 },
+          { "id": "dlc-entertain", "title": "Entertain", "artist": "Sleater-Kinney", "year":2005 }
+        ]
+      },
+      {
+        "id": "single-20190905", "name": "Single", "released": "2019-09-05",
+        "songs": [
+          { "id": "dlc-old-town-road", "title": "Old Town Road", "artist": "Lil Nas X ft. Billy Ray Cyrus", "version": "Remix", "year":2019 }
+        ]
+      },
+      {
+        "id": "single-20190912", "name": "Single", "released": "2019-09-12",
+        "songs": [
+          { "id": "dlc-21", "title": "21", "artist": "H.E.R.", "year":2019 },
+          { "id": "dlc-buster-voodoo", "title": "Buster Voodoo", "artist": "Rodrigo y Gabriela", "year":2009 }
+        ]
+      },
+      {
+        "id": "single-20190919", "name": "Single", "released": "2019-09-19",
+        "songs": [
+          { "id": "dlc-sugar-honey-ice-and-tea", "title": "sugar honey ice & tea", "artist": "Bring Me the Horizon", "year":2019 },
+          { "id": "dlc-when-im-gone-2", "title": "When I'm Gone", "artist": "Dirty Honey", "year":2019 }
+        ]
+      },
+      {
+        "id": "single-20190926", "name": "Single", "released": "2019-09-26",
+        "songs": [
+          { "id": "dlc-highway-to-oblivion", "title": "Highway to Oblivion", "artist": "DragonForce", "year":2019 },
+          { "id": "dlc-for-the-love-of-god", "title": "For the Love of God", "artist": "Steve Vai", "version": "Live", "year":2009 }
+        ]
+      },
+      {
+        "id": "single-20191003", "name": "Single", "released": "2019-10-03",
+        "songs": [
+          { "id": "dlc-the-mob-goes-wild", "title": "The Mob Goes Wild", "artist": "Clutch", "year":2004 },
+          { "id": "dlc-this-city-made-us", "title": "This City Made Us", "artist": "The Protomen", "year":2015 }
+        ]
+      },
+      {
+        "id": "4th-anniversary-free-dlc-pack", "name": "4th Anniversary Free DLC Pack", "released": "2019-10-10",
+        "songs": [
+          { "id": "dlc-two-shots", "title": "Two Shots", "artist": "Duck & Cover", "year":2019 },
+          { "id": "dlc-dont-let-her-go", "title": "Don't Let Her Go", "artist": "Newfane", "year":2019 },
+          { "id": "dlc-time-for-crime", "title": "Time for Crime", "artist": "ORION", "year":2019 },
+          { "id": "dlc-fall-apart", "title": "Fall Apart", "artist": "Shocked Laura", "year":2019 }
+        ]
+      },
+      {
+        "id": "single-20191017", "name": "Single", "released": "2019-10-17",
+        "songs": [
+          { "id": "dlc-blue-on-black", "title": "Blue on Black", "artist": "Five Finger Death Punch", "year":2018 },
+          { "id": "dlc-trouble", "title": "Trouble", "artist": "Five Finger Death Punch", "year":2017 }
+        ]
+      },
+      {
+        "id": "single-20191024", "name": "Single", "released": "2019-10-24",
+        "songs": [
+          { "id": "dlc-youre-gonna-say-yeah", "title": "You're Gonna Say Yeah!", "artist": "Hushpuppies", "year":2005 },
+          { "id": "dlc-might-be-right", "title": "Might Be Right", "artist": "White Reaper", "year":2019 }
+        ]
+      },
+      {
+        "id": "single-20191031", "name": "Single", "released": "2019-10-31",
+        "songs": [
+          { "id": "dlc-feed-my-frankenstein", "title": "Feed My Frankenstein", "artist": "Alice Cooper", "year":1991 },
+          { "id": "dlc-unsainted", "title": "Unsainted", "artist": "Slipknot", "year":2019 }
+        ]
+      },
+      {
+        "id": "single-20191107", "name": "Single", "released": "2019-11-07",
+        "songs": [
+          { "id": "dlc-champion", "title": "CHAMPION", "artist": "Bishop Briggs", "year":2019 },
+          { "id": "dlc-good-things-fall-apart", "title": "Good Things Fall Apart", "artist": "Illenium & Jon Bellion", "year":2019 }
+        ]
+      },
+      {
+        "id": "single-20191114", "name": "Single", "released": "2019-11-14",
+        "songs": [
+          { "id": "dlc-sequestered-in-memphis", "title": "Sequestered in Memphis", "artist": "The Hold Steady", "year":2008 },
+          { "id": "dlc-youre-a-wolf", "title": "You're A Wolf", "artist": "Sea Wolf", "year":2007 }
+        ]
+      },
+      {
+        "id": "single-20191121", "name": "Single", "released": "2019-11-21",
+        "songs": [
+          { "id": "dlc-dear-insanity", "title": "Dear Insanity", "artist": "Asking Alexandria", "year":2011 },
+          { "id": "dlc-morte-et-dabo", "title": "Morte et Dabo", "artist": "Asking Alexandria", "year":2011 }
+        ]
+      },
+      {
+        "id": "the-riff-pack", "name": "The Riff Pack", "released": "2019-11-26",
+        "songs": [
+          { "id": "dlc-back-foot", "title": "Back Foot", "artist": "Dinosaur Pile-Up", "year":2019 },
+          { "id": "dlc-welcome-home", "title": "Welcome Home", "artist": "Hellyeah", "year":2019 },
+          { "id": "dlc-taste-of-regret", "title": "Taste of Regret", "artist": "Of Mice & Men", "year":2019 }
+        ]
+      },
+      {
+        "id": "the-new-rock-pack", "name": "The New Rock Pack", "released": "2019-12-05",
+        "songs": [
+          { "id": "dlc-prom-queen", "title": "Prom Queen", "artist": "Beach Bunny", "year":2018 },
+          { "id": "dlc-panic-attack", "title": "Panic Attack", "artist": "The Glorious Sons", "year":2019 },
+          { "id": "dlc-16", "title": "16", "artist": "Highly Suspect", "year":2019 }
+        ]
+      },
+      {
+        "id": "wax-eclectic-pack", "name": "Wax Eclectic Pack", "released": "2019-12-12",
+        "songs": [
+          { "id": "dlc-crush", "title": "Crush", "artist": "Dave Matthews Band", "year":1998 },
+          { "id": "dlc-blind-leading-the-blind", "title": "Blind Leading the Blind", "artist": "Mumford & Sons", "year":2019 },
+          { "id": "dlc-one-kind-of-solomon", "title": "One Kind of Solomon", "artist": "The New Pornographers", "year":2019 }
+        ]
+      },
+      {
+        "id": "headliners-pack", "name": "Headliners Pack", "released": "2019-12-19",
+        "songs": [
+          { "id": "dlc-bad-guy", "title": "bad guy", "artist": "Billie Eilish", "year":2019 },
+          { "id": "dlc-orphans", "title": "Orphans", "artist": "Coldplay", "year":2019 },
+          { "id": "dlc-take-what-you-want", "title": "Take What You Want", "artist": "Post Malone ft. Ozzy Osbourne & Travis Scott", "year":2019 }
+        ]
+      },
+      {
+        "id": "single-20200109", "name": "Single", "released": "2020-01-09",
+        "songs": [
+          { "id": "dlc-father-of-all", "title": "Father of All...", "artist": "Green Day", "year":2020 },
+          { "id": "dlc-the-end-of-the-game", "title": "The End of the Game", "artist": "Weezer", "year":2020 }
+        ]
+      },
+      {
+        "id": "single-20200116", "name": "Single", "released": "2020-01-16",
+        "songs": [
+          { "id": "dlc-young-bloods", "title": "Young Bloods", "artist": "The Bronx", "year":2008 },
+          { "id": "dlc-i-just-wanna-shine", "title": "I Just Wanna Shine", "artist": "Fitz and the Tantrums", "year":2019 }
+        ]
+      },
+      {
+        "id": "single-20200123", "name": "Single", "released": "2020-01-23",
+        "songs": [
+          { "id": "dlc-all-the-way-stay", "title": "All the Way (Stay)", "artist": "Jimmy Eat World", "year":2019 },
+          { "id": "dlc-chelsea", "title": "Chelsea", "artist": "The Summer Set", "year":2009 }
+        ]
+      },
+      {
+        "id": "single-20200130", "name": "Single", "released": "2020-01-30",
+        "songs": [
+          { "id": "dlc-circles-2", "title": "Circles", "artist": "Post Malone", "year":2019 },
+          { "id": "dlc-can-you-tell", "title": "Can You Tell", "artist": "Ra Ra Riot", "year":2008 }
+        ]
+      },
+      {
+        "id": "simple-plan-01", "name": "Simple Plan 01", "released": "2020-02-06",
+        "songs": [
+          { "id": "dlc-addicted", "title": "Addicted", "artist": "Simple Plan", "year":2002 },
+          { "id": "dlc-welcome-to-my-life", "title": "Welcome to My Life", "artist": "Simple Plan", "year":2004 },
+          { "id": "dlc-where-i-belong", "title": "Where I Belong", "artist": "Simple Plan & State Champs feat. We the Kings", "year":2019 }
+        ]
+      },
+      {
+        "id": "single-20200213", "name": "Single", "released": "2020-02-13",
+        "songs": [
+          { "id": "dlc-no-more-mr-nice-guy", "title": "No More Mr. Nice Guy", "artist": "Alice Cooper", "year":1973 },
+          { "id": "dlc-mechanical-love", "title": "Mechanical Love", "artist": "In This Moment", "year":2008 }
+        ]
+      },
+      {
+        "id": "single-20200220", "name": "Single", "released": "2020-02-20",
+        "songs": [
+          { "id": "dlc-50-000-unstoppable-watts", "title": "50,000 Unstoppable Watts", "artist": "Clutch", "year":2009 },
+          { "id": "dlc-hanuman", "title": "Hanuman", "artist": "Rodrigo y Gabriela", "year":2009 }
+        ]
+      },
+      {
+        "id": "single-20200227", "name": "Single", "released": "2020-02-27",
+        "songs": [
+          { "id": "dlc-inside-out-2", "title": "Inside Out", "artist": "Five Finger Death Punch", "year":2020 },
+          { "id": "dlc-novocaine", "title": "Novocaine", "artist": "The Unlikely Candidates", "year":2019 }
+        ]
+      },
+      {
+        "id": "single-20200305", "name": "Single", "released": "2020-03-05",
+        "songs": [
+          { "id": "dlc-sticks-and-bricks", "title": "Sticks & Bricks", "artist": "A Day to Remember", "year":2010 },
+          { "id": "dlc-5678", "title": "5678", "artist": "Fake Problems", "year":2010 }
+        ]
+      },
+      {
+        "id": "single-20200312", "name": "Single", "released": "2020-03-12",
+        "songs": [
+          { "id": "dlc-mordecai", "title": "Mordecai", "artist": "Between the Buried and Me", "year":2003 },
+          { "id": "dlc-icarus-lives", "title": "Icarus Lives", "artist": "Periphery", "year":2010 }
+        ]
+      },
+      {
+        "id": "single-20200319", "name": "Single", "released": "2020-03-19",
+        "songs": [
+          { "id": "dlc-the-best", "title": "The Best", "artist": "AWOLNATION", "year":2019 },
+          { "id": "dlc-colors", "title": "Colors", "artist": "Black Pumas", "year":2019 }
+        ]
+      },
+      {
+        "id": "single-20200326", "name": "Single", "released": "2020-03-26",
+        "songs": [
+          { "id": "dlc-some-kind-of-disaster", "title": "Some Kind of Disaster", "artist": "All Time Low", "year":2020 },
+          { "id": "dlc-better-off-this-way", "title": "Better Off This Way", "artist": "A Day to Remember", "year":2010 }
+        ]
+      },
+      {
+        "id": "single-20200402", "name": "Single", "released": "2020-04-02",
+        "songs": [
+          { "id": "dlc-abigail", "title": "Abigail", "artist": "Motionless in White", "year":2010 },
+          { "id": "dlc-approach-the-podium", "title": "Approach the Podium", "artist": "Winds of Plague", "year":2009 }
+        ]
+      },
+      {
+        "id": "single-20200409", "name": "Single", "released": "2020-04-09",
+        "songs": [
+          { "id": "dlc-dont-start-now", "title": "Don't Start Now", "artist": "Dua Lipa", "year":2019 },
+          { "id": "dlc-simmer", "title": "Simmer", "artist": "Hayley Williams", "year":2020 }
+        ]
+      },
+      {
+        "id": "single-20200416", "name": "Single", "released": "2020-04-16",
+        "songs": [
+          { "id": "dlc-boy", "title": "Boy", "artist": "Ra Ra Riot", "year":2010 },
+          { "id": "dlc-one-man-band", "title": "One Man Band", "artist": "Old Dominion", "year":2019 }
+        ]
+      },
+      {
+        "id": "single-20200423", "name": "Single", "released": "2020-04-23",
+        "songs": [
+          { "id": "dlc-juice", "title": "Juice", "artist": "Lizzo", "year":2019 },
+          { "id": "dlc-bad-decisions", "title": "Bad Decisions", "artist": "The Strokes", "year":2020 }
+        ]
+      },
+      {
+        "id": "single-20200430", "name": "Single", "released": "2020-04-30",
+        "songs": [
+          { "id": "dlc-alive-and-kicking", "title": "Alive and Kicking", "artist": "Nonpoint", "year":2005 },
+          { "id": "dlc-born-to-be-wild", "title": "Born to Be Wild", "artist": "Steppenwolf", "year":1968 }
+        ]
+      },
+      {
+        "id": "single-20200507", "name": "Single", "released": "2020-05-07",
+        "songs": [
+          { "id": "dlc-rolling-7s", "title": "Rolling 7s", "artist": "Dirty Honey", "year":2019 },
+          { "id": "dlc-special-effects", "title": "Special Effects", "artist": "Freezepop", "year":2010 }
+        ]
+      },
+      {
+        "id": "single-20200514", "name": "Single", "released": "2020-05-14",
+        "songs": [
+          { "id": "dlc-reckless-and-relentless", "title": "Reckless & Relentless", "artist": "Asking Alexandria", "year":2011 },
+          { "id": "dlc-arcaedion", "title": "Arcaedion", "artist": "Children of Nova", "year":2009 }
+        ]
+      },
+      {
+        "id": "single-20200521", "name": "Single", "released": "2020-05-21",
+        "songs": [
+          { "id": "dlc-glycerine", "title": "Glycerine", "artist": "Bush", "year":1994 },
+          { "id": "dlc-with-arms-wide-open", "title": "With Arms Wide Open", "artist": "Creed", "year":1999 }
+        ]
+      },
+      {
+        "id": "single-20200528", "name": "Single", "released": "2020-05-28",
+        "songs": [
+          { "id": "dlc-be-careful-what-you-wish-for", "title": "Be Careful What You Wish For", "artist": "Memphis May Fire", "year":2010 },
+          { "id": "dlc-hook-line-and-sinner", "title": "Hook, Line and Sinner", "artist": "Texas in July", "year":2009 }
+        ]
+      },
+      {
+        "id": "single-20200604", "name": "Single", "released": "2020-06-04",
+        "songs": [
+          { "id": "dlc-far-away", "title": "Far Away", "artist": "Breaking Benjamin ft. Scooter Ward of COLD", "year":2020 },
+          { "id": "dlc-level-of-concern", "title": "Level of Concern", "artist": "Twenty One Pilots", "year":2020 }
+        ]
+      },
+      {
+        "id": "single-20200611", "name": "Single", "released": "2020-06-11",
+        "songs": [
+          { "id": "dlc-where-were-you", "title": "Where Were You?", "artist": "Every Avenue", "year":2008 },
+          { "id": "dlc-falling", "title": "Falling", "artist": "Trevor Daniel", "year":2020 }
+        ]
+      },
+      {
+        "id": "single-20200618", "name": "Single", "released": "2020-06-18",
+        "songs": [
+          { "id": "dlc-i-think-were-alone-now", "title": "I Think We're Alone Now", "artist": "Billie Joe Armstrong", "year":2020 },
+          { "id": "dlc-van-horn", "title": "Van Horn", "artist": "Saint Motel", "year":2019 }
+        ]
+      },
+      {
+        "id": "single-20200625", "name": "Single", "released": "2020-06-25",
+        "songs": [
+          { "id": "dlc-dark-horse", "title": "Dark Horse", "artist": "Converge", "year":2009 },
+          { "id": "dlc-popular-monster", "title": "Popular Monster", "artist": "Falling In Reverse", "year":2019 }
+        ]
+      },
+      {
+        "id": "single-20200702", "name": "Single", "released": "2020-07-02",
+        "songs": [
+          { "id": "dlc-10-000-hours", "title": "10,000 Hours", "artist": "Dan + Shay & Justin Bieber", "year":2019 },
+          { "id": "dlc-used-to-like", "title": "Used To Like", "artist": "Neon Trees", "year":2019 }
+        ]
+      },
+      {
+        "id": "single-20200709", "name": "Single", "released": "2020-07-09",
+        "songs": [
+          { "id": "dlc-bang", "title": "Bang!", "artist": "AJR", "year":2020 },
+          { "id": "dlc-incubus", "title": "Incubus", "artist": "Amberian Dawn", "year":2009 }
+        ]
+      },
+      {
+        "id": "single-20200716", "name": "Single", "released": "2020-07-16",
+        "songs": [
+          { "id": "dlc-adore-you", "title": "Adore You", "artist": "Harry Styles", "year":2019 },
+          { "id": "dlc-wars", "title": "Wars", "artist": "Of Monsters and Men", "year":2019 }
+        ]
+      },
+      {
+        "id": "single-20200723", "name": "Single", "released": "2020-07-23",
+        "songs": [
+          { "id": "dlc-learn-to-live", "title": "Learn to Live", "artist": "Architects", "year":2011 },
+          { "id": "dlc-killing-me-slowly", "title": "Killing Me Slowly", "artist": "Bad Wolves", "year":2019 }
+        ]
+      },
+      {
+        "id": "single-20200730", "name": "Single", "released": "2020-07-30",
+        "songs": [
+          { "id": "dlc-ikea", "title": "Ikea", "artist": "Jonathan Coulton", "year":2003 },
+          { "id": "dlc-this-is-not-a-song-its-a-sandwich", "title": "This is Not a Song, It's a Sandwich!", "artist": "Psychostick", "year":2009 }
+        ]
+      },
+      {
+        "id": "coldplay-parachutes-to-everyday-life-pack", "name": "Coldplay Parachutes to Everyday Life Pack", "released": "2020-08-06",
+        "songs": [
+          { "id": "dlc-shiver", "title": "Shiver", "artist": "Coldplay", "year":2000 },
+          { "id": "dlc-speed-of-sound-2", "title": "Speed of Sound", "artist": "Coldplay", "year":2005 },
+          { "id": "dlc-champion-of-the-world", "title": "Champion of the World", "artist": "Coldplay", "year":2019 },
+          { "id": "dlc-something-just-like-this", "title": "Something Just Like This", "artist": "The Chainsmokers & Coldplay", "year":2017 }
+        ]
+      },
+      {
+        "id": "single-20200820", "name": "Single", "released": "2020-08-20",
+        "songs": [
+          { "id": "dlc-buttersnips", "title": "Buttersnips", "artist": "Periphery", "year":2010 },
+          { "id": "dlc-burning-hearts", "title": "Burning Hearts", "artist": "Silverstein", "year":2011 }
+        ]
+      },
+      {
+        "id": "single-20200827", "name": "Single", "released": "2020-08-27",
+        "songs": [
+          { "id": "dlc-cradles", "title": "Cradles", "artist": "Sub Urban", "year":2019 },
+          { "id": "dlc-blinding-lights", "title": "Blinding Lights", "artist": "The Weeknd", "year":2019 }
+        ]
+      },
+      {
+        "id": "single-20200903", "name": "Single", "released": "2020-09-03",
+        "songs": [
+          { "id": "dlc-we-are-the-one", "title": "We Are the One", "artist": "Anti-Flag", "year":2009 },
+          { "id": "dlc-history-of-violence", "title": "History of Violence", "artist": "Theory of a Deadman", "year":2019 }
+        ]
+      },
+      {
+        "id": "single-20200910", "name": "Single", "released": "2020-09-10",
+        "songs": [
+          { "id": "dlc-antisocialist", "title": "Antisocialist", "artist": "Asking Alexandria", "year":2020 },
+          { "id": "dlc-deathbed-atheist", "title": "Deathbed Atheist", "artist": "Norma Jean", "year":2010 }
+        ]
+      },
+      {
+        "id": "single-20200917", "name": "Single", "released": "2020-09-17",
+        "songs": [
+          { "id": "dlc-monsters", "title": "Monsters", "artist": "All Time Low ft. Blackbear", "year":2020 },
+          { "id": "dlc-flightless-bird-american-mouth", "title": "Flightless Bird, American Mouth", "artist": "Iron & Wine", "year":2007 }
+        ]
+      },
+      {
+        "id": "single-20200924", "name": "Single", "released": "2020-09-24",
+        "songs": [
+          { "id": "dlc-i-know-what-i-am", "title": "I Know What I Am", "artist": "Band of Skulls", "year":2009 },
+          { "id": "dlc-i-hope", "title": "I Hope", "artist": "Gabby Barrett", "year":2020 }
+        ]
+      },
+      {
+        "id": "single-20201001", "name": "Single", "released": "2020-10-01",
+        "songs": [
+          { "id": "dlc-angels-and-demons", "title": "Angels & Demons", "artist": "Jxdn", "year":2020 },
+          { "id": "dlc-stand-for-something", "title": "Stand for Something", "artist": "Skindred", "year":2009 }
+        ]
+      },
+      {
+        "id": "5th-anniversary-free-dlc-pack", "name": "5th Anniversary Free DLC Pack", "released": "2020-10-08",
+        "songs": [
+          { "id": "dlc-some1else", "title": "Some1Else", "artist": "Blame It On Whitman", "year":2020 },
+          { "id": "dlc-run-with-you", "title": "Run With You", "artist": "Radio Compass", "year":2020 },
+          { "id": "dlc-masquerader", "title": "Masquerader", "artist": "Ravi Shavi", "year":2020 },
+          { "id": "dlc-stevie-sees", "title": "Stevie Sees", "artist": "Toad and the Stooligans", "year":2020 }
+        ]
+      },
+      {
+        "id": "single-20201015", "name": "Single", "released": "2020-10-15",
+        "songs": [
+          { "id": "dlc-any-other-heart", "title": "Any Other Heart", "artist": "Go Radio", "year":2011 },
+          { "id": "dlc-teenage-dirtbag-2020", "title": "Teenage Dirtbag (2020)", "artist": "Wheatus", "year":2020 }
+        ]
+      },
+      {
+        "id": "single-20201022", "name": "Single", "released": "2020-10-22",
+        "songs": [
+          { "id": "dlc-fate-of-the-maiden", "title": "Fate of the Maiden", "artist": "Amberian Dawn", "year":2008 },
+          { "id": "dlc-selkies-the-endless-obsession", "title": "Selkies: The Endless Obsession", "artist": "Between the Buried and Me", "year":2005 }
+        ]
+      },
+      {
+        "id": "single-20201029", "name": "Single", "released": "2020-10-29",
+        "songs": [
+          { "id": "dlc-a-little-bit-off", "title": "A Little Bit Off", "artist": "Five Finger Death Punch", "year":2020 },
+          { "id": "dlc-the-devil-went-down-to-georgia", "title": "The Devil Went Down to Georgia", "artist": "Nickelback", "year":2020 }
+        ]
+      },
+      {
+        "id": "single-20201105", "name": "Single", "released": "2020-11-05",
+        "songs": [
+          { "id": "dlc-city-of-angels", "title": "CITY OF ANGELS", "artist": "24kGoldn", "year":2019 },
+          { "id": "dlc-spin", "title": "Spin", "artist": "We the Kings", "year":2009 }
+        ]
+      },
+      {
+        "id": "single-20201112", "name": "Single", "released": "2020-11-12",
+        "songs": [
+          { "id": "dlc-white-knuckles", "title": "White Knuckles", "artist": "OK Go", "year":2010 },
+          { "id": "dlc-caution", "title": "Caution", "artist": "The Killers", "year":2020 }
+        ]
+      },
+      {
+        "id": "single-20201119", "name": "Single", "released": "2020-11-19",
+        "songs": [
+          { "id": "dlc-alive-with-the-glory-of-love", "title": "Alive With The Glory Of Love", "artist": "Say Anything", "year":2004 },
+          { "id": "dlc-cute-without-the-e-cut-from-the-team", "title": "Cute Without The 'E' (Cut From the Team)", "artist": "Taking Back Sunday", "year":2002 }
+        ]
+      },
+      {
+        "id": "single-20201124", "name": "Single", "released": "2020-11-24",
+        "songs": [
+          { "id": "dlc-shot-in-the-dark", "title": "Shot in the Dark", "artist": "AC/DC", "year":2020 },
+          { "id": "dlc-death-by-rock-and-roll", "title": "Death by Rock and Roll", "artist": "The Pretty Reckless", "year":2020 }
+        ]
+      },
+      {
+        "id": "single-20201203", "name": "Single", "released": "2020-12-03",
+        "songs": [
+          { "id": "dlc-come-and-go", "title": "Come & Go", "artist": "Juice WRLD & Marshmello", "year":2020 },
+          { "id": "dlc-rollin-air-raid-vehicle", "title": "Rollin' (Air Raid Vehicle)", "artist": "Limp Bizkit", "year":2000 }
+        ]
+      },
+      {
+        "id": "single-20201210", "name": "Single", "released": "2020-12-10",
+        "songs": [
+          { "id": "dlc-rebel-rebel", "title": "Rebel Rebel", "artist": "David Bowie", "year":1974 },
+          { "id": "dlc-my-way-soon", "title": "My Way, Soon", "artist": "Greta Van Fleet", "year":2020 }
+        ]
+      },
+      {
+        "id": "single-20201217", "name": "Single", "released": "2020-12-17",
+        "songs": [
+          { "id": "dlc-stacys-mom", "title": "Stacy's Mom", "artist": "Fountains of Wayne", "year":2003 },
+          { "id": "dlc-prisoner", "title": "Prisoner", "artist": "Dance Gavin Dance", "year":2020 }
+        ]
+      },
+      {
+        "id": "single-20201222", "name": "Single", "released": "2020-12-22",
+        "songs": [
+          { "id": "dlc-come-and-get-your-love", "title": "Come and Get Your Love", "artist": "Redbone", "year":1974 }
+        ]
+      },
+      {
+        "id": "single-20201229", "name": "Single", "released": "2020-12-29",
+        "songs": [
+          { "id": "dlc-golden", "title": "Golden", "artist": "Harry Styles", "year":2019 },
+          { "id": "dlc-higher-2", "title": "Higher", "artist": "Shawn Mendes", "year":2020 }
+        ]
+      },
+      {
+        "id": "single-20210107", "name": "Single", "released": "2021-01-07",
+        "songs": [
+          { "id": "dlc-anthem-part-two", "title": "Anthem Part Two", "artist": "Blink-182", "year":2001 },
+          { "id": "dlc-hanging-by-a-moment", "title": "Hanging by a Moment", "artist": "Lifehouse", "year":2000 }
+        ]
+      },
+      {
+        "id": "single-20210114", "name": "Single", "released": "2021-01-14",
+        "songs": [
+          { "id": "dlc-let-the-games-begin", "title": "Let The Games Begin", "artist": "Anarbor", "year":2010 },
+          { "id": "dlc-bloody-valentine", "title": "bloody valentine", "artist": "Machine Gun Kelly", "year":2020 }
+        ]
+      },
+      {
+        "id": "new-found-glory-01", "name": "New Found Glory 01", "released": "2021-01-21",
+        "songs": [
+          { "id": "dlc-all-downhill-from-here", "title": "All Downhill from Here", "artist": "New Found Glory", "year":2004 },
+          { "id": "dlc-greatest-of-all-time", "title": "Greatest of All Time", "artist": "New Found Glory", "year":2020 },
+          { "id": "dlc-my-friends-over-you", "title": "My Friends Over You", "artist": "New Found Glory", "year":2002 }
+        ]
+      },
+      {
+        "id": "single-20210128", "name": "Single", "released": "2021-01-28",
+        "songs": [
+          { "id": "dlc-to-the-stage", "title": "To the Stage", "artist": "Asking Alexandria", "year":2011 },
+          { "id": "dlc-visitor", "title": "Visitor", "artist": "Of Monsters and Men", "year":2020 }
+        ]
+      },
+      {
+        "id": "single-20210204", "name": "Single", "released": "2021-02-04",
+        "songs": [
+          { "id": "dlc-sick-sick-sick-2", "title": "Sick, Sick, Sick", "artist": "Bayside", "year":2011 },
+          { "id": "dlc-ily-i-love-you-baby", "title": "ily (i love you baby)", "artist": "Surf Mesa ft. Emilee", "year":2019 },
+          { "id": "dlc-take-me-home-country-roads", "title": "Take Me Home, Country Roads", "artist": "John Denver", "year":1971 }
+        ]
+      },
+      {
+        "id": "single-20210211", "name": "Single", "released": "2021-02-11",
+        "songs": [
+          { "id": "dlc-let-my-love-open-the-door", "title": "Let My Love Open the Door", "artist": "Pete Townshend", "year":1980 },
+          { "id": "dlc-the-bad-touch", "title": "The Bad Touch", "artist": "Bloodhound Gang", "year":1999 }
+        ]
+      },
+      {
+        "id": "single-20210218", "name": "Single", "released": "2021-02-18",
+        "songs": [
+          { "id": "dlc-fatal-illusion", "title": "Fatal Illusion", "artist": "Megadeth", "year":2016 },
+          { "id": "dlc-smash-the-control-machine", "title": "Smash the Control Machine", "artist": "Otep", "year":2009 }
+        ]
+      },
+      {
+        "id": "single-20210225", "name": "Single", "released": "2021-02-25",
+        "songs": [
+          { "id": "dlc-dreamchaser", "title": "Dreamchaser", "artist": "Amberian Dawn", "year":2008 },
+          { "id": "dlc-help-im-alive", "title": "Help I'm Alive", "artist": "Metric", "year":2009 }
+        ]
+      },
+      {
+        "id": "single-20210304", "name": "Single", "released": "2021-03-04",
+        "songs": [
+          { "id": "dlc-superman-2", "title": "Superman", "artist": "Goldfinger", "year":1997 },
+          { "id": "dlc-younger-lungs", "title": "Younger Lungs", "artist": "Less Than Jake", "year":2012 }
+        ]
+      },
+      {
+        "id": "single-20210311", "name": "Single", "released": "2021-03-11",
+        "songs": [
+          { "id": "dlc-demon-woman", "title": "Demon Woman", "artist": "Flight of the Conchords", "year":2009 },
+          { "id": "dlc-good-morning-tucson", "title": "Good Morning Tucson", "artist": "Jonathan Coulton", "year":2011 }
+        ]
+      },
+      {
+        "id": "single-20210318", "name": "Single", "released": "2021-03-18",
+        "songs": [
+          { "id": "dlc-alaska", "title": "Alaska", "artist": "Between the Buried and Me", "year":2005 },
+          { "id": "dlc-the-order", "title": "The Order", "artist": "Children of Nova", "year":2009 }
+        ]
+      },
+      {
+        "id": "single-20210325", "name": "Single", "released": "2021-03-25",
+        "songs": [
+          { "id": "dlc-aspiration", "title": "Aspiration", "artist": "After the Burial", "year":2009 },
+          { "id": "dlc-way-less-sad", "title": "Way Less Sad", "artist": "AJR", "year":2021 }
+        ]
+      },
+      {
+        "id": "single-20210401", "name": "Single", "released": "2021-04-01",
+        "songs": [
+          { "id": "dlc-my-exs-best-friend", "title": "My Ex's Best Friend", "artist": "Machine Gun Kelly & blackbear", "year":2020 },
+          { "id": "dlc-leaderless-and-self-enlisted", "title": "Leaderless and Self Enlisted", "artist": "Norma Jean", "year":2010 }
+        ]
+      },
+      {
+        "id": "single-20210408", "name": "Single", "released": "2021-04-08",
+        "songs": [
+          { "id": "dlc-dear-maria-count-me-in", "title": "Dear Maria, Count Me In", "artist": "All Time Low", "year":2007 },
+          { "id": "dlc-the-one-you-want", "title": "The One You Want", "artist": "The Get Up Kids", "year":2004 }
+        ]
+      },
+      {
+        "id": "a-day-to-remember-01", "name": "A Day to Remember 01", "released": "2021-04-15",
+        "songs": [
+          { "id": "dlc-mindreader", "title": "Mindreader", "artist": "A Day to Remember", "year":2021 },
+          { "id": "dlc-paranoia", "title": "Paranoia", "artist": "A Day to Remember", "year":2016 },
+          { "id": "dlc-resentment", "title": "Resentment", "artist": "A Day to Remember", "year":2021 }
+        ]
+      },
+      {
+        "id": "single-20210422", "name": "Single", "released": "2021-04-22",
+        "songs": [
+          { "id": "dlc-therefore-i-am", "title": "Therefore I Am", "artist": "Billie Eilish", "year":2020 },
+          { "id": "dlc-heimdalsgate-like-a-promethean-curse", "title": "Heimdalsgate Like a Promethean Curse", "artist": "of Montreal", "year":2007 }
+        ]
+      },
+      {
+        "id": "single-20210429", "name": "Single", "released": "2021-04-29",
+        "songs": [
+          { "id": "dlc-running-with-the-wild-things", "title": "Running With The Wild Things", "artist": "Against The Current", "year":2016 },
+          { "id": "dlc-tree-village", "title": "Tree Village", "artist": "Dance Gavin Dance", "year":2009 }
+        ]
+      },
+      {
+        "id": "single-20210506", "name": "Single", "released": "2021-05-06",
+        "songs": [
+          { "id": "dlc-kokko-eagle-of-fire", "title": "Kokko - Eagle of Fire", "artist": "Amberian Dawn", "year":2009 },
+          { "id": "dlc-self-destructor", "title": "Self Destructor", "artist": "Chevelle", "year":2021 }
+        ]
+      },
+      {
+        "id": "single-20210513", "name": "Single", "released": "2021-05-13",
+        "songs": [
+          { "id": "dlc-someone-to-you", "title": "Someone to You", "artist": "BANNERS", "year":2019 },
+          { "id": "dlc-miracle", "title": "Miracle", "artist": "Nonpoint", "year":2010 }
+        ]
+      },
+      {
+        "id": "single-20210520", "name": "Single", "released": "2021-05-20",
+        "songs": [
+          { "id": "dlc-all-bodies", "title": "All Bodies", "artist": "Between the Buried and Me", "year":2005 },
+          { "id": "dlc-cheyne-stokes", "title": "Cheyne Stokes", "artist": "Chelsea Grin", "year":2010 }
+        ]
+      },
+      {
+        "id": "single-20210527", "name": "Single", "released": "2021-05-27",
+        "songs": [
+          { "id": "dlc-who-do-you-love", "title": "Who Do You Love?", "artist": "George Thorogood & the Destroyers", "year":1978 },
+          { "id": "dlc-wild-thing", "title": "Wild Thing", "artist": "The Troggs", "year":1966 }
+        ]
+      },
+      {
+        "id": "single-20210603", "name": "Single", "released": "2021-06-03",
+        "songs": [
+          { "id": "dlc-shipwrecked", "title": "Shipwrecked", "artist": "Alestorm", "year":2011 },
+          { "id": "dlc-heat-waves", "title": "Heat Waves", "artist": "Glass Animals", "year":2020 }
+        ]
+      },
+      {
+        "id": "single-20210610", "name": "Single", "released": "2021-06-10",
+        "songs": [
+          { "id": "dlc-whats-left-of-me", "title": "What's Left Of Me", "artist": "Blessthefall", "year":2009 },
+          { "id": "dlc-and-so-it-went", "title": "And So It Went", "artist": "The Pretty Reckless ft. Tom Morello", "year":2021 }
+        ]
+      },
+      {
+        "id": "single-20210617", "name": "Single", "released": "2021-06-17",
+        "songs": [
+          { "id": "dlc-the-complexity-of-light", "title": "The Complexity of Light", "artist": "Children of Nova", "year":2009 },
+          { "id": "dlc-follow-you", "title": "Follow You", "artist": "Imagine Dragons", "year":2021 }
+        ]
+      },
+      {
+        "id": "single-20210624", "name": "Single", "released": "2021-06-24",
+        "songs": [
+          { "id": "dlc-astronaut-in-the-ocean", "title": "Astronaut in the Ocean", "artist": "Masked Wolf", "year":2019 },
+          { "id": "dlc-astronaut-in-the-ocean-2", "title": "Astronaut in the Ocean", "artist": "Our Last Night", "year":2021 }
+        ]
+      },
+      {
+        "id": "single-20210701", "name": "Single", "released": "2021-07-01",
+        "songs": [
+          { "id": "dlc-rich-girl", "title": "Rich Girl", "artist": "Hall & Oates", "year":1976 },
+          { "id": "dlc-all-my-favorite-songs", "title": "All My Favorite Songs", "artist": "Weezer", "year":2021 }
+        ]
+      },
+      {
+        "id": "single-20210708", "name": "Single", "released": "2021-07-08",
+        "songs": [
+          { "id": "dlc-too-little-too-late", "title": "Too Little Too Late", "artist": "A Skylit Drive", "year":2011 },
+          { "id": "dlc-comfort-eagle", "title": "Comfort Eagle", "artist": "Cake", "year":2001 }
+        ]
+      },
+      {
+        "id": "single-20210715", "name": "Single", "released": "2021-07-15",
+        "songs": [
+          { "id": "dlc-roll-the-dice", "title": "Roll the Dice", "artist": "Damone", "year":2008 },
+          { "id": "dlc-rats", "title": "Rats", "artist": "Ghost", "year":2018 }
+        ]
+      },
+      {
+        "id": "single-20210722", "name": "Single", "released": "2021-07-22",
+        "songs": [
+          { "id": "dlc-energy", "title": "Energy", "artist": "The Apples in Stereo", "year":2007 },
+          { "id": "dlc-sell-out", "title": "Sell Out", "artist": "Reel Big Fish", "year":1996 }
+        ]
+      },
+      {
+        "id": "single-20210729", "name": "Single", "released": "2021-07-29",
+        "songs": [
+          { "id": "dlc-the-great-salt-lake", "title": "The Great Salt Lake", "artist": "Band of Horses", "year":2006 },
+          { "id": "dlc-im-amazed", "title": "I'm Amazed", "artist": "My Morning Jacket", "year":2008 }
+        ]
+      },
+      {
+        "id": "single-20210805", "name": "Single", "released": "2021-08-05",
+        "songs": [
+          { "id": "dlc-far-too-near", "title": "Far Too Near", "artist": "AFI", "year":2021 },
+          { "id": "dlc-shake-me-up", "title": "Shake Me Up", "artist": "HOUNDS", "year":2017 },
+          { "id": "dlc-devil-on-my-shoulder", "title": "Devil On My Shoulder", "artist": "Kelsy Karter", "year":2020 },
+          { "id": "dlc-kids-of-summer", "title": "Kids Of Summer", "artist": "Mayday Parade", "year":2021 }
+        ]
+      },
+      {
+        "id": "single-20210812", "name": "Single", "released": "2021-08-12",
+        "songs": [
+          { "id": "dlc-tailspin", "title": "Tailspin", "artist": "Calling All Captains", "year":2021 },
+          { "id": "dlc-the-bird-and-the-worm", "title": "The Bird and the Worm", "artist": "The Used", "year":2007 }
+        ]
+      },
+      {
+        "id": "single-20210819", "name": "Single", "released": "2021-08-19",
+        "songs": [
+          { "id": "dlc-take-my-breath-away-noose", "title": "take my breath away // noose", "artist": "Capstan", "year":2021 },
+          { "id": "dlc-we-are-between", "title": "We Are Between", "artist": "Modest Mouse", "year":2021 }
+        ]
+      },
+      {
+        "id": "single-20210826", "name": "Single", "released": "2021-08-26",
+        "songs": [
+          { "id": "dlc-let-the-bad-times-roll", "title": "Let the Bad Times Roll", "artist": "The Offspring", "year":2021 },
+          { "id": "dlc-youre-gonna-go-far-kid", "title": "You're Gonna Go Far, Kid", "artist": "The Offspring", "year":2008 }
+        ]
+      },
+      {
+        "id": "single-20210902", "name": "Single", "released": "2021-09-02",
+        "songs": [
+          { "id": "dlc-hurricane", "title": "Hurricane", "artist": "I Prevail", "year":2019 },
+          { "id": "dlc-nowhere-generation", "title": "Nowhere Generation", "artist": "Rise Against", "year":2021 }
+        ]
+      },
+      {
+        "id": "single-20210909", "name": "Single", "released": "2021-09-09",
+        "songs": [
+          { "id": "dlc-heres-to-the-night", "title": "Here's to the Night", "artist": "Eve 6", "year":2000 },
+          { "id": "dlc-estella", "title": "estella//", "artist": "KennyHoopla ft. Travis Barker", "year":2021 }
+        ]
+      },
+      {
+        "id": "single-20210916", "name": "Single", "released": "2021-09-16",
+        "songs": [
+          { "id": "dlc-drunk-and-i-dont-wanna-go-home", "title": "Drunk (And I Don't Wanna Go Home)", "artist": "Elle King & Miranda Lambert", "year":2021 },
+          { "id": "dlc-native-tongue", "title": "Native Tongue", "artist": "My Kid Brother", "year":2020 }
+        ]
+      },
+      {
+        "id": "single-20210923", "name": "Single", "released": "2021-09-23",
+        "songs": [
+          { "id": "dlc-good-4-u", "title": "good 4 u", "artist": "Olivia Rodrigo", "year":2021 },
+          { "id": "dlc-freaks", "title": "Freaks", "artist": "Surf Curse", "year":2013 }
+        ]
+      },
+      {
+        "id": "single-20210930", "name": "Single", "released": "2021-09-30",
+        "songs": [
+          { "id": "dlc-animals-2", "title": "Animals", "artist": "Architects", "year":2021 },
+          { "id": "dlc-heat-above", "title": "Heat Above", "artist": "Greta Van Fleet", "year":2021 }
+        ]
+      },
+      {
+        "id": "6th-anniversary-free-dlc-pack", "name": "6th Anniversary Free DLC Pack", "released": "2021-10-06",
+        "songs": [
+          { "id": "dlc-girl-scout-cookies", "title": "Girl Scout Cookies", "artist": "Mom Jeans.", "year":2016 },
+          { "id": "dlc-like-no-surprise", "title": "Like No Surprise", "artist": "Oldsoul", "year":2020 },
+          { "id": "dlc-the-title-track", "title": "The Title Track", "artist": "Origami Angel", "year":2019 },
+          { "id": "dlc-cosmic-thrill-seeking-forever", "title": "Cosmic Thrill Seeking Forever", "artist": "Prince Daddy & The Hyena", "year":2019 }
+        ]
+      },
+      {
+        "id": "single-20211014", "name": "Single", "released": "2021-10-14",
+        "songs": [
+          { "id": "dlc-i-wanna-dance-with-somebody-who-loves-me-2", "title": "I Wanna Dance with Somebody (Who Loves Me)", "artist": "Fall Out Boy", "year":2018 },
+          { "id": "dlc-blue-monday-2", "title": "Blue Monday", "artist": "Orgy", "year":1998 },
+          { "id": "dlc-africa-2", "title": "Africa", "artist": "Weezer", "year":2019 }
+        ]
+      },
+      {
+        "id": "single-20211021", "name": "Single", "released": "2021-10-21",
+        "songs": [
+          { "id": "dlc-back-through-time", "title": "Back Through Time", "artist": "Alestorm", "year":2011 },
+          { "id": "dlc-freakshow-2", "title": "Freakshow", "artist": "HourCast", "year":2010 }
+        ]
+      },
+      {
+        "id": "single-20211028", "name": "Single", "released": "2021-10-28",
+        "songs": [
+          { "id": "dlc-creepy-doll", "title": "Creepy Doll", "artist": "Jonathan Coulton", "year":2006 },
+          { "id": "dlc-time-warp", "title": "Time Warp", "artist": "Little Nell, Patricia Quinn & Richard O'Brien", "year":1975 }
+        ]
+      },
+      {
+        "id": "single-20211104", "name": "Single", "released": "2021-11-04",
+        "songs": [
+          { "id": "dlc-flavor-of-the-weak", "title": "Flavor of the Weak", "artist": "American Hi-Fi", "year":2001 },
+          { "id": "dlc-euphoria", "title": "Euphoria", "artist": "Angels & Airwaves", "year":2021 }
+        ]
+      },
+      {
+        "id": "single-20211111", "name": "Single", "released": "2021-11-11",
+        "songs": [
+          { "id": "dlc-montero-call-me-by-your-name", "title": "MONTERO (Call Me by Your Name)", "artist": "Lil Nas X", "year":2021 },
+          { "id": "dlc-a-o-k", "title": "A-O-K", "artist": "Tai Verdes", "year":2021 }
+        ]
+      },
+      {
+        "id": "single-20211118", "name": "Single", "released": "2021-11-18",
+        "songs": [
+          { "id": "dlc-shimmer", "title": "Shimmer", "artist": "Fuel", "year":1998 },
+          { "id": "dlc-pathkeeper", "title": "Pathkeeper", "artist": "Interloper", "year":2021 }
+        ]
+      },
+      {
+        "id": "single-20211123", "name": "Single", "released": "2021-11-23",
+        "songs": [
+          { "id": "dlc-physical", "title": "Physical", "artist": "Olivia Newton-John", "year":1981 },
+          { "id": "dlc-paralyzed", "title": "Paralyzed", "artist": "Sueco", "year":2021 }
+        ]
+      },
+      {
+        "id": "single-20211202", "name": "Single", "released": "2021-12-02",
+        "songs": [
+          { "id": "dlc-peg", "title": "Peg", "artist": "Steely Dan", "year":1977 },
+          { "id": "dlc-grand-canyon", "title": "Grand Canyon", "artist": "The Wind and The Wave", "year":2016 }
+        ]
+      },
+      {
+        "id": "single-20211209", "name": "Single", "released": "2021-12-09",
+        "songs": [
+          { "id": "dlc-chelsea-dagger", "title": "Chelsea Dagger", "artist": "The Fratellis", "year":2006 },
+          { "id": "dlc-the-call", "title": "The Call", "artist": "Ego Kill Talent", "year":2021 }
+        ]
+      },
+      {
+        "id": "single-20211216", "name": "Single", "released": "2021-12-16",
+        "songs": [
+          { "id": "dlc-i-cant-drive-55", "title": "I Can't Drive 55", "artist": "Sammy Hagar", "year":1984 },
+          { "id": "dlc-rock-you-like-a-hurricane", "title": "Rock You Like a Hurricane", "artist": "Scorpions", "year":2011 }
+        ]
+      },
+      {
+        "id": "single-20211223", "name": "Single", "released": "2021-12-23",
+        "songs": [
+          { "id": "dlc-hazy-shade-of-winter", "title": "Hazy Shade of Winter", "artist": "The Bangles", "year":1987 },
+          { "id": "dlc-missing-piece", "title": "Missing Piece", "artist": "Vance Joy", "year":2021 }
+        ]
+      },
+      {
+        "id": "single-20211230", "name": "Single", "released": "2021-12-30",
+        "songs": [
+          { "id": "dlc-cold-heart", "title": "Cold Heart", "artist": "Elton John - Dua Lipa", "version": "PNAU Remix", "year":2021 },
+          { "id": "dlc-brutal", "title": "brutal", "artist": "Olivia Rodrigo", "year":2021 }
+        ]
+      },
+      {
+        "id": "single-20220106", "name": "Single", "released": "2022-01-06",
+        "songs": [
+          { "id": "dlc-face-down", "title": "Face Down", "artist": "The Red Jumpsuit Apparatus", "year":2006 },
+          { "id": "dlc-a-decade-under-the-influence", "title": "A Decade Under the Influence", "artist": "Taking Back Sunday", "year":2004 }
+        ]
+      },
+      {
+        "id": "single-20220113", "name": "Single", "released": "2022-01-13",
+        "songs": [
+          { "id": "dlc-ole", "title": "¡Olé!", "artist": "The Bouncing Souls", "year":1999 },
+          { "id": "dlc-let-me-fall-apart", "title": "Let Me Fall Apart", "artist": "Light the Torch", "year":2021 }
+        ]
+      },
+      {
+        "id": "single-20220120", "name": "Single", "released": "2022-01-20",
+        "songs": [
+          { "id": "dlc-die4u", "title": "DiE4u", "artist": "Bring Me the Horizon", "year":2021 },
+          { "id": "dlc-only-love-can-save-me-now", "title": "Only Love Can Save Me Now", "artist": "The Pretty Reckless ft. Matt Cameron & Kim Thayil", "year":2021 }
+        ]
+      },
+      {
+        "id": "single-20220127", "name": "Single", "released": "2022-01-27",
+        "songs": [
+          { "id": "dlc-sk8er-boi", "title": "Sk8er Boi", "artist": "Avril Lavigne", "year":2002 },
+          { "id": "dlc-memory", "title": "Memory", "artist": "Sugarcult", "year":2004 }
+        ]
+      },
+      {
+        "id": "single-20220203", "name": "Single", "released": "2022-02-03",
+        "songs": [
+          { "id": "dlc-aint-no-king", "title": "Ain't No King", "artist": "The Almost", "year":2019 },
+          { "id": "dlc-secret-garden", "title": "Secret Garden", "artist": "Spiritbox", "year":2021 }
+        ]
+      },
+      {
+        "id": "single-20220210", "name": "Single", "released": "2022-02-10",
+        "songs": [
+          { "id": "dlc-light-my-love", "title": "Light My Love", "artist": "Greta Van Fleet", "year":2021 },
+          { "id": "dlc-stay-i-missed-you", "title": "Stay (I Missed You)", "artist": "Lisa Loeb", "year":1994 }
+        ]
+      },
+      {
+        "id": "single-20220217", "name": "Single", "released": "2022-02-17",
+        "songs": [
+          { "id": "dlc-a-clockwork-expectation", "title": "A Clockwork Expectation", "artist": "Fractal Universe", "year":2021 },
+          { "id": "dlc-earth-is-a-black-hole", "title": "Earth Is A Black Hole", "artist": "Teenage Wrist", "year":2021 }
+        ]
+      },
+      {
+        "id": "single-20220224", "name": "Single", "released": "2022-02-24",
+        "songs": [
+          { "id": "dlc-stellar", "title": "Stellar", "artist": "Incubus", "year":1999 },
+          { "id": "dlc-show-me-the-way-2", "title": "Show Me the Way", "artist": "Peter Frampton", "version": "Live", "year":1976 }
+        ]
+      },
+      {
+        "id": "single-20220303", "name": "Single", "released": "2022-03-03",
+        "songs": [
+          { "id": "dlc-dreaming", "title": "Dreaming", "artist": "Blondie", "year":1979 },
+          { "id": "dlc-abcdefu", "title": "abcdefu", "artist": "GAYLE", "year":2021 }
+        ]
+      },
+      {
+        "id": "single-20220310", "name": "Single", "released": "2022-03-10",
+        "songs": [
+          { "id": "dlc-stay-high", "title": "Stay High", "artist": "Brittany Howard", "year":2019 },
+          { "id": "dlc-take-it-off", "title": "Take It Off", "artist": "The Donnas", "year":2002 }
+        ]
+      },
+      {
+        "id": "single-20220317", "name": "Single", "released": "2022-03-17",
+        "songs": [
+          { "id": "dlc-respect", "title": "Respect", "artist": "Aretha Franklin", "year":1967 },
+          { "id": "dlc-jolene", "title": "Jolene", "artist": "Dolly Parton", "year":1974 }
+        ]
+      },
+      {
+        "id": "single-20220324", "name": "Single", "released": "2022-03-24",
+        "songs": [
+          { "id": "dlc-waking-up-in-vegas", "title": "Waking Up In Vegas", "artist": "Katy Perry", "year":2008 },
+          { "id": "dlc-man-i-feel-like-a-woman", "title": "Man! I Feel Like a Woman!", "artist": "Shania Twain", "year":1997 }
+        ]
+      },
+      {
+        "id": "single-20220331", "name": "Single", "released": "2022-03-31",
+        "songs": [
+          { "id": "dlc-love-it-when-you-hate-me", "title": "Love It When You Hate Me", "artist": "Avril Lavigne ft. Blackbear", "year":2022 },
+          { "id": "dlc-dead-inside", "title": "Dead Inside", "artist": "Nita Strauss ft. David Draiman of Disturbed", "year":2021 }
+        ]
+      },
+      {
+        "id": "single-20220407", "name": "Single", "released": "2022-04-07",
+        "songs": [
+          { "id": "dlc-chaise-longue", "title": "Chaise Longue", "artist": "Wet Leg", "year":2022 },
+          { "id": "dlc-devils-radio", "title": "Devil's Radio", "artist": "The Velveteers", "year":2021 }
+        ]
+      },
+      {
+        "id": "single-20220414", "name": "Single", "released": "2022-04-14",
+        "songs": [
+          { "id": "dlc-tonight", "title": "Tonight", "artist": "Magnolia Park ft. Lil Lotus", "year":2021 },
+          { "id": "dlc-matilda", "title": "Matilda", "artist": "PUP", "year":2022 }
+        ]
+      },
+      {
+        "id": "single-20220421", "name": "Single", "released": "2022-04-21",
+        "songs": [
+          { "id": "dlc-gepetto", "title": "Gepetto", "artist": "Belly", "year":1993 },
+          { "id": "dlc-connection", "title": "Connection", "artist": "Elastica", "year":1995 }
+        ]
+      },
+      {
+        "id": "single-20220428", "name": "Single", "released": "2022-04-28",
+        "songs": [
+          { "id": "dlc-mouth-shut", "title": "Mouth Shut", "artist": "Lit", "year":2022 },
+          { "id": "dlc-bury-me-tonight", "title": "Bury Me (Tonight!)", "artist": "Save Face", "year":2021 }
+        ]
+      },
+      {
+        "id": "single-20220505", "name": "Single", "released": "2022-05-05",
+        "songs": [
+          { "id": "dlc-broken-3", "title": "Broken", "artist": "Alfie Templeman", "year":2022 },
+          { "id": "dlc-its-been-a-little-heavy-lately", "title": "It's Been a Little Heavy Lately", "artist": "Joesef", "year":2022 }
+        ]
+      },
+      {
+        "id": "single-20220512", "name": "Single", "released": "2022-05-12",
+        "songs": [
+          { "id": "dlc-i-wont-give-it-up", "title": "I Won't Give It Up", "artist": "Beartooth", "year":2021 },
+          { "id": "dlc-pretty-mouth", "title": "Pretty Mouth", "artist": "girlfriends", "year":2022 }
+        ]
+      },
+      {
+        "id": "single-20220519", "name": "Single", "released": "2022-05-19",
+        "songs": [
+          { "id": "dlc-ready-for-combat", "title": "Ready for Combat", "artist": "Icon for Hire", "year":2022 },
+          { "id": "dlc-down-3", "title": "Down", "artist": "St. Vincent", "year":2021 }
+        ]
+      },
+      {
+        "id": "single-20220526", "name": "Single", "released": "2022-05-26",
+        "songs": [
+          { "id": "dlc-making-a-fire", "title": "Making a Fire", "artist": "Foo Fighters", "year":2021 },
+          { "id": "dlc-you-should-be-dancing-2", "title": "You Should Be Dancing", "artist": "Dee Gees", "year":2021 }
+        ]
+      },
+      {
+        "id": "beck-01", "name": "Beck 01", "released": "2022-06-02",
+        "songs": [
+          { "id": "dlc-devils-haircut", "title": "Devils Haircut", "artist": "Beck", "year":1996 },
+          { "id": "dlc-saw-lightning", "title": "Saw Lightning", "artist": "Beck", "year":2019 },
+          { "id": "dlc-sexx-laws", "title": "Sexx Laws", "artist": "Beck", "year":1999 }
+        ]
+      },
+      {
+        "id": "single-20220609", "name": "Single", "released": "2022-06-09",
+        "songs": [
+          { "id": "dlc-california-dreamin", "title": "California Dreamin'", "artist": "Dirty Honey", "year":2021 },
+          { "id": "dlc-seether", "title": "Seether", "artist": "Veruca Salt", "year":1994 }
+        ]
+      },
+      {
+        "id": "single-20220616", "name": "Single", "released": "2022-06-16",
+        "songs": [
+          { "id": "dlc-cats-in-the-cradle", "title": "Cat's in the Cradle", "artist": "Harry Chapin", "year":1974 },
+          { "id": "dlc-distance", "title": "Distance", "artist": "Mammoth WVH", "year":2021 }
+        ]
+      },
+      {
+        "id": "single-20220623", "name": "Single", "released": "2022-06-23",
+        "songs": [
+          { "id": "dlc-the-liars-club", "title": "The Liars Club", "artist": "Coheed and Cambria", "year":2022 },
+          { "id": "dlc-welcome-home-2", "title": "Welcome Home", "artist": "Coheed and Cambria", "year":2005 }
+        ]
+      },
+      {
+        "id": "single-20220630", "name": "Single", "released": "2022-06-30",
+        "songs": [
+          { "id": "dlc-fight-for-your-right", "title": "Fight for Your Right", "artist": "Beastie Boys", "year":1986 },
+          { "id": "dlc-bring-tha-noize", "title": "Bring tha Noize", "artist": "Public Enemy ft. Anthrax", "year":1991 }
+        ]
+      },
+      {
+        "id": "single-20220707", "name": "Single", "released": "2022-07-07",
+        "songs": [
+          { "id": "dlc-i-think-im-okay", "title": "I Think I'm OKAY", "artist": "Machine Gun Kelly, YUNGBLUD & Travis Barker", "year":2019 },
+          { "id": "dlc-the-funeral-2", "title": "The Funeral", "artist": "YUNGBLUD", "year":2022 }
+        ]
+      },
+      {
+        "id": "single-20220714", "name": "Single", "released": "2022-07-14",
+        "songs": [
+          { "id": "dlc-i-really-like-you", "title": "I Really Like You", "artist": "Carly Rae Jepsen", "year":2015 },
+          { "id": "dlc-shes-all-i-wanna-be", "title": "she's all i wanna be", "artist": "Tate McRae", "year":2022 }
+        ]
+      },
+      {
+        "id": "single-20220721", "name": "Single", "released": "2022-07-21",
+        "songs": [
+          { "id": "dlc-wild-child", "title": "Wild Child", "artist": "The Black Keys", "year":2022 },
+          { "id": "dlc-black-summer", "title": "Black Summer", "artist": "Red Hot Chili Peppers", "year":2022 }
+        ]
+      },
+      {
+        "id": "single-20220728", "name": "Single", "released": "2022-07-28",
+        "songs": [
+          { "id": "dlc-when-we-were-young", "title": "when we were young", "artist": "Architects", "year":2022 },
+          { "id": "dlc-just-pretend", "title": "Just Pretend", "artist": "Bad Omens", "year":2022 }
+        ]
+      },
+      {
+        "id": "single-20220804", "name": "Single", "released": "2022-08-04",
+        "songs": [
+          { "id": "dlc-anything-was-better", "title": "Anything Was Better", "artist": "The Interrupters", "year":2022 },
+          { "id": "dlc-let-go", "title": "Let Go", "artist": "Potty Mouth", "year":2021 }
+        ]
+      },
+      {
+        "id": "single-20220811", "name": "Single", "released": "2022-08-11",
+        "songs": [
+          { "id": "dlc-love-brand-new", "title": "Love Brand New", "artist": "Bob Moses", "year":2022 },
+          { "id": "dlc-the-hills-2", "title": "The Hills", "artist": "The Faim", "year":2022 }
+        ]
+      },
+      {
+        "id": "single-20220818", "name": "Single", "released": "2022-08-18",
+        "songs": [
+          { "id": "dlc-i-like-you", "title": "I Like You", "artist": "Bloods & Laura Jane Grace", "year":2022 },
+          { "id": "dlc-take-me-away", "title": "Take Me Away", "artist": "Fefe Dobson", "year":2003 }
+        ]
+      },
+      {
+        "id": "single-20220825", "name": "Single", "released": "2022-08-25",
+        "songs": [
+          { "id": "dlc-city-of-the-dead", "title": "City of the Dead", "artist": "Hollywood Undead", "year":2022 },
+          { "id": "dlc-the-foundations-of-decay", "title": "The Foundations of Decay", "artist": "My Chemical Romance", "year":2022 }
+        ]
+      },
+      {
+        "id": "muse-01", "name": "Muse 01", "released": "2022-09-01",
+        "songs": [
+          { "id": "dlc-knights-of-cydonia", "title": "Knights of Cydonia", "artist": "Muse", "year":2006 },
+          { "id": "dlc-starlight-2", "title": "Starlight", "artist": "Muse", "year":2006 },
+          { "id": "dlc-wont-stand-down", "title": "Won't Stand Down", "artist": "Muse", "year":2022 }
+        ]
+      },
+      {
+        "id": "single-20220908", "name": "Single", "released": "2022-09-08",
+        "songs": [
+          { "id": "dlc-the-mother-we-share", "title": "The Mother We Share", "artist": "CHVRCHES", "year":2013 },
+          { "id": "dlc-what-you-know", "title": "What You Know", "artist": "Two Door Cinema Club", "year":2010 }
+        ]
+      },
+      {
+        "id": "single-20220915", "name": "Single", "released": "2022-09-15",
+        "songs": [
+          { "id": "dlc-iris-2", "title": "Iris", "artist": "New Found Glory", "year":2007 },
+          { "id": "dlc-the-man-who-sold-the-world", "title": "The Man Who Sold the World", "artist": "Nirvana", "version": "Live", "year":1994 }
+        ]
+      },
+      {
+        "id": "single-20220922", "name": "Single", "released": "2022-09-22",
+        "songs": [
+          { "id": "dlc-mercy-me", "title": "Mercy Me", "artist": "Alkaline Trio", "year":2005 },
+          { "id": "dlc-runaway-2", "title": "Runaway", "artist": "Starcrawler", "year":2022 }
+        ]
+      },
+      {
+        "id": "single-20220929", "name": "Single", "released": "2022-09-29",
+        "songs": [
+          { "id": "dlc-headsweat", "title": "Headsweat", "artist": "The Foxies", "year":2022 },
+          { "id": "dlc-oldest-daughter", "title": "Oldest Daughter", "artist": "The Wonder Years", "year":2022 }
+        ]
+      },
+      {
+        "id": "7th-anniversary-free-dlc-pack", "name": "7th Anniversary Free DLC Pack", "released": "2022-10-06",
+        "songs": [
+          { "id": "dlc-blood-for-the-blood-god", "title": "Blood for the Blood God", "artist": "Ben Quad", "year":2022 },
+          { "id": "dlc-end-of-the-world", "title": "End of the World", "artist": "Gulfer", "year":2021 },
+          { "id": "dlc-where-the-heart-is", "title": "Where the Heart Is", "artist": "Sweet Pill", "year":2022 }
+        ]
+      },
+      {
+        "id": "single-20221013", "name": "Single", "released": "2022-10-13",
+        "songs": [
+          { "id": "dlc-bombs-away", "title": "Bombs Away", "artist": "Blastergun", "year":2022 },
+          { "id": "dlc-die-out-here", "title": "DIE OUT HERE", "artist": "DE'WAYNE ft. POORSTACY", "year":2022 }
+        ]
+      },
+      {
+        "id": "single-20221020", "name": "Single", "released": "2022-10-20",
+        "songs": [
+          { "id": "dlc-life-was-easier-when-i-only-cared-about-me", "title": "Life Was Easier When I Only Cared About Me", "artist": "Bad Suns", "year":2022 },
+          { "id": "dlc-f-c-p-r-e-m-i-x", "title": "F.C.P.R.E.M.I.X.", "artist": "The Fall of Troy", "year":2005 }
+        ]
+      },
+      {
+        "id": "single-20221027", "name": "Single", "released": "2022-10-27",
+        "songs": [
+          { "id": "dlc-canned-heat", "title": "Canned Heat", "artist": "Jamiroquai", "year":1999 },
+          { "id": "dlc-hard-times", "title": "Hard Times", "artist": "Paramore", "year":2017 }
+        ]
+      },
+      {
+        "id": "single-20221103", "name": "Single", "released": "2022-11-03",
+        "songs": [
+          { "id": "dlc-rollercoaster", "title": "Rollercoaster", "artist": "Bleachers", "year":2014 },
+          { "id": "dlc-soak-up-the-sun", "title": "Soak Up the Sun", "artist": "Sheryl Crow", "year":2002 }
+        ]
+      },
+      {
+        "id": "single-20221110", "name": "Single", "released": "2022-11-10",
+        "songs": [
+          { "id": "dlc-the-pallbearer-walks-alone", "title": "The Pallbearer Walks Alone", "artist": "The Dark Element", "year":2019 },
+          { "id": "dlc-rainbow-in-the-dark", "title": "Rainbow in the Dark", "artist": "Dio", "year":1983 }
+        ]
+      },
+      {
+        "id": "rock-band-rewind-01", "name": "Rock Band Rewind 01", "released": "2022-11-17",
+        "songs": [
+          { "id": "dlc-sabotage", "title": "Sabotage", "artist": "Beastie Boys", "year":1994 },
+          { "id": "dlc-foreplay-long-time", "title": "Foreplay/Long Time", "artist": "Boston", "year":1976 },
+          { "id": "dlc-dead-on-arrival", "title": "Dead on Arrival", "artist": "Fall Out Boy", "year":2003 },
+          { "id": "dlc-go-with-the-flow", "title": "Go with the Flow", "artist": "Queens of the Stone Age", "year":2002 },
+          { "id": "dlc-cherub-rock", "title": "Cherub Rock", "artist": "Smashing Pumpkins", "year":1993 }
+        ]
+      },
+      {
+        "id": "single-20221122", "name": "Single", "released": "2022-11-22",
+        "songs": [
+          { "id": "dlc-i-cant-wait", "title": "I Can't Wait", "artist": "Ceramic Animal", "year":2022 },
+          { "id": "dlc-i-aint-worried", "title": "I Ain't Worried", "artist": "OneRepublic", "year":2022 }
+        ]
+      },
+      {
+        "id": "single-20221201", "name": "Single", "released": "2022-12-01",
+        "songs": [
+          { "id": "dlc-dont-fence-me-in", "title": "Don't Fence Me In", "artist": "Amyl and the Sniffers", "year":2021 },
+          { "id": "dlc-kiss-me-deadly", "title": "Kiss Me Deadly", "artist": "Lita Ford", "year":1988 }
+        ]
+      },
+      {
+        "id": "single-20221208", "name": "Single", "released": "2022-12-08",
+        "songs": [
+          { "id": "dlc-bonnie", "title": "Bonnie", "artist": "Cuffed Up", "year":2021 },
+          { "id": "dlc-crash-into-me", "title": "Crash Into Me", "artist": "Dave Matthews Band", "year":1996 }
+        ]
+      },
+      {
+        "id": "single-20221215", "name": "Single", "released": "2022-12-15",
+        "songs": [
+          { "id": "dlc-radio-reject", "title": "Radio Reject", "artist": "Magnolia Park", "year":2022 },
+          { "id": "dlc-pass-the-nirvana", "title": "Pass the Nirvana", "artist": "Pierce the Veil", "year":2022 }
+        ]
+      },
+      {
+        "id": "single-20221222", "name": "Single", "released": "2022-12-22",
+        "songs": [
+          { "id": "dlc-hello-there", "title": "Hello There", "artist": "Cheap Trick", "year":1977 },
+          { "id": "dlc-classless-act", "title": "Classless Act", "artist": "Classless Act ft. Vince Neil of Mötley Crüe", "year":2022 }
+        ]
+      },
+      {
+        "id": "single-20221229", "name": "Single", "released": "2022-12-29",
+        "songs": [
+          { "id": "dlc-groove-is-in-the-heart", "title": "Groove Is in the Heart", "artist": "Deee-Lite", "year":1990 },
+          { "id": "dlc-numb-2", "title": "Numb", "artist": "Marshmello and Khalid", "year":2022 }
+        ]
+      },
+      {
+        "id": "riffing-in-the-new-year-2023", "name": "Riffing In The New Year 2023", "released": "2023-01-05",
+        "songs": [
+          { "id": "dlc-thank-you-pain", "title": "Thank You, Pain.", "artist": "The Agonist", "year":2009 },
+          { "id": "dlc-second-sight-blackout", "title": "Second Sight Blackout", "artist": "Children of Nova", "year":2009 },
+          { "id": "dlc-the-fall-of-aphonia", "title": "The Fall of Aphonia", "artist": "Children of Nova", "year":2009 },
+          { "id": "dlc-we-collide", "title": "We Collide", "artist": "Children of Nova", "year":2009 },
+          { "id": "dlc-day-of-mourning", "title": "Day of Mourning", "artist": "Despised Icon", "year":2009 },
+          { "id": "dlc-shizuku", "title": "Shizuku", "artist": "Esprit D'Air", "year":2012 },
+          { "id": "dlc-you-aint-no-family", "title": "You Ain't No Family", "artist": "iwrestledabearonce", "year":2009 },
+          { "id": "dlc-still-alive-2", "title": "Still Alive", "artist": "Jonathan Coulton ft. Sara Quin", "year":2011 },
+          { "id": "dlc-half-crazy", "title": "Half Crazy", "artist": "Jukebox the Ghost", "year":2010 },
+          { "id": "dlc-crazy-2", "title": "Crazy", "artist": "Nonpoint", "year":2010 }
+        ]
+      },
+      {
+        "id": "single-20230112", "name": "Single", "released": "2023-01-12",
+        "songs": [
+          { "id": "dlc-loved-you-a-little", "title": "Loved You a Little", "artist": "The Maine, Taking Back Sunday, and Charlotte Sands", "year":2022 },
+          { "id": "dlc-no-apologies", "title": "No Apologies", "artist": "Papa Roach", "year":2022 }
+        ]
+      },
+      {
+        "id": "single-20230119", "name": "Single", "released": "2023-01-19",
+        "songs": [
+          { "id": "dlc-going-home-to-a-party", "title": "Going Home to a Party", "artist": "JW Francis", "year":2023 },
+          { "id": "dlc-reelin-in-the-years", "title": "Reelin' In the Years", "artist": "Steely Dan", "year":1972 }
+        ]
+      },
+      {
+        "id": "single-20230126", "name": "Single", "released": "2023-01-26",
+        "songs": [
+          { "id": "dlc-given-up", "title": "Given Up", "artist": "Linkin Park", "year":2007 },
+          { "id": "dlc-circles-3", "title": "Circles", "artist": "Varials", "year":2022 }
+        ]
+      },
+      {
+        "id": "single-20230202", "name": "Single", "released": "2023-02-02",
+        "songs": [
+          { "id": "dlc-dangerous", "title": "Dangerous", "artist": "Set It Off", "year":2022 },
+          { "id": "dlc-smile", "title": "Smile", "artist": "Wolf Alice", "year":2021 }
+        ]
+      },
+      {
+        "id": "single-20230209", "name": "Single", "released": "2023-02-09",
+        "songs": [
+          { "id": "dlc-sacrifice", "title": "Sacrifice", "artist": "The Devil Wears Prada", "year":2022 },
+          { "id": "dlc-crosses", "title": "Crosses", "artist": "Sleeping With Sirens ft. Spencer Chamberlain of Underoath", "year":2022 }
+        ]
+      },
+      {
+        "id": "single-20230216", "name": "Single", "released": "2023-02-16",
+        "songs": [
+          { "id": "dlc-better-together", "title": "Better Together", "artist": "Jack Johnson", "year":2005 },
+          { "id": "dlc-super-freaky-girl", "title": "Super Freaky Girl", "artist": "Nicki Minaj", "year":2022 }
+        ]
+      },
+      {
+        "id": "single-20230223", "name": "Single", "released": "2023-02-23",
+        "songs": [
+          { "id": "dlc-goodbye-good-luck", "title": "Goodbye, Good Luck", "artist": "BEGINNERS", "year":2022 },
+          { "id": "dlc-worst-day", "title": "Worst Day", "artist": "ILLENIUM & Max", "year":2022 }
+        ]
+      },
+      {
+        "id": "single-20230302", "name": "Single", "released": "2023-03-02",
+        "songs": [
+          { "id": "dlc-bad-idea", "title": "Bad Idea", "artist": "GUNNAR", "year":2023 },
+          { "id": "dlc-a-little-bit-better", "title": "A Little Bit Better", "artist": "Ni/Co", "year":2023 }
+        ]
+      },
+      {
+        "id": "single-20230309", "name": "Single", "released": "2023-03-09",
+        "songs": [
+          { "id": "dlc-here-and-now", "title": "Here & Now", "artist": "Letters to Cleo", "year":1993 },
+          { "id": "dlc-ill-be-there-for-you-theme-from-friends", "title": "I'll Be There for You (Theme from Friends)", "artist": "The Rembrandts", "year":1995 }
+        ]
+      },
+      {
+        "id": "single-20230316", "name": "Single", "released": "2023-03-16",
+        "songs": [
+          { "id": "dlc-high-society", "title": "High Society", "artist": "My Kid Brother", "year":2022 },
+          { "id": "dlc-take-on-me-2", "title": "Take on Me", "artist": "Reel Big Fish", "year":1998 }
+        ]
+      },
+      {
+        "id": "single-20230323", "name": "Single", "released": "2023-03-23",
+        "songs": [
+          { "id": "dlc-let-me-out", "title": "Let Me Out", "artist": "The Blue Stones", "year":2022 },
+          { "id": "dlc-love-from-the-other-side", "title": "Love From the Other Side", "artist": "Fall Out Boy", "year":2023 }
+        ]
+      },
+      {
+        "id": "single-20230330", "name": "Single", "released": "2023-03-30",
+        "songs": [
+          { "id": "dlc-misery-business", "title": "Misery Business", "artist": "Paramore", "year":2007 },
+          { "id": "dlc-this-is-why", "title": "This Is Why", "artist": "Paramore", "year":2023 }
+        ]
+      },
+      {
+        "id": "single-20230406", "name": "Single", "released": "2023-04-06",
+        "songs": [
+          { "id": "dlc-l-e-s", "title": "L.E.S.", "artist": "The Revel", "year":2023 },
+          { "id": "dlc-the-gangs-all-here", "title": "The Gang's All Here", "artist": "Skid Row", "year":2022 }
+        ]
+      },
+      {
+        "id": "single-20230413", "name": "Single", "released": "2023-04-13",
+        "songs": [
+          { "id": "dlc-more-the-victim", "title": "More the Victim", "artist": "Linkin Park", "year":2023 },
+          { "id": "dlc-down-to-the-devil", "title": "Down to the Devil", "artist": "Naked Gypsy Queens", "year":2022 }
+        ]
+      },
+      {
+        "id": "single-20230420", "name": "Single", "released": "2023-04-20",
+        "songs": [
+          { "id": "dlc-space-oddity", "title": "Space Oddity", "artist": "David Bowie", "year":1969 },
+          { "id": "dlc-until-i-found-you", "title": "Until I Found You", "artist": "Stephen Sanchez", "year":2021 }
+        ]
+      },
+      {
+        "id": "single-20230427", "name": "Single", "released": "2023-04-27",
+        "songs": [
+          { "id": "dlc-mountain-sound", "title": "Mountain Sound", "artist": "Of Monsters and Men", "year":2011 },
+          { "id": "dlc-panic-2", "title": "PANIC", "artist": "YONAKA", "year":2023 }
+        ]
+      },
+      {
+        "id": "single-20230504", "name": "Single", "released": "2023-05-04",
+        "songs": [
+          { "id": "dlc-dial-tone", "title": "Dial Tone", "artist": "Catch Your Breath", "year":2022 },
+          { "id": "dlc-peace-that-starts-the-war", "title": "Peace That Starts the War", "artist": "Wolves At The Gate", "year":2022 }
+        ]
+      },
+      {
+        "id": "single-20230511", "name": "Single", "released": "2023-05-11",
+        "songs": [
+          { "id": "dlc-mary-on-a-cross", "title": "Mary on a Cross", "artist": "Ghost", "year":2019 },
+          { "id": "dlc-ultraviolet", "title": "Ultraviolet", "artist": "Spell", "year":2022 }
+        ]
+      },
+      {
+        "id": "single-20230518", "name": "Single", "released": "2023-05-18",
+        "songs": [
+          { "id": "dlc-song-2", "title": "Song 2", "artist": "Blur", "year":1997 },
+          { "id": "dlc-back-to-better", "title": "Back to Better", "artist": "The Bouncing Souls", "year":2023 }
+        ]
+      },
+      {
+        "id": "single-20230525", "name": "Single", "released": "2023-05-25",
+        "songs": [
+          { "id": "dlc-lovespell", "title": "lovespell", "artist": "covet", "year":2023 },
+          { "id": "dlc-oh", "title": "Oh!", "artist": "The Linda Lindas", "year":2022 }
+        ]
+      },
+      {
+        "id": "single-20230601", "name": "Single", "released": "2023-06-01",
+        "songs": [
+          { "id": "dlc-nobody", "title": "Nobody", "artist": "Avenged Sevenfold", "year":2023 },
+          { "id": "dlc-voices-in-my-head", "title": "Voices In My Head", "artist": "Falling In Reverse", "year":2022 }
+        ]
+      },
+      {
+        "id": "single-20230608", "name": "Single", "released": "2023-06-08",
+        "songs": [
+          { "id": "dlc-goo-goo-muck", "title": "Goo Goo Muck", "artist": "The Cramps", "year":1981 },
+          { "id": "dlc-rescued", "title": "Rescued", "artist": "Foo Fighters", "year":2023 }
+        ]
+      },
+      {
+        "id": "single-20230615", "name": "Single", "released": "2023-06-15",
+        "songs": [
+          { "id": "dlc-you-oughta-know", "title": "You Oughta Know", "artist": "Alanis Morissette", "year":1995 },
+          { "id": "dlc-cannonball", "title": "Cannonball", "artist": "AWOLNATION", "year":2018 }
+        ]
+      },
+      {
+        "id": "single-20230622", "name": "Single", "released": "2023-06-22",
+        "songs": [
+          { "id": "dlc-girls-make-me-wanna-die", "title": "Girls Make Me Wanna Die", "artist": "The Aces", "year":2023 },
+          { "id": "dlc-settling", "title": "Settling", "artist": "Ripe", "year":2023 }
+        ]
+      },
+      {
+        "id": "single-20230629", "name": "Single", "released": "2023-06-29",
+        "songs": [
+          { "id": "dlc-crossfire", "title": "Crossfire", "artist": "Stevie Ray Vaughan and Double Trouble", "year":1989 },
+          { "id": "dlc-i-can-see-for-miles", "title": "I Can See for Miles", "artist": "The Who", "year":1967 }
+        ]
+      },
+      {
+        "id": "single-20230706", "name": "Single", "released": "2023-07-06",
+        "songs": [
+          { "id": "dlc-all-that-she-wants", "title": "All That She Wants", "artist": "Ace of Base", "year":1993 },
+          { "id": "dlc-white-trash-millionaire", "title": "White Trash Millionaire", "artist": "Mom Jeans.", "year":2022 }
+        ]
+      },
+      {
+        "id": "single-20230713", "name": "Single", "released": "2023-07-13",
+        "songs": [
+          { "id": "dlc-born-in-the-heat", "title": "Born in the Heat", "artist": "CIVIC", "year":2023 },
+          { "id": "dlc-let-me-be-normal", "title": "Let Me Be Normal", "artist": "Militarie Gun", "year":2022 }
+        ]
+      },
+      {
+        "id": "single-20230720", "name": "Single", "released": "2023-07-20",
+        "songs": [
+          { "id": "dlc-mind-rider", "title": "Mind Rider", "artist": "Hail the Sun", "year":2023 },
+          { "id": "dlc-through-the-noise", "title": "Through the Noise", "artist": "Nita Strauss ft. Lzzy Hale", "year":2023 }
+        ]
+      },
+      {
+        "id": "single-20230727", "name": "Single", "released": "2023-07-27",
+        "songs": [
+          { "id": "dlc-aliens-exist", "title": "Aliens Exist", "artist": "Blink-182", "year":1999 },
+          { "id": "dlc-big-rig", "title": "Big Rig", "artist": "Pigs Pigs Pigs Pigs Pigs Pigs Pigs", "year":2023 }
+        ]
+      },
+      {
+        "id": "single-20230803", "name": "Single", "released": "2023-08-03",
+        "songs": [
+          { "id": "dlc-heartbreaker-2-0", "title": "Heartbreaker 2.0", "artist": "Dirty Honey", "year":2023 },
+          { "id": "dlc-bad-things", "title": "Bad Things", "artist": "I Prevail", "year":2022 }
+        ]
+      },
+      {
+        "id": "single-20230810", "name": "Single", "released": "2023-08-10",
+        "songs": [
+          { "id": "dlc-locked-and-loaded", "title": "Locked & Loaded", "artist": "The Brevet", "year":2018 },
+          { "id": "dlc-homesick", "title": "Homesick", "artist": "HUNNY", "year":2022 }
+        ]
+      },
+      {
+        "id": "single-20230817", "name": "Single", "released": "2023-08-17",
+        "songs": [
+          { "id": "dlc-believe", "title": "Believe", "artist": "The Bravery", "year":2007 },
+          { "id": "dlc-delete-myself", "title": "Delete Myself", "artist": "Fake Names", "year":2023 }
+        ]
+      },
+      {
+        "id": "single-20230824", "name": "Single", "released": "2023-08-24",
+        "songs": [
+          { "id": "dlc-makeshift-vehicles", "title": "Makeshift Vehicles", "artist": "Body Thief", "year":2022 },
+          { "id": "dlc-medicine", "title": "Medicine", "artist": "Tiny Moving Parts", "year":2019 }
+        ]
+      },
+      {
+        "id": "single-20230831", "name": "Single", "released": "2023-08-31",
+        "songs": [
+          { "id": "dlc-burn-3", "title": "Burn", "artist": "Alexis Munroe", "year":2023 },
+          { "id": "dlc-rain-down", "title": "Rain Down", "artist": "Solence", "year":2023 }
+        ]
+      },
+      {
+        "id": "single-20230907", "name": "Single", "released": "2023-09-07",
+        "songs": [
+          { "id": "dlc-the-fall", "title": "The Fall", "artist": "flipturn", "year":2022 },
+          { "id": "dlc-heartbreak-of-the-century", "title": "Heartbreak of the Century", "artist": "Neck Deep", "year":2023 }
+        ]
+      },
+      {
+        "id": "single-20230914", "name": "Single", "released": "2023-09-14",
+        "songs": [
+          { "id": "dlc-white-wedding-part-1", "title": "White Wedding (Part 1)", "artist": "Billy Idol", "year":1982 },
+          { "id": "dlc-master-exploder", "title": "Master Exploder", "artist": "Tenacious D", "year":2006 }
+        ]
+      },
+      {
+        "id": "single-20230921", "name": "Single", "released": "2023-09-21",
+        "songs": [
+          { "id": "dlc-idwbs", "title": "IDWBS", "artist": "Friday Pilots Club", "year":2022 },
+          { "id": "dlc-the-summoning", "title": "The Summoning", "artist": "Sleep Token", "year":2023 }
+        ]
+      },
+      {
+        "id": "single-20230928", "name": "Single", "released": "2023-09-28",
+        "songs": [
+          { "id": "dlc-masters-of-morbidity", "title": "Masters of Morbidity", "artist": "200 Stab Wounds", "year":2022 },
+          { "id": "dlc-roundabout", "title": "Roundabout", "artist": "Yes", "year":1971 }
+        ]
+      },
+      {
+        "id": "single-20231005", "name": "Single", "released": "2023-10-05",
+        "songs": [
+          { "id": "dlc-youre-the-best", "title": "You're the Best", "artist": "Joe \"Bean\" Esposito", "year":1984 },
+          { "id": "dlc-love-u-madly", "title": "Love U Madly", "artist": "Violet Saturn", "year":2023 }
+        ]
+      },
+      {
+        "id": "8th-anniversary-free-dlc-pack", "name": "8th Anniversary Free DLC Pack", "released": "2023-10-06",
+        "songs": [
+          { "id": "dlc-pack-of-smokes", "title": "Pack of Smokes", "artist": "Blame It On Whitman", "year":2023 },
+          { "id": "dlc-shes-got-sorcery", "title": "She's Got Sorcery", "artist": "I Fight Dragons", "year":2021 },
+          { "id": "dlc-black-earth-wi", "title": "Black Earth, WI", "artist": "Ratboys", "year":2023 }
+        ]
+      },
+      {
+        "id": "single-20231012", "name": "Single", "released": "2023-10-12",
+        "songs": [
+          { "id": "dlc-call-me-crazy", "title": "Call Me Crazy", "artist": "ARXX ft. Pillow Queens", "year":2023 },
+          { "id": "dlc-season-5-break-my-fall", "title": "Season 5 (Break My Fall)", "artist": "TOWNS", "year":2022 }
+        ]
+      },
+      {
+        "id": "single-20231019", "name": "Single", "released": "2023-10-19",
+        "songs": [
+          { "id": "dlc-a-little-wild", "title": "A Little Wild", "artist": "Anna Graceman & Ryan Corn", "year":2023 },
+          { "id": "dlc-love-is-not-a-weapon", "title": "Love Is Not a Weapon", "artist": "Welshly Arms", "year":2023 }
+        ]
+      },
+      {
+        "id": "single-20231026", "name": "Single", "released": "2023-10-26",
+        "songs": [
+          { "id": "dlc-all-i-really-wanna-do", "title": "All I Really Wanna Do", "artist": "Devon Gilfillian", "year":2023 },
+          { "id": "dlc-miles-and-miles", "title": "Miles and Miles", "artist": "The Heavy Heavy", "year":2020 }
+        ]
+      },
+      {
+        "id": "single-20231102", "name": "Single", "released": "2023-11-02",
+        "songs": [
+          { "id": "dlc-sickness", "title": "Sickness", "artist": "Grey Daze", "year":2020 },
+          { "id": "dlc-welcome-home-3", "title": "Welcome Home", "artist": "Heaven's Basement", "year":2013 }
+        ]
+      },
+      {
+        "id": "single-20231109", "name": "Single", "released": "2023-11-09",
+        "songs": [
+          { "id": "dlc-addison-rae", "title": "Addison Rae", "artist": "Magnolia Park", "year":2022 },
+          { "id": "dlc-check-yes-juliet", "title": "Check Yes Juliet", "artist": "We the Kings", "year":2007 }
+        ]
+      },
+      {
+        "id": "single-20231116", "name": "Single", "released": "2023-11-16",
+        "songs": [
+          { "id": "dlc-riptide-2", "title": "Riptide", "artist": "Beartooth", "year":2022 },
+          { "id": "dlc-six-feet-under", "title": "Six Feet Under", "artist": "Charlotte Sands", "year":2023 }
+        ]
+      },
+      {
+        "id": "single-20231123", "name": "Single", "released": "2023-11-23",
+        "songs": [
+          { "id": "dlc-rehab", "title": "Rehab", "artist": "Amy Winehouse", "year":2006 },
+          { "id": "dlc-brassic", "title": "Brassic", "artist": "Grade 2", "year":2023 }
+        ]
+      },
+      {
+        "id": "single-20231130", "name": "Single", "released": "2023-11-30",
+        "songs": [
+          { "id": "dlc-its-alright", "title": "It's Alright", "artist": "Cecilia Castleman", "year":2022 },
+          { "id": "dlc-bath-county", "title": "Bath County", "artist": "Wednesday", "year":2023 }
+        ]
+      },
+      {
+        "id": "single-20231207", "name": "Single", "released": "2023-12-07",
+        "songs": [
+          { "id": "dlc-sometimes", "title": "Sometimes", "artist": "Dreamgirl", "year":2021 },
+          { "id": "dlc-future-blind", "title": "Future Blind", "artist": "The Lighthouse and the Whaler", "year":2018 }
+        ]
+      },
+      {
+        "id": "single-20231214", "name": "Single", "released": "2023-12-14",
+        "songs": [
+          { "id": "dlc-poison-pill", "title": "Poison Pill", "artist": "Silverstein", "year":2022 },
+          { "id": "dlc-vasoline", "title": "Vasoline", "artist": "Stone Temple Pilots", "year":1994 }
+        ]
+      },
+      {
+        "id": "single-20231221", "name": "Single", "released": "2023-12-21",
+        "songs": [
+          { "id": "dlc-shapeshifter", "title": "Shapeshifter", "artist": "The Brevet", "year":2020 },
+          { "id": "dlc-baker-street", "title": "Baker Street", "artist": "Gerry Rafferty", "year":1978 }
+        ]
+      },
+      {
+        "id": "single-20231228", "name": "Single", "released": "2023-12-28",
+        "songs": [
+          { "id": "dlc-in-a-big-country", "title": "In a Big Country", "artist": "Big Country", "year":1983 },
+          { "id": "dlc-saturday-nights-alright-for-fighting", "title": "Saturday Night's Alright for Fighting", "artist": "Elton John", "year":1973 }
+        ]
+      },
+      {
+        "id": "single-20240104", "name": "Single", "released": "2024-01-04",
+        "songs": [
+          { "id": "dlc-centerfold", "title": "Centerfold", "artist": "The J. Geils Band", "year":1981 },
+          { "id": "dlc-low-rider", "title": "Low Rider", "artist": "WAR", "year":1975 }
+        ]
+      },
+      {
+        "id": "single-20240111", "name": "Single", "released": "2024-01-11",
+        "songs": [
+          { "id": "dlc-so-whatcha-want", "title": "So What'cha Want", "artist": "Beastie Boys", "year":1992 },
+          { "id": "dlc-breakout", "title": "Breakout", "artist": "Foo Fighters", "year":1999 },
+          { "id": "dlc-no-one-knows", "title": "No One Knows", "artist": "Queens of the Stone Age", "year":2002 }
+        ]
+      },
+      {
+        "id": "single-20240118", "name": "Single", "released": "2024-01-18",
+        "songs": [
+          { "id": "dlc-goodbye-yellow-brick-road", "title": "Goodbye Yellow Brick Road", "artist": "Elton John", "year":1973 },
+          { "id": "dlc-our-love-will-still-be-there", "title": "Our Love Will Still Be There", "artist": "The Troggs", "year":1966 }
+        ]
+      },
+      {
+        "id": "single-20240125", "name": "Single", "released": "2024-01-25",
+        "songs": [
+          { "id": "dlc-wherever-you-will-go", "title": "Wherever You Will Go", "artist": "The Calling", "year":2001 },
+          { "id": "dlc-thank-you", "title": "Thank You", "artist": "Dido", "year":1999 },
+          { "id": "dlc-send-me-on-my-way", "title": "Send Me on My Way", "artist": "Rusted Root", "year":1994 }
+        ]
+      }
+    ]
+  },
   "adaptations": [
     {
       "id": "tiers",
@@ -585,12 +3858,31 @@
         "pt": "O tamanho de palco (VenueSize) de cada capítulo foi escolhido pelo Career Studio para acompanhar a progressão.",
         "en": "Each chapter's venue size (VenueSize) was chosen by Career Studio to follow the progression."
       }
+    },
+    {
+      "id": "dlc-chapters",
+      "original": {
+        "pt": "As músicas de DLC não fazem parte dos tiers da carreira do jogo.",
+        "en": "DLC songs are not part of the game's career tiers."
+      },
+      "adapted": {
+        "pt": "Se você escolher, o Career Studio inclui as DLCs que estão na sua biblioteca como capítulos à parte, um por ano de lançamento, liberados desde o início ou depois da carreira.",
+        "en": "If you choose to, Career Studio adds the DLC songs in your library as separate chapters, one per release year, unlocked from the start or after the career."
+      }
     }
   ],
   "unverified": [
     {
       "pt": "A estrutura de carreira do jogo não foi reproduzida: não há divisão em tiers documentada nas fontes usadas.",
       "en": "The game's career structure was not reproduced: no tier split is documented in the sources used."
+    },
+    {
+      "pt": "DLC: as datas são as do primeiro lançamento na PlayStation Network e na Xbox Live, como diz a fonte; datas do Wii e disponibilidade por plataforma de cada música não foram conferidas. Cada música foi conferida só na tabela da fonte, não no jogo.",
+      "en": "DLC: dates are the initial PlayStation Network and Xbox Live release, as the source states; Wii dates and per-platform availability of each song were not checked. Each song was checked only against the source table, not in the game."
+    },
+    {
+      "pt": "DLC: \"Bad Catholics\" (The Barbazons) aparece duas vezes na fonte: primeiro em Single (2015-11-11) e de novo na página de 2016; ficou só a primeira.",
+      "en": "DLC: \"Bad Catholics\" (The Barbazons) appears twice in the source: first in Single (2015-11-11) and again on the 2016 page; only the first was kept."
     }
   ],
   "sources": [
@@ -603,6 +3895,56 @@
       "url": "https://en.wikipedia.org/wiki/Rock_Band_4",
       "title": "Rock Band 4 (Wikipedia)",
       "accessed": "2026-12-12"
+    },
+    {
+      "url": "https://en.wikipedia.org/w/index.php?title=2015_in_downloadable_songs_for_the_Rock_Band_series&oldid=1372920202#List_of_songs_released_in_2015",
+      "title": "2015 in downloadable songs for the Rock Band series (Wikipedia), rev. 1372920202",
+      "accessed": "2026-12-15"
+    },
+    {
+      "url": "https://en.wikipedia.org/w/index.php?title=2016_in_downloadable_songs_for_the_Rock_Band_series&oldid=1373081208#List_of_songs_released_in_2016",
+      "title": "2016 in downloadable songs for the Rock Band series (Wikipedia), rev. 1373081208",
+      "accessed": "2026-12-15"
+    },
+    {
+      "url": "https://en.wikipedia.org/w/index.php?title=2017_in_downloadable_songs_for_the_Rock_Band_series&oldid=1389024848#List_of_songs_released_in_2017",
+      "title": "2017 in downloadable songs for the Rock Band series (Wikipedia), rev. 1389024848",
+      "accessed": "2026-12-15"
+    },
+    {
+      "url": "https://en.wikipedia.org/w/index.php?title=2018_in_downloadable_songs_for_the_Rock_Band_series&oldid=1384569033#List_of_songs_released_in_2018",
+      "title": "2018 in downloadable songs for the Rock Band series (Wikipedia), rev. 1384569033",
+      "accessed": "2026-12-15"
+    },
+    {
+      "url": "https://en.wikipedia.org/w/index.php?title=2019_in_downloadable_songs_for_the_Rock_Band_series&oldid=1339306949#List_of_songs_released_in_2019",
+      "title": "2019 in downloadable songs for the Rock Band series (Wikipedia), rev. 1339306949",
+      "accessed": "2026-12-15"
+    },
+    {
+      "url": "https://en.wikipedia.org/w/index.php?title=2020_in_downloadable_songs_for_the_Rock_Band_series&oldid=1355764602#List_of_songs_released_in_2020",
+      "title": "2020 in downloadable songs for the Rock Band series (Wikipedia), rev. 1355764602",
+      "accessed": "2026-12-15"
+    },
+    {
+      "url": "https://en.wikipedia.org/w/index.php?title=2021_in_downloadable_songs_for_the_Rock_Band_series&oldid=1380356016#List_of_songs_released_in_2021",
+      "title": "2021 in downloadable songs for the Rock Band series (Wikipedia), rev. 1380356016",
+      "accessed": "2026-12-15"
+    },
+    {
+      "url": "https://en.wikipedia.org/w/index.php?title=2022_in_downloadable_songs_for_the_Rock_Band_series&oldid=1390565007#List_of_songs_released_in_2022",
+      "title": "2022 in downloadable songs for the Rock Band series (Wikipedia), rev. 1390565007",
+      "accessed": "2026-12-15"
+    },
+    {
+      "url": "https://en.wikipedia.org/w/index.php?title=2023%E2%80%9324_in_downloadable_songs_for_the_Rock_Band_series&oldid=1369435739#List_of_songs_released_in_2023_and_2024",
+      "title": "2023–24 in downloadable songs for the Rock Band series (Wikipedia), rev. 1369435739",
+      "accessed": "2026-12-15"
+    },
+    {
+      "url": "https://en.wikipedia.org/w/index.php?title=Rock_Band_4&oldid=1374581012",
+      "title": "Rock Band 4 — release date, for the DLC era (Wikipedia), rev. 1374581012",
+      "accessed": "2026-12-15"
     }
   ]
 }

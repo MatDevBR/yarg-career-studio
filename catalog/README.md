@@ -34,7 +34,7 @@ catalog/
 | `rock-band/rock-band-4.json` | Rock Band 4: setlist do disco em ordem cronológica | adaptada |
 | `other/stage-tour.json` | Stage Tour: músicas confirmadas até 04/11/2026, em shows | adaptada (setlist parcial) |
 
-**DLC:** 7 jogos trazem as músicas baixáveis documentadas (bloco `dlc`), que o usuário pode incluir
+**DLC:** 11 jogos trazem as músicas baixáveis documentadas (bloco `dlc`), que o usuário pode incluir
 como capítulos à parte, um por ano de lançamento:
 
 | Template | DLC | Fonte |
@@ -46,9 +46,14 @@ como capítulos à parte, um por ano de lançamento:
 | `guitar-hero/gh-warriors-of-rock.json` | 84 músicas, 14 pacotes | Wikipedia, List of songs in Guitar Hero: Warriors of Rock |
 | `guitar-hero/band-hero.json` | 9 músicas, 3 pacotes (o resto é a biblioteca do GH5) | Wikipedia, Band Hero |
 | `rock-band/the-beatles-rock-band.json` | 29 músicas, 4 pacotes | Wikipedia, List of songs in The Beatles: Rock Band |
+| `rock-band/rock-band.json` | 207 músicas, 55 pacotes (20/11/2007 a 13/09/2008) | Wikipedia, <ano> in downloadable songs for the Rock Band series |
+| `rock-band/rock-band-2.json` | 934 músicas, 199 pacotes (14/09/2008 a 25/10/2010) | idem |
+| `rock-band/rock-band-3.json` | 665 músicas, 162 pacotes (26/10/2010 a 05/10/2015) | idem |
+| `rock-band/rock-band-4.json` | 1094 músicas, 434 pacotes (06/10/2015 a 25/01/2024) | idem |
 
-Os outros jogos não têm DLC documentada nas fontes usadas. A biblioteca de DLC do Rock Band 1 a 4,
-com milhares de músicas compartilhadas, ainda não entrou.
+Os outros jogos não têm DLC documentada nas fontes usadas. A biblioteca de DLC do Rock Band 1 a 4 é
+compartilhada; cada jogo lista a DLC lançada enquanto era o mais recente (pela data de lançamento
+norte-americano do jogo seguinte).
 
 **Para adicionar um jogo:** crie um arquivo novo aqui, sem mudar código, e rode:
 

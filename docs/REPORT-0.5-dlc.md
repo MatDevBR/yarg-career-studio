@@ -1,6 +1,6 @@
 # Relatório: DLCs como capítulos à parte nas Carreiras de jogos
 
-Branch `feature/chart-sources`, a partir do `f4b9dc8` (0.5.0-alpha.1). Ainda sem commit.
+Branch `feature/chart-sources`, a partir do `f4b9dc8` (0.5.0-alpha.1). Publicado na 0.5.0-alpha.2.
 
 ## O que foi feito
 
@@ -53,7 +53,7 @@ Também:
 - **Sem DLC nas páginas usadas:** Guitar Hero (2005), Encore: Rocks the 80s, Aerosmith, Metallica,
   Smash Hits, Van Halen, GH Live, Green Day: Rock Band, Lego Rock Band e Stage Tour. Não foi inventada
   nenhuma lista.
-- **Rock Band 1 a 4:** por decisão sua.
+- **Rock Band 1 a 4:** por decisão sua. Entrou na 2ª etapa (abaixo).
 
 **Compatibilidade entre jogos** (a DLC do World Tour toca no GH5, a do GH5 no Warriors of Rock):
 cada jogo lista só a própria DLC, e a compatibilidade fica na nota.
@@ -96,7 +96,7 @@ cada jogo lista só a própria DLC, e a compatibilidade fica na nota.
 - **Datas divergentes na fonte:** em 3 pacotes ficou só o mês.
 - **Covers:** só o GH2 marca covers na tabela. Nas outras tabelas, todas as entradas são tratadas
   como gravações originais.
-- **Rock Band 1 a 4:** ainda sem DLC.
+- **Rock Band 1 a 4:** ver a 2ª etapa abaixo.
 
 ## Arquivos modificados
 
@@ -122,3 +122,78 @@ No app:
 3. Marque **Incluir DLCs** e escolha a regra de desbloqueio. No passo 4, o preview mostra
    "DLC 2008" e "DLC 2009".
 4. Crie a campanha e exporte o `.preset`.
+
+## 2ª etapa: Rock Band 1 a 4 (15/12/2026)
+
+Branch `feature/rb-dlc`, a partir do `dd1903a` (0.5.0-alpha.4). Publicado na 0.5.0-alpha.5.
+
+**Decisões suas:**
+- **Por era.** A DLC do Rock Band é uma biblioteca só. Cada jogo lista a DLC lançada desde o seu
+  lançamento norte-americano até a véspera do seguinte. A nota de cada jogo explica em quais outros
+  jogos ela também toca.
+- **Um capítulo por ano**, como no Guitar Hero.
+
+**Fonte:** as páginas anuais "&lt;ano&gt; in downloadable songs for the Rock Band series" da Wikipedia:
+- 2007 a 2013, 2015 a 2022 e 2023–24, com 16 páginas;
+- não existe página de 2014;
+- cada página tem uma tabela só;
+- lidas pela API, uma por vez, com pausa de 7 s, em 15/12/2026;
+- cada template cita o `oldid` de cada página usada.
+
+As datas das eras vêm do infobox de cada jogo, também com `oldid`: Rock Band 20/11/2007, Rock Band 2
+14/09/2008, Rock Band 3 26/10/2010 e Rock Band 4 06/10/2015. A própria fonte confirma os cortes:
+- a DLC anterior a 26/10/2010 toca no RB1, RB2 e RB3, e a posterior só no RB3;
+- tudo a partir de 06/10/2015 é exclusivo do RB4.
+
+| Jogo | Músicas | Pacotes | Capítulos | Plataformas (da fonte) |
+|---|---|---|---|---|
+| Rock Band | 207 | 55 | 2007, 2008 | Xbox 360, PS3. O RB1 de Wii não aceita DLC. |
+| Rock Band 2 | 934 | 199 | 2008, 2009, 2010 | Xbox 360, PS3, Wii. No Wii, a partir de jan/2009. |
+| Rock Band 3 | 665 | 162 | 2010, 2011, 2012, 2013, 2015 | Xbox 360, PS3, Wii. 2015 tem só as 6 avulsas de jan–mar. |
+| Rock Band 4 | 1094 | 434 | 2015 a 2024 | PS4, Xbox One |
+
+São 2901 linhas na fonte e 2900 músicas.
+
+**Tratamento das linhas:**
+- **Descartada:** "Bad Catholics" (The Barbazons), que aparece duas vezes, a 2ª como relançamento de
+  promoção. Ficou registrada em `unverified` no RB4.
+- **Mantidas:** "Working Man" (Rush), em cover (jan/2008) e "Vault Edition" (jul/2008), porque são
+  versões diferentes.
+- **Ignorados:**
+  - uma linha-modelo dentro de um comentário HTML ("Song Title / Artist");
+  - uma célula com "||" no começo;
+  - `<nowiki>[</nowiki>` no título "[&] Delinquents".
+- **Sem conflito de data** em nenhuma página.
+- **Versões:** a do título vai para `version`. Os casos são "(Cover Version)" (normalizada para
+  `cover`, 21 músicas), "(Rock Band Re-Record)", "[Original Version]", "(Live)" e "(RB3 Version)",
+  entre outras.
+
+**Desempenho.** Com a DLC inteira do RB4, `buildCampaignFromGameCareer` levava 1,7 s, porque
+`addSong` clona o documento a cada música e o custo é quadrático. Ele roda só ao criar, mas no
+processo principal. Mudanças:
+- `addSongs` (`packages/core/src/career/ops.ts`) põe as músicas de um tier numa edição só;
+- o build passou a usar `addSongs` e agora leva 64 ms;
+- `addSong` não mudou.
+
+Medidas no app de captura (dados de demonstração):
+- a tela do RB4 abre até a seção DLC em ~130 ms, com 10 anos e 434 pacotes;
+- marcar "Incluir DLCs" responde em ~150 ms.
+
+**Testes:**
+- `npx vitest run`: 34 arquivos, 494 testes passando.
+- `YCS_NO_FIXTURES=1 npx vitest run`: 364 passando.
+- `npm run typecheck`: sem erros.
+- `npm run catalog:check`: 21/21.
+
+Testes novos:
+- contagens dos 4 jogos;
+- todo pacote dentro da sua era;
+- o RB4 com toda a DLC, nas regras "desde o início" e "depois da carreira" e por músicas e por
+  estrelas: alcançável e sem erro de validação;
+- `addSongs` igual a `addSong` em laço, inclusive com o Id novo da música repetida.
+
+**Limitações:**
+- as listas não foram conferidas nos jogos;
+- datas do Wii e disponibilidade por plataforma de cada música não foram conferidas;
+- o Rock Band Network ficou de fora, exceto as faixas que as tabelas anuais listam (relançadas no RB4);
+- sem teste humano no YARG.

@@ -95,7 +95,7 @@ Recreates the careers of 21 games with the songs you have.
 - **Library check:** the percentage found, each song's status, and whether the chart has the instrument you want to play. Doubtful matches (live, remaster, cover…) are **never** picked automatically.
 - **Faithful mode:** requires every required song.
 - **Adapted mode:** leaves missing songs out, accepts substitutes and adjusts requirements. The career can always be completed.
-- **DLC:** 7 games (GH2, GH3, World Tour, GH5, Warriors of Rock, Band Hero and The Beatles: Rock Band) also list their downloadable songs, pack by pack. If you want, they go in as separate chapters, one per year, unlocked from the start or after the career. Missing DLC never blocks creation.
+- **DLC:** 11 games (GH2, GH3, World Tour, GH5, Warriors of Rock, Band Hero, Rock Band 1–4 and The Beatles: Rock Band) also list their downloadable songs, pack by pack. If you want, they go in as separate chapters, one per year, unlocked from the start or after the career. Missing DLC never blocks creation.
 - **Covers:** optional, from SteamGridDB with your own free key, or an image of your own.
 - **What ships with the app:** templates are local files with **no songs, charts or images**. Each game lists its public sources and what could not be confirmed. See [docs/GAME-CAREERS.md](docs/GAME-CAREERS.md) (Portuguese).
 
@@ -131,7 +131,7 @@ Builds a campaign from an artist's songs, either through any chatbot (copy and p
 
 ## Known limitations
 
-- **Game Careers:** unlocking by completed songs ("As in the game") has not been tested in-game. Some structures are adapted or reconstructed, and the Stage Tour setlist is partial. DLC lists come from Wikipedia tables and were not checked in the games; Rock Band 1–4 DLC is not included yet.
+- **Game Careers:** unlocking by completed songs ("As in the game") has not been tested in-game. Some structures are adapted or reconstructed, and the Stage Tour setlist is partial. DLC lists come from Wikipedia tables and were not checked in the games. Rock Band 1–4 DLC is split by era: each game lists the DLC released while it was the latest one.
 - **No Play button yet:** YARG has no command to open a career directly, so for now you export and import in YARG.
 - **Executables:** not signed. The portable version does not update itself.
 - **Portuguese only:** the CLI (`ycs`) and the technical documentation.

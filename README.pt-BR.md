@@ -103,7 +103,7 @@ Recria a carreira de 21 jogos com as músicas que você tem.
 - **Conferência:** para cada jogo, o app mostra a porcentagem encontrada, a situação de cada música e se a chart tem o instrumento que você quer tocar. Correspondências duvidosas (ao vivo, remaster, cover…) **nunca** são escolhidas sozinhas.
 - **Modo Fiel:** só cria a campanha com todas as músicas obrigatórias.
 - **Modo Adaptado:** deixa de fora o que falta, aceita substitutas e ajusta os requisitos. A carreira sempre termina possível de completar.
-- **DLCs:** 7 jogos (GH2, GH3, World Tour, GH5, Warriors of Rock, Band Hero e The Beatles: Rock Band) mostram também as músicas baixáveis, pacote por pacote. Se quiser, elas entram como capítulos à parte, um por ano, liberados desde o início ou depois da carreira. DLC que falta nunca impede a criação.
+- **DLCs:** 11 jogos (GH2, GH3, World Tour, GH5, Warriors of Rock, Band Hero, Rock Band 1 a 4 e The Beatles: Rock Band) mostram também as músicas baixáveis, pacote por pacote. Se quiser, elas entram como capítulos à parte, um por ano, liberados desde o início ou depois da carreira. DLC que falta nunca impede a criação.
 - **Capas:** opcionais, do SteamGridDB, com a sua chave gratuita. Também dá para usar uma imagem sua. Sem capa, o app mostra uma capa gerada.
 - **O que vem com o app:** os templates são arquivos locais **sem músicas, charts nem imagens**. Cada jogo lista as fontes públicas usadas e o que não deu para confirmar. Para adicionar um jogo, basta um arquivo novo: veja [docs/GAME-CAREERS.md](docs/GAME-CAREERS.md).
 
@@ -174,7 +174,7 @@ Sem IA, o app funciona igual, inteiro e offline.
   - Rock Band 1 a 4 e Stage Tour têm estrutura adaptada;
   - The Beatles: Rock Band, Green Day: Rock Band e GH Live são reconstruídos;
   - o setlist de Stage Tour é parcial;
-  - as listas de DLC vêm das tabelas da Wikipedia e não foram conferidas nos jogos; a DLC do Rock Band 1 a 4 ainda não entrou.
+  - as listas de DLC vêm das tabelas da Wikipedia e não foram conferidas nos jogos; a DLC do Rock Band 1 a 4 é dividida por era (cada jogo lista a DLC lançada enquanto era o mais recente).
 
   Veja [docs/REPORT-0.4-game-careers.md](docs/REPORT-0.4-game-careers.md).
 - **Botão Jogar:** ainda não existe. O YARG não tem um comando para abrir uma carreira diretamente, então por enquanto você exporta e importa no YARG.

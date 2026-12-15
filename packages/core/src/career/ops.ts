@@ -256,20 +256,41 @@ export function addSong(doc: CareerPresetDoc, tierId: string, identity: SongIden
   const next = editDoc(doc, (raw) => {
     const { tier } = requireTier(raw, tierId);
     songEntryId = entryIdFor(identity, allIds(raw));
-    const song: JsonObject = {
-      Id: songEntryId,
-      SongId: null,
-      SongHash: ZERO_SONG_HASH,
-      ShortName: null,
-      SongTuple: null,
-      Identifier: identity.Identifier,
-      Description: options.description ?? defaultDescription(identity),
-    };
-    applyIdentity(song, identity);
     const songs = tierSongs(tier);
-    songs.splice(options.index ?? songs.length, 0, song);
+    songs.splice(options.index ?? songs.length, 0, newSongEntry(songEntryId, identity, options.description));
   });
   return { doc: next, songEntryId };
+}
+
+/**
+ * Várias músicas no fim do tier, numa edição só. `addSong` em laço clona o documento a cada música
+ * (quadrático: uma carreira com mil DLCs levava segundos).
+ */
+export function addSongs(doc: CareerPresetDoc, tierId: string, items: readonly { identity: SongIdentity; description?: string }[]): CareerPresetDoc {
+  return editDoc(doc, (raw) => {
+    const { tier } = requireTier(raw, tierId);
+    const taken = allIds(raw);
+    const songs = tierSongs(tier);
+    for (const it of items) {
+      const id = entryIdFor(it.identity, taken);
+      taken.add(id.toLowerCase());
+      songs.push(newSongEntry(id, it.identity, it.description));
+    }
+  });
+}
+
+function newSongEntry(id: string, identity: SongIdentity, description: string | undefined): JsonObject {
+  const song: JsonObject = {
+    Id: id,
+    SongId: null,
+    SongHash: ZERO_SONG_HASH,
+    ShortName: null,
+    SongTuple: null,
+    Identifier: identity.Identifier,
+    Description: description ?? defaultDescription(identity),
+  };
+  applyIdentity(song, identity);
+  return song;
 }
 
 function defaultDescription(identity: SongIdentity): string {

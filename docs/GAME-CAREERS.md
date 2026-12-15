@@ -210,6 +210,8 @@ se quer incluí-las e quais pacotes.
   é ignorado.
 - **Um jogo, a sua DLC:** quando a DLC de um jogo também toca em outro (por exemplo, a do World Tour no
   Guitar Hero 5), ela fica listada só no jogo de origem, e a compatibilidade vai para `note`.
+  No Rock Band 1 a 4, que dividem uma biblioteca só, o "jogo de origem" é a **era**: cada jogo lista
+  a DLC lançada desde o seu lançamento norte-americano até a véspera do seguinte.
 
 **Na criação**, com "Incluir DLCs" marcado:
 - os pacotes escolhidos viram **um capítulo bônus por ano de lançamento** ("DLC 2008", "DLC 2009"…),

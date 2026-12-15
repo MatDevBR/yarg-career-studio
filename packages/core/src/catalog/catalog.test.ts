@@ -572,6 +572,11 @@ describe('DLC: capítulos à parte', () => {
       'guitar-hero/gh-warriors-of-rock.json': [84, 14, ['DLC 2010', 'DLC 2011']],
       'guitar-hero/band-hero.json': [9, 3, ['DLC 2009', 'DLC 2010']],
       'rock-band/the-beatles-rock-band.json': [29, 4, ['DLC 2009']],
+      // Rock Band 1–4: páginas anuais "<ano> in downloadable songs for the Rock Band series", por era.
+      'rock-band/rock-band.json': [207, 55, ['DLC 2007', 'DLC 2008']],
+      'rock-band/rock-band-2.json': [934, 199, ['DLC 2008', 'DLC 2009', 'DLC 2010']],
+      'rock-band/rock-band-3.json': [665, 162, ['DLC 2010', 'DLC 2011', 'DLC 2012', 'DLC 2013', 'DLC 2015']],
+      'rock-band/rock-band-4.json': [1094, 434, ['DLC 2015', 'DLC 2016', 'DLC 2017', 'DLC 2018', 'DLC 2019', 'DLC 2020', 'DLC 2021', 'DLC 2022', 'DLC 2023', 'DLC 2024']],
     };
     for (const file of templateFiles()) {
       const rel = relative(CATALOG, file).replace(/\\/g, '/');
@@ -698,6 +703,35 @@ describe('DLC: capítulos à parte', () => {
     expect(dlcAvailability(t.dlc, matches)).toMatchObject({ songs: 68, found: 1, percent: 1.5 });
     // Sem escolha de pacotes, nada de DLC.
     expect(planGameCareer({ template: t, careerId: career.id, instrument: 'any', mode: 'faithful', choices, dlc: { packIds: new Set(), unlock: 'start' } }).dlc).toBeNull();
+  });
+
+  it('Rock Band 1–4: cada jogo só tem a DLC da sua era, e a maior monta inteira nas duas regras', () => {
+    // Lançamento norte-americano de cada jogo; a era vai até a véspera do seguinte.
+    const eras: [file: string, from: string, until: string][] = [
+      ['rock-band/rock-band.json', '2007-11-20', '2008-09-14'],
+      ['rock-band/rock-band-2.json', '2008-09-14', '2010-10-26'],
+      ['rock-band/rock-band-3.json', '2010-10-26', '2015-10-06'],
+      ['rock-band/rock-band-4.json', '2015-10-06', '9999'],
+    ];
+    for (const [file, from, until] of eras) {
+      for (const p of load(join(CATALOG, file)).dlc!.packs) {
+        expect(p.released >= from && p.released < until, `${file} ${p.id} ${p.released}`).toBe(true);
+      }
+    }
+    const t = load(join(CATALOG, 'rock-band/rock-band-4.json'));
+    const career = t.careers[0]!;
+    const { choices } = setup(t, career);
+    for (const unlock of ['start', 'after-main'] as const) {
+      for (const rule of [undefined, 'stars'] as const) {
+        const plan = planGameCareer({ template: t, careerId: career.id, instrument: 'any', mode: 'faithful', choices, dlc: { packIds: allPacks(t), unlock }, unlock: rule });
+        expect(plan.blockers).toEqual([]);
+        expect(plan.dlc).toMatchObject({ songs: 1094, chapters: 10 });
+        const doc = buildCampaignFromGameCareer(plan);
+        expect(tiersOf(doc.raw).at(-1)!['Name']).toBe('DLC 2024');
+        expect(analyzeProgression(doc.raw).allReachable).toBe(true);
+        expect(validatePreset({ doc, container: 'json', presetEntry: null, otherEntries: [] }).issues.filter((i) => i.severity === 'error')).toEqual([]);
+      }
+    }
   });
 
   it('remover músicas ao acaso (disco e DLC) nunca gera requisitos impossíveis, nas duas regras', () => {

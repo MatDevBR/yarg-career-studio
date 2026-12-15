@@ -6,6 +6,14 @@ GitHub e o texto mostrado no app ao oferecer a atualização. Escreva para quem 
 
 ## [Unreleased]
 
+## [0.5.0-alpha.5] - 2026-12-15
+
+### Novidades
+- **DLCs do Rock Band 1 a 4:** 2.900 músicas baixáveis entram nas Carreiras de jogos, pacote por pacote, como nos outros jogos. Cada Rock Band mostra a DLC lançada enquanto era o jogo mais recente: Rock Band (207), Rock Band 2 (934), Rock Band 3 (665) e Rock Band 4 (1.094). Marque **Incluir DLCs** e escolha os pacotes; elas entram como capítulos à parte, um por ano.
+
+### Correções
+- Criar uma carreira de jogo com muitas músicas ficou bem mais rápido (uma campanha com mil DLCs levava quase 2 segundos; agora leva menos de um décimo de segundo).
+
 ## [0.5.0-alpha.4] - 2026-12-15
 
 ### Novidades
