@@ -106,26 +106,6 @@ export function SharedHintNotice({ hint, style }: { hint: ChartSearchDTO['hint']
   );
 }
 
-/** Pedido para rolar Configurações até "Fontes de charts" (lido uma vez pelo cartão de configurações). */
-export const SOURCES_FOCUS_KEY = 'ycs.focus.chart-sources';
-
-/**
- * Com a busca DESLIGADA os botões de download somem; este atalho mostra que o recurso existe e leva
- * às Configurações para ativar (nada é ativado sem o aviso e o consentimento de lá).
- */
-export function SourcesOffLink({ count, small }: { count: number; small?: boolean }) {
-  return (
-    <a
-      className={small ? 'btn sm sources-off' : 'btn sources-off'}
-      href="#/settings"
-      onClick={() => sessionStorage.setItem(SOURCES_FOCUS_KEY, '1')}
-      title={tx('A busca de charts está desativada. Ative em Configurações › Fontes de charts para buscar e baixar do Chorus Encore.', 'Chart search is turned off. Turn it on in Settings › Chart sources to search and download from Chorus Encore.')}
-    >
-      <Icon name="download" size={small ? 14 : 18} /> {tx(`Baixar as ${count} que faltam…`, `Download the ${count} missing…`)}
-    </a>
-  );
-}
-
 export function PendingYargNotice({ count, style }: { count: number; style?: CSSProperties }) {
   if (count <= 0) return null;
   return (

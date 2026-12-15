@@ -6,7 +6,7 @@ import { StatePill, useAction, useToast } from '../../components/ui';
 import { api } from '../../api';
 import type { EditorCtx } from '../Editor';
 import { tx } from '../../i18n';
-import { ChartFinderDialog, PendingYargNotice, SourcesOffLink, useSourcesStatus } from '../../components/ChartFinder';
+import { ChartFinderDialog, PendingYargNotice, useSourcesStatus } from '../../components/ChartFinder';
 import { BatchFinderDialog } from '../../components/BatchFinder';
 
 export function Review({ ctx }: { ctx: EditorCtx }) {
@@ -166,7 +166,6 @@ export function Review({ ctx }: { ctx: EditorCtx }) {
             <button className="btn sm ghost" title={tx('Arquivo .chart-sources.json enviado junto com a campanha', 'The .chart-sources.json file sent along with the campaign')} onClick={() => void loadHints()}>
               <Icon name="link" size={14} /> {tx('Carregar dicas de charts…', 'Load chart hints…')}
             </button>
-            {sources && !sources.enabled && <SourcesOffLink small count={pending.length} />}
             {sources?.enabled && pending.length > 1 && (
               <button className="btn sm bf-open" title={tx('Busca no Chorus Encore todas as músicas pendentes', 'Searches Chorus Encore for every pending song')} onClick={() => setBatchOpen(true)}>
                 <Icon name="download" size={14} /> {tx(`Buscar todas (${pending.length})`, `Find all (${pending.length})`)}

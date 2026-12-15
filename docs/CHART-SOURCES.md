@@ -24,8 +24,8 @@ O que funciona hoje e como foi verificado está abaixo. O que **não** foi confi
    caminho aparece na Biblioteca). O app recarrega sozinho, e o aviso some. Até lá, a música aparece
    como **"instalada, aguardando o YARG"**.
 
-Com a busca desligada e músicas faltando, o app mostra o atalho **"Baixar as N que faltam…"**. Ele
-só leva às Configurações: ligar a busca continua exigindo a sua confirmação.
+Com a busca desligada (o padrão), nenhum botão de busca ou download aparece no app. Para usar,
+ative em **Configurações › Fontes de charts**, que pede a sua confirmação.
 
 ## De onde vêm as charts
 

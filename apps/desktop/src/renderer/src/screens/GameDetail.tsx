@@ -20,7 +20,7 @@ import { Field, Modal, normalize, useAction, useToast } from '../components/ui';
 import { fmtNumber, tx } from '../i18n';
 import { GameCover, checkPercent, defaultInstrument, franchiseLabel } from './GameCatalog';
 import { CoverCredit, CoverSearchDialog } from '../components/CoverSearch';
-import { ChartFinderDialog, PendingYargNotice, SourcesOffLink, useSourcesStatus } from '../components/ChartFinder';
+import { ChartFinderDialog, PendingYargNotice, useSourcesStatus } from '../components/ChartFinder';
 import { BatchFinderDialog, type BatchItem } from '../components/BatchFinder';
 
 const INSTRUMENTS: { id: TargetInstrument; label: () => string }[] = [
@@ -492,7 +492,6 @@ export function GameDetailScreen(props: {
         <a className="btn ghost" href="#/library">
           <Icon name="library" /> {tx('Biblioteca', 'Library')}
         </a>
-        {sources && !sources.enabled && game && missingCharts.length > 0 && <SourcesOffLink count={missingCharts.length} />}
         {sources?.enabled && game && missingCharts.length > 0 && (
           <button
             className="btn primary bf-open"

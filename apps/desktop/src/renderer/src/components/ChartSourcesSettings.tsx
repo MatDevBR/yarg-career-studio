@@ -8,7 +8,7 @@ import { api } from '../api';
 import { Icon } from './Icon';
 import { Field, Modal, fmtDate, useAction, useToast } from './ui';
 import { fmtNumber, tx } from '../i18n';
-import { SOURCES_FOCUS_KEY, useSourcesStatus } from './ChartFinder';
+import { useSourcesStatus } from './ChartFinder';
 
 const fmtSize = (b: number) => (b >= 1024 * 1024 ? `${fmtNumber(b / 1024 / 1024, { maximumFractionDigits: 1 })} MB` : `${fmtNumber(Math.ceil(b / 1024))} KB`);
 const OTHER = '__other__';
@@ -31,14 +31,6 @@ export function ChartSourcesCard() {
     reloadInstalls();
     return api.sources.onJobs(() => reloadInstalls());
   }, []);
-
-  // Veio do atalho "Baixar as que faltam…": rola até esta seção.
-  const loaded = !!st;
-  useEffect(() => {
-    if (!loaded || !sessionStorage.getItem(SOURCES_FOCUS_KEY)) return;
-    sessionStorage.removeItem(SOURCES_FOCUS_KEY);
-    document.getElementById('chart-sources')?.scrollIntoView({ block: 'start' });
-  }, [loaded]);
 
   if (!st) return null;
   const save = async (patch: Parameters<typeof api.sources.saveSettings>[0]) => {
