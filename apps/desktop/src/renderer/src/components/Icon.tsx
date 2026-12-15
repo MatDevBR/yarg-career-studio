@@ -34,6 +34,7 @@ const PATHS: Record<string, string> = {
   shield: 'M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z',
   refresh: 'M20 11a8 8 0 1 0-2.3 5.7M20 4v7h-7',
   trophy: 'M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0zM7 6H4a3 3 0 0 0 3 4M17 6h3a3 3 0 0 1-3 4',
+  heart: 'M12 20 4.6 12.8a4.6 4.6 0 0 1 7.4-5.6 4.6 4.6 0 0 1 7.4 5.6z',
 };
 
 export function Icon({ name, size = 18, className }: { name: keyof typeof PATHS | string; size?: number; className?: string }) {

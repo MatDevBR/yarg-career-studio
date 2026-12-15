@@ -241,6 +241,10 @@ As telas usam a biblioteca de teste do autor e dados de demonstração:
 - as capas das Carreiras de jogos são as geradas pelo app, sem arte de terceiros;
 - a busca de charts usou um **Encore simulado**: os charters dos resultados ("Outro Charter", "Charter Exemplo"…) são fictícios.
 
+## Apoie
+
+O YARG Career Studio é gratuito e open source, e vai continuar assim: sem versão paga, recursos bloqueados ou anúncios. Se quiser apoiar o desenvolvimento, você pode contribuir voluntariamente pelo [GitHub Sponsors](https://github.com/sponsors/MatDevBR). As contribuições apoiam o software, não músicas ou charts.
+
 ## Licença
 
 [MIT](LICENSE), exceto alguns arquivos que reproduzem lógica do YARG/YARG.Core e ficam sob LGPL-3.0 (veja [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md)). A licença cobre só o código deste projeto. O YARG, as músicas, as charts e as artes pertencem aos seus autores.

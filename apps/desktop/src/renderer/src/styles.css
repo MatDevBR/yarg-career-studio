@@ -497,3 +497,13 @@ a.btn { text-decoration: none; }
 /* Biblioteca: songs.json acompanhado */
 .library-sync { align-items: center; }
 .library-sync-path { word-break: break-all; color: var(--text); }
+
+/* Apoiar o desenvolvimento */
+.support { display: grid; grid-template-columns: minmax(0, 620px) auto; justify-content: start; gap: 18px; align-items: start; }
+.support-text { display: grid; gap: 16px; line-height: 1.6; }
+.support-text p { margin: 0; color: var(--text-2); }
+.support-qr { display: grid; justify-items: center; gap: 10px; text-align: center; }
+.support-qr img, .support-qr-empty { width: 180px; height: 180px; border-radius: var(--radius-sm); background: #fff; }
+.support-url { font-size: 12px; color: var(--text); }
+.nav-item.support-nav svg { flex: none; color: var(--accent); }
+@media (max-width: 900px) { .support { grid-template-columns: 1fr; } .support-qr { justify-self: start; } }

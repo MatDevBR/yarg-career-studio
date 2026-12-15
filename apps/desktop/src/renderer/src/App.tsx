@@ -11,6 +11,7 @@ import { ContextsScreen } from './screens/Contexts';
 import { AiWizard } from './screens/AiWizard';
 import { GameCatalogScreen } from './screens/GameCatalog';
 import { GameDetailScreen } from './screens/GameDetail';
+import { SupportScreen } from './screens/Support';
 import { tx } from './i18n';
 import { UpdateBadge, UpdateWatcher, useAppInfo } from './components/Updates';
 import { DownloadsIndicator } from './components/Downloads';
@@ -23,6 +24,7 @@ type Route =
   | { name: 'ai-new' }
   | { name: 'contexts' }
   | { name: 'settings' }
+  | { name: 'support' }
   | { name: 'project'; id: string; tab: Tab };
 
 function parseHash(): Route {
@@ -32,6 +34,7 @@ function parseHash(): Route {
   if (parts[0] === 'ai' && parts[1] === 'new') return { name: 'ai-new' };
   if (parts[0] === 'contexts') return { name: 'contexts' };
   if (parts[0] === 'settings') return { name: 'settings' };
+  if (parts[0] === 'support') return { name: 'support' };
   if (parts[0] === 'project' && parts[1]) return { name: 'project', id: parts[1], tab: (parts[2] as Tab) ?? 'overview' };
   return { name: 'shelf' };
 }
@@ -43,6 +46,7 @@ function toHash(r: Route): string {
   if (r.name === 'ai-new') return '#/ai/new';
   if (r.name === 'contexts') return '#/contexts';
   if (r.name === 'settings') return '#/settings';
+  if (r.name === 'support') return '#/support';
   if (r.name === 'project') return `#/project/${r.id}/${r.tab}`;
   return '#/';
 }
@@ -135,6 +139,9 @@ function Shell() {
           <button className={`nav-item ${route.name === 'settings' ? 'active' : ''}`} onClick={() => go({ name: 'settings' })}>
             <Icon name="gear" /> {tx('Configurações', 'Settings')}
           </button>
+          <button className={`nav-item support-nav ${route.name === 'support' ? 'active' : ''}`} onClick={() => go({ name: 'support' })}>
+            <Icon name="heart" /> {tx('Apoiar o desenvolvimento', 'Support Development')}
+          </button>
         </nav>
         {projects && projects.length > 0 && (
           <nav className="nav" style={{ minHeight: 0, overflow: 'auto' }}>
@@ -208,6 +215,11 @@ function Shell() {
       {route.name === 'settings' && (
         <main className="main">
           <AiSettingsScreen />
+        </main>
+      )}
+      {route.name === 'support' && (
+        <main className="main">
+          <SupportScreen />
         </main>
       )}
       {route.name === 'project' && route.id !== 'first' && (

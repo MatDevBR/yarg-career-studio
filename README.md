@@ -147,6 +147,10 @@ npm run typecheck
 npm run catalog:check  :: validates the Game Careers templates
 ```
 
+## Support
+
+YARG Career Studio is free and open source, and it will stay that way: no paid version, locked features or ads. If you'd like to support its development, you can do so voluntarily through [GitHub Sponsors](https://github.com/sponsors/MatDevBR). Contributions support the software, not songs or charts.
+
 ## License
 
 [MIT](LICENSE), except a few files that reproduce logic from YARG/YARG.Core and are under LGPL-3.0 (see [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md)). The license covers only this project's code. YARG, songs, charts and art belong to their owners.

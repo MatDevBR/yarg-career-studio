@@ -6,6 +6,11 @@ GitHub e o texto mostrado no app ao oferecer a atualização. Escreva para quem 
 
 ## [Unreleased]
 
+## [0.5.0-alpha.4] - 2026-12-15
+
+### Novidades
+- **Apoiar o desenvolvimento:** nova opção no fim do menu, com o link e um QR code para o GitHub Sponsors. É só uma forma voluntária de apoio: o app continua totalmente gratuito, e nada depende de contribuição.
+
 ## [0.5.0-alpha.3] - 2026-12-15
 
 ### Mudanças
