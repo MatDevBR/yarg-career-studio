@@ -6,6 +6,8 @@ GitHub e o texto mostrado no app ao oferecer a atualização. Escreva para quem 
 
 ## [Unreleased]
 
+## [0.5.0-alpha.3] - 2026-12-15
+
 ### Mudanças
 - Com a busca de charts desligada (o padrão), o atalho **"Baixar as N que faltam…"** não aparece mais. Nenhum botão de download aparece enquanto você não ativar a busca em **Configurações › Fontes de charts**.
 

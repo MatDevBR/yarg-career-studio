@@ -1,7 +1,7 @@
 {
   "name": "@ycs/desktop",
   "private": true,
-  "version": "0.5.0-alpha.2",
+  "version": "0.5.0-alpha.3",
   "description": "YARG Career Studio — app desktop (Electron)",
   "main": "out/main/index.js",
   "scripts": {

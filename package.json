@@ -1,7 +1,7 @@
 {
   "name": "yarg-career-studio",
   "private": true,
-  "version": "0.5.0-alpha.2",
+  "version": "0.5.0-alpha.3",
   "description": "Criador de campanhas, biblioteca e launcher para a instalação existente do YARG.",
   "license": "MIT",
   "type": "module",
